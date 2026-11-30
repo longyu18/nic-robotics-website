@@ -49,7 +49,7 @@ function factRow(u) {
 }
 
 const prodOf = (id) => PRODUCTS.find((p) => p.id === id);
-/* Model codes (X30, Lite3) are the same everywhere; the descriptive mission
+/* Model codes (NIC-30, NIC-L3) are the same everywhere; the descriptive mission
    names carry a `title` object and are shown in the reader's language. */
 const pTitle = (p) => (p.title ? t(p.title) : esc(p.name));
 const inCat = (cid) => PRODUCTS.filter((p) => p.category === cid).sort((a, b) => (a.order || 99) - (b.order || 99));
@@ -337,12 +337,12 @@ ${header(CATS, PRODUCTS, 0)}
           </video>
           <button class="film__play" type="button" data-film-play aria-label="Film abspielen">
             <span class="film__btn" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span>
-<span class="film__cover" aria-hidden="true"><b>${swx('Wo der Weg endet,', 'Where the road ends,', '路的尽头，')}<br>${swx('fängt er erst an.', 'it only begins.', '才是它的起点。')}</b><i>${swx('Lynx M20 S · 68 Sekunden im Gelände', 'Lynx M20 S · 68 seconds off-road', 'Lynx M20 S · 68 秒野外实拍')}</i></span>
+<span class="film__cover" aria-hidden="true"><b>${swx('Wo der Weg endet,', 'Where the road ends,', '路的尽头，')}<br>${swx('fängt er erst an.', 'it only begins.', '才是它的起点。')}</b><i>${swx('NIC-M20 S · 68 Sekunden im Gelände', 'NIC-M20 S · 68 seconds off-road', 'NIC-M20 S · 68 秒野外实拍')}</i></span>
             <span class="film__label">${swx('Film ansehen · 1:08', 'Watch the film · 1:08', '观看影片 · 1:08')}</span>
           </button>
           <span class="film__tag" aria-hidden="true">NIC · FILM 01</span>
         </div></div>
-        <figcaption>${swx('Lynx M20 S — Wasser, Wald, Hang, Straße.', 'Lynx M20 S — water, forest, slope, road.', 'Lynx M20 S——涉水、林地、陡坡、公路。')}</figcaption>
+        <figcaption>${swx('NIC-M20 S — Wasser, Wald, Hang, Straße.', 'NIC-M20 S — water, forest, slope, road.', 'NIC-M20 S——涉水、林地、陡坡、公路。')}</figcaption>
       </figure>
     </div>
   </section>
@@ -364,12 +364,12 @@ ${header(CATS, PRODUCTS, 0)}
           </video>
           <button class="film__play" type="button" data-film-play aria-label="Film abspielen">
             <span class="film__btn" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span>
-            <span class="film__cover" aria-hidden="true"><b>${swx('Balance', 'Balance', '一招一式，')}<br>${swx('in jeder Bewegung.', 'in every move.', '全靠平衡。')}</b><i>${swx('Humanoid DR02 · 49 Sekunden', 'Humanoid DR02 · 49 seconds', '人形机器人 DR02 · 49 秒')}</i></span>
+            <span class="film__cover" aria-hidden="true"><b>${swx('Balance', 'Balance', '一招一式，')}<br>${swx('in jeder Bewegung.', 'in every move.', '全靠平衡。')}</b><i>${swx('Humanoid NIC-H02 · 49 Sekunden', 'Humanoid NIC-H02 · 49 seconds', '人形机器人 NIC-H02 · 49 秒')}</i></span>
             <span class="film__label">${swx('Film ansehen · 0:49', 'Watch the film · 0:49', '观看影片 · 0:49')}</span>
           </button>
           <span class="film__tag" aria-hidden="true">NIC · FILM 02</span>
         </div></div>
-        <figcaption>${swx('Humanoid DR02 — IP66, für jedes Wetter. Jetzt anfragen.', 'DR02 humanoid — IP66, for any weather. Enquire now.', 'DR02 人形机器人——IP66 全天候作业，现已接受询价。')} <a class="link" href="produkte/humanoid-dr02.html">DR02 ${ICON.arrow}</a></figcaption>
+        <figcaption>${swx('Humanoid NIC-H02 — IP66, für jedes Wetter. Jetzt anfragen.', 'NIC-H02 humanoid — IP66, for any weather. Enquire now.', 'NIC-H02 人形机器人——IP66 全天候作业，现已接受询价。')} <a class="link" href="produkte/humanoid-nic-h02.html">NIC-H02 ${ICON.arrow}</a></figcaption>
       </figure>
     </div>
   </section>
@@ -559,7 +559,7 @@ ${header(CATS, PRODUCTS, 1)}
           <div class="cfilter__tools">
             <label class="cfilter__search">
               <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-              <input type="search" data-cf-search data-attr="placeholder" data-de="Modell suchen, z. B. X30" data-en="Search model, e.g. X30" data-zh="搜索型号，例如 X30" placeholder="Modell suchen, z. B. X30" aria-label="Suche">
+              <input type="search" data-cf-search data-attr="placeholder" data-de="Modell suchen, z. B. NIC-30" data-en="Search model, e.g. NIC-30" data-zh="搜索型号，例如 NIC-30" placeholder="Modell suchen, z. B. NIC-30" aria-label="Suche">
             </label>
             <select data-cf-use aria-label="Einsatzbereich">
               <option value="" data-de="Alle Einsatzbereiche" data-en="All applications" data-zh="全部应用">Alle Einsatzbereiche</option>
@@ -1390,56 +1390,56 @@ ${scripts(1)}`;
 
 /* ======================================================= HEIMROBOTER ==== */
 const HOME_MOMENTS = [
-  { img: 'home-family', models: 'T1 · Q1', status: 'live',
+  { img: 'home-family', models: 'NIC-T1 · NIC-N1', status: 'live',
     t: ['Ein Gespräch mit Oma und Opa', 'A chat with grandma and grandpa', '陪爷爷奶奶聊聊天'],
     d: ['Der Roboter spricht von sich aus an, erkennt die Familie am Gesicht, merkt sich Vorlieben und Gesprächsthemen, spielt Musik und Ratespiele. Ein Gesprächspartner, der nie ungeduldig wird — kein Ersatz für Besuch, aber ein Anlass mehr zum Lachen.',
         'The robot starts conversations, recognises family members by face, remembers preferences and topics, plays music and guessing games. A conversation partner who never runs out of patience — no substitute for a visit, but one more reason to laugh.',
         '机器人会主动搭话，认得出家里每个人，记得住喜好和聊过的话题，还会放音乐、玩猜谜游戏。一个永远有耐心的聊天对象——代替不了家人探望，却能让家里多一些笑声。'] },
-  { img: 'home-hand', models: 'T1 · T1 Pro', status: 'live',
+  { img: 'home-hand', models: 'NIC-T1 · NIC-T1 Pro', status: 'live',
     t: ['Hand in Hand unterwegs', 'Out and about, hand in hand', '牵着手一起走'],
-    d: ['Der T1 lässt sich an der Hand führen und rollt im Schritttempo mit — durch die Wohnung, den Garten oder in den Park. Er begleitet, er stützt nicht: Körpergewicht trägt der Roboter nicht.',
-        'The T1 can be led by the hand and rolls along at walking pace — through the flat, the garden or the park. It accompanies; it does not support: the robot does not carry a person’s weight.',
-        'T1 可以牵着手，按步行速度跟着走——在家里、院子里，或者去公园。它是陪伴，不是助行：机器人不能承受人的体重。'] },
-  { img: 'home-stairs', models: 'T1 Pro', status: 'live',
+    d: ['Der NIC-T1 lässt sich an der Hand führen und rollt im Schritttempo mit — durch die Wohnung, den Garten oder in den Park. Er begleitet, er stützt nicht: Körpergewicht trägt der Roboter nicht.',
+        'The NIC-T1 can be led by the hand and rolls along at walking pace — through the flat, the garden or the park. It accompanies; it does not support: the robot does not carry a person’s weight.',
+        'NIC-T1 可以牵着手，按步行速度跟着走——在家里、院子里，或者去公园。它是陪伴，不是助行：机器人不能承受人的体重。'] },
+  { img: 'home-stairs', models: 'NIC-T1 Pro', status: 'live',
     t: ['Auch auf der Treppe dabei', 'Keeps up on the stairs too', '楼梯也跟得上'],
     d: ['Die Pro-Version erkennt die Treppe, verwandelt sich selbstständig vom Rad-Bein-Modus in den Vierbeiner und folgt nach oben oder unten — auf die Terrasse, in den Keller, zur Haustür.',
         'The Pro edition recognises the stairs, transforms by itself from wheel-legged mode into a quadruped and follows up or down — to the terrace, the cellar, the front door.',
         'Pro 版能识别楼梯，自动从轮足形态变成四足，跟着人上楼下楼——去露台、去地下室、到家门口。'] },
-  { img: 'home-camp', models: 'T1 Pro', status: 'live',
+  { img: 'home-camp', models: 'NIC-T1 Pro', status: 'live',
     t: ['Die Hände frei', 'Hands free', '腾出双手'],
     d: ['Korb aufsetzen, bis zu 3 kg hinein — Getränke, eine Decke, der kleine Einkauf. Die Pro-Version folgt mit Last; ein- und ausladen tun Sie selbst.',
         'Put on the basket and load up to 3 kg — drinks, a blanket, a little shopping. The Pro edition follows with the load; you do the loading and unloading.',
         '装上载物筐，放进 3 kg 以内的东西——饮料、毯子、顺手买的小物件。Pro 版会载着东西跟随，装卸需要人来完成。'] },
-  { img: 'home-night', models: 'T1 · T1 Pro', status: 'live',
+  { img: 'home-night', models: 'NIC-T1 · NIC-T1 Pro', status: 'live',
     t: ['Abends mit Licht nach Hause', 'Home with a light in the evening', '晚上有灯陪着回家'],
     d: ['Der eingebaute Scheinwerfer leuchtet den Weg beim Abendspaziergang oder vom Auto bis zur Haustür aus — und macht den Roboter selbst gut sichtbar.',
         'The built-in searchlight lights the path on an evening walk or from the car to the front door — and makes the robot itself easy to see.',
         '内置探照灯照亮傍晚散步的小路，或者从停车处到家门口的那一段——也让机器人自己更显眼。'] },
-  { img: 'home-study', models: 'T1 · Q1', status: 'live',
+  { img: 'home-study', models: 'NIC-T1 · NIC-N1', status: 'live',
     t: ['Lernen mit Geduld', 'Learning with patience', '耐心的学习伙伴'],
     d: ['Englisch-Sprechtraining mit Untertiteln, grafisches Programmieren, ein KI-Grundkurs und Antworten auf jede „Warum?“-Frage. Der Roboter wird nicht müde — die Aufsicht bleibt bei den Eltern.',
         'Spoken-English practice with subtitles, graphical programming, an AI basics course and answers to every “why?”. The robot never tires — supervision stays with the parents.',
         '带字幕的英语口语练习、图形化编程、AI 启蒙课，还有对每一个“为什么”的回答。机器人不会累——但看护仍由家长负责。'] },
-  { img: 'q1-party', models: 'Q1', status: 'live',
+  { img: 'q1-party', models: 'NIC-N1', status: 'live',
     t: ['Zusammen tanzen, zusammen spielen', 'Dance together, play together', '一起跳舞、一起玩'],
-    d: ['Der Q1 tanzt ganze Choreografien mit 22 Gelenken, spielt Sprachspiele und lernt neue Bewegungen, wenn man ihm die Arme führt — der Mittelpunkt jedes Familienfests.',
-        'The Q1 dances full choreographies with 22 joints, plays word games and learns new moves when you guide its arms — the centre of every family party.',
-        'Q1 用 22 个关节跳完整支舞，陪玩语言游戏，握着它的手臂带一遍就能学会新动作——家庭聚会的焦点。'] },
-  { img: 'q1-draw', models: 'Q1', status: 'live',
+    d: ['Der NIC-N1 tanzt ganze Choreografien mit 22 Gelenken, spielt Sprachspiele und lernt neue Bewegungen, wenn man ihm die Arme führt — der Mittelpunkt jedes Familienfests.',
+        'The NIC-N1 dances full choreographies with 22 joints, plays word games and learns new moves when you guide its arms — the centre of every family party.',
+        'NIC-N1 用 22 个关节跳完整支舞，陪玩语言游戏，握着它的手臂带一遍就能学会新动作——家庭聚会的焦点。'] },
+  { img: 'q1-draw', models: 'NIC-N1', status: 'live',
     t: ['Fantasie in Bewegung', 'Bring imagination to life', '让想象动起来'],
-    d: ['Kinder erfinden Geschichten, der Q1 spielt sie mit Gesten und Stimme nach. Aussehen, Charakter und Bewegungen des Roboters lassen sich selbst gestalten — jedes Kind bekommt seinen eigenen Q1.',
-        'Children make up stories and the Q1 acts them out with gestures and voice. The robot’s look, character and moves can be designed yourself — every child gets their own Q1.',
-        '孩子编故事，Q1 用动作和声音演出来。机器人的外观、性格和动作都能自己设计——每个孩子都能拥有属于自己的 Q1。'] },
-  { img: 'home-call', models: 'T1 · T1 Pro', status: 'ota',
+    d: ['Kinder erfinden Geschichten, der NIC-N1 spielt sie mit Gesten und Stimme nach. Aussehen, Charakter und Bewegungen des Roboters lassen sich selbst gestalten — jedes Kind bekommt seinen eigenen NIC-N1.',
+        'Children make up stories and the NIC-N1 acts them out with gestures and voice. The robot’s look, character and moves can be designed yourself — every child gets their own NIC-N1.',
+        '孩子编故事，NIC-N1 用动作和声音演出来。机器人的外观、性格和动作都能自己设计——每个孩子都能拥有属于自己的 NIC-N1。'] },
+  { img: 'home-call', models: 'NIC-T1 · NIC-T1 Pro', status: 'ota',
     t: ['Kurz nach Hause schauen', 'Checking in at home', '远程看看家里'],
     d: ['Videoanrufe zwischen Roboter und Familie sowie Erinnerungen an Termine und Medikamenten-Uhrzeiten sind vom Hersteller angekündigt und kommen per Software-Update. Wir bestätigen den Stand bei Lieferung.',
         'Video calls between the robot and the family, and reminders for appointments and medication times, are announced by the manufacturer and will arrive via software update. We confirm the status at delivery.',
         '机器人与家人之间的远程音视频通话、日程和吃药时间提醒，厂商已公布，将通过后续 OTA 升级提供。交付时我们会确认当前状态。'] },
-  { img: 'q1-dev', models: 'Q1 Explorer · T1 Pro', status: 'live',
+  { img: 'q1-dev', models: 'NIC-N1 Explorer · NIC-T1 Pro', status: 'live',
     t: ['Für Tüftler und Entwickler', 'For tinkerers and developers', '给爱折腾的开发者'],
-    d: ['Q1 Explorer öffnet SDK, HDK und USB-, Netzwerk- und Stromanschlüsse; T1 Pro bringt ein SDK und einen NVIDIA Orin Nano mit. Eigene Skills, eigene Bewegungen, eigene Anwendungen.',
-        'Q1 Explorer opens SDK, HDK plus USB, network and power ports; T1 Pro adds an SDK and an NVIDIA Orin Nano. Your own skills, your own moves, your own applications.',
-        'Q1 探索版开放 SDK、HDK 以及 USB、网口和供电接口；T1 Pro 提供 SDK 并搭载 Orin Nano。自己写技能、编动作、做应用。'] }
+    d: ['NIC-N1 Explorer öffnet SDK, HDK und USB-, Netzwerk- und Stromanschlüsse; NIC-T1 Pro bringt ein SDK und einen NVIDIA Orin Nano mit. Eigene Skills, eigene Bewegungen, eigene Anwendungen.',
+        'NIC-N1 Explorer opens SDK, HDK plus USB, network and power ports; NIC-T1 Pro adds an SDK and an NVIDIA Orin Nano. Your own skills, your own moves, your own applications.',
+        'NIC-N1 探索版开放 SDK、HDK 以及 USB、网口和供电接口；NIC-T1 Pro 提供 SDK 并搭载 Orin Nano。自己写技能、编动作、做应用。'] }
 ];
 
 function buildHomeRobots() {
@@ -1473,7 +1473,7 @@ function buildHomeRobots() {
 
   const html = `${head({
     title: 'Heimroboter',
-    description: 'Heimroboter von NIC Robotics: der Humanoid Q1 und der wandelbare Begleitroboter T1 — für Gespräch, Spiel, Lernen und Spaziergang. Technische Daten, Alltagsszenen und Angebotsanfrage.',
+    description: 'Heimroboter von NIC Robotics: der Humanoid NIC-N1 und der wandelbare Begleitroboter NIC-T1 — für Gespräch, Spiel, Lernen und Spaziergang. Technische Daten, Alltagsszenen und Angebotsanfrage.',
     path: '/produkte/heimroboter.html',
     image: '/assets/img/scenes/home-living.jpg',
     depth: 1
@@ -1495,7 +1495,7 @@ ${header(CATS, PRODUCTS, 1)}
           <a class="btn btn--lg btn--arrow" href="#modelle">${swx('Modelle ansehen', 'See the models', '查看机型')} ${ICON.arrow}</a>
         </div>
       </div>
-      <figure class="hm-hero__img">${pic('home-living', 'Familie im Wohnzimmer mit Heimroboter T1', true)}</figure>
+      <figure class="hm-hero__img">${pic('home-living', 'Familie im Wohnzimmer mit Heimroboter NIC-T1', true)}</figure>
     </div>
   </section>
 
@@ -1509,7 +1509,7 @@ ${header(CATS, PRODUCTS, 1)}
 
       <div class="vtable-wrap reveal mt-l">
         <table class="vtable hm-cmp">
-          <thead><tr><th scope="col"></th><th scope="col"><a href="${r}produkte/${q1.slug}.html">Q1</a></th><th scope="col"><a href="${r}produkte/${t1.slug}.html">T1</a></th></tr></thead>
+          <thead><tr><th scope="col"></th><th scope="col"><a href="${r}produkte/${q1.slug}.html">NIC-N1</a></th><th scope="col"><a href="${r}produkte/${t1.slug}.html">NIC-T1</a></th></tr></thead>
           <tbody>${cmp.map(([k, a, b]) => `<tr><th scope="row">${X(k)}</th><td>${X(a)}</td><td>${X(b)}</td></tr>`).join('')}</tbody>
         </table>
       </div>
@@ -1555,15 +1555,15 @@ ${header(CATS, PRODUCTS, 1)}
     <div class="wrap">
       <div class="panel reveal" style="display:flex;flex-wrap:wrap;gap:var(--gap);align-items:center;justify-content:space-between">
         <div style="max-width:52ch">
-          <h3 style="font-size:var(--step-1);margin-bottom:.4rem">${swx('Fragen zu Q1 oder T1?', 'Questions about Q1 or T1?', '想进一步了解 Q1 或 T1？')}</h3>
+          <h3 style="font-size:var(--step-1);margin-bottom:.4rem">${swx('Fragen zu NIC-N1 oder NIC-T1?', 'Questions about NIC-N1 or NIC-T1?', '想进一步了解 NIC-N1 或 NIC-T1？')}</h3>
           <p class="t-small t-muted">${swx(
             'Schicken Sie uns Ihre Anfrage — wir melden uns mit Preis, Lieferzeit und dem aktuellen Softwarestand.',
             'Send us your inquiry — we will reply with price, lead time and the current software status.',
             '把询价发给我们，我们会回复价格、交期和当前的软件版本情况。')}</p>
         </div>
         <div class="cluster">
-          <button class="btn btn--lg btn--inq" type="button" data-inq-add="t1">${swx('T1 anfragen', 'Enquire T1', '询价 T1')}</button>
-          <button class="btn btn--lg btn--ghost btn--inq" type="button" data-inq-add="q1">${swx('Q1 anfragen', 'Enquire Q1', '询价 Q1')}</button>
+          <button class="btn btn--lg btn--inq" type="button" data-inq-add="t1">${swx('NIC-T1 anfragen', 'Enquire NIC-T1', '询价 NIC-T1')}</button>
+          <button class="btn btn--lg btn--ghost btn--inq" type="button" data-inq-add="q1">${swx('NIC-N1 anfragen', 'Enquire NIC-N1', '询价 NIC-N1')}</button>
         </div>
       </div>
     </div>
@@ -1654,16 +1654,16 @@ ${header(CATS, PRODUCTS, 1)}
           <a class="btn btn--lg btn--arrow" href="#modelle">${swx('Modelle ansehen', 'See the models', '查看机型')} ${ICON.arrow}</a>
         </div>
       </div>
-      <figure class="hm-hero__img">${pic2('c5-room', 'Reinigungsroboter C5 mit Station')}</figure>
+      <figure class="hm-hero__img">${pic2('c5-room', 'Reinigungsroboter NIC-C5 mit Station')}</figure>
     </div>
   </section>
 
   <section class="section section--tight" style="padding-top:0">
     <div class="wrap">
       <dl class="cl-facts reveal">
-        <div><dd>1.980 m²/h</dd><dt>${swx('Flächenleistung theoretisch (C5)', 'Theoretical area performance (C5)', '理论清洁效率（C5）')}</dt></div>
+        <div><dd>1.980 m²/h</dd><dt>${swx('Flächenleistung theoretisch (NIC-C5)', 'Theoretical area performance (NIC-C5)', '理论清洁效率（NIC-C5）')}</dt></div>
         <div><dd>3 in 1</dd><dt>${swx('Kehren · Scheuern · Wischen', 'Sweep · scrub · mop', '扫地 · 洗地 · 尘推')}</dt></div>
-        <div><dd>600 mm</dd><dt>${swx('schmalster Durchgang (C4)', 'narrowest passage (C4)', '最窄通过宽度（C4）')}</dt></div>
+        <div><dd>600 mm</dd><dt>${swx('schmalster Durchgang (NIC-C4)', 'narrowest passage (NIC-C4)', '最窄通过宽度（NIC-C4）')}</dt></div>
         <div><dd>0 ${swx('Handgriffe', 'touches', '人工')}</dd><dt>${swx('Laden, Wasser, Tankreinigung an der Station', 'charging, water, tank rinse at the station', '充电、加排水、清洗水箱全由工作站完成')}</dt></div>
       </dl>
     </div>
@@ -1673,7 +1673,7 @@ ${header(CATS, PRODUCTS, 1)}
     <div class="wrap">
       <div class="section-head reveal">
         <p class="kicker">${swx('Modelle', 'Models', '机型')}</p>
-        <h2>${swx('C4 für enge Wege, C5 für große Flächen.', 'C4 for narrow routes, C5 for large areas.', '窄通道选 C4，大场地选 C5。')}</h2>
+        <h2>${swx('NIC-C4 für enge Wege, NIC-C5 für große Flächen.', 'NIC-C4 for narrow routes, NIC-C5 for large areas.', '窄通道选 NIC-C4，大场地选 NIC-C5。')}</h2>
       </div>
       <div class="product-grid hm-grid">${prods.map((p) => productCard(p, 1)).join('')}
 
@@ -1700,12 +1700,12 @@ ${header(CATS, PRODUCTS, 1)}
       <div class="hm-limits reveal">
         <div>
           <p class="kicker">${swx('Vorab prüfen', 'Check first', '先确认')}</p>
-          <h2>${swx('Passt C4 oder C5 zu Ihrer Fläche?', 'Does the C4 or C5 suit your floor?', 'C4 或 C5 适合您的场地吗？')}</h2>
+          <h2>${swx('Passt NIC-C4 oder NIC-C5 zu Ihrer Fläche?', 'Does the NIC-C4 or NIC-C5 suit your floor?', 'NIC-C4 或 NIC-C5 适合您的场地吗？')}</h2>
           <p class="t-muted">${swx('Diese Punkte klären wir bei der Begehung — vor dem Angebot.', 'We clarify these points during the site visit — before the quote.', '这些问题我们会在报价前的现场勘察中确认。')}</p>
         </div>
         <ul>
-          <li>${swx('Nur Innenbereich und Hartböden — nicht für Außenflächen, Kühlhäuser oder Teppich. C5: 0–40 °C, IPX3.', 'Indoors and hard floors only — not for outdoor areas, cold stores or carpet. C5: 0–40 °C, IPX3.', '仅限室内硬质地面——不适用于室外、冷库和地毯。C5：0–40 °C，IPX3。')}</li>
-          <li>${swx('Durchgänge ab 600 mm (C4) bzw. 800 mm (C5); beim C5 Schwellen bis 15 mm und Steigungen bis 2 %.', 'Passages from 600 mm (C4) or 800 mm (C5); for the C5 thresholds up to 15 mm and slopes up to 2 %.', '通道宽度 C4 ≥600 mm、C5 ≥800 mm；C5 门槛 ≤15 mm、坡度 ≤2%。')}</li>
+          <li>${swx('Nur Innenbereich und Hartböden — nicht für Außenflächen, Kühlhäuser oder Teppich. NIC-C5: 0–40 °C, IPX3.', 'Indoors and hard floors only — not for outdoor areas, cold stores or carpet. NIC-C5: 0–40 °C, IPX3.', '仅限室内硬质地面——不适用于室外、冷库和地毯。NIC-C5：0–40 °C，IPX3。')}</li>
+          <li>${swx('Durchgänge ab 600 mm (NIC-C4) bzw. 800 mm (NIC-C5); beim NIC-C5 Schwellen bis 15 mm und Steigungen bis 2 %.', 'Passages from 600 mm (NIC-C4) or 800 mm (NIC-C5); for the NIC-C5 thresholds up to 15 mm and slopes up to 2 %.', '通道宽度 NIC-C4 ≥600 mm、NIC-C5 ≥800 mm；NIC-C5 门槛 ≤15 mm、坡度 ≤2%。')}</li>
           <li>${swx('Hartböden: Beton, Marmor, Epoxid, PVC, Hartstoffestrich.', 'Hard floors: concrete, marble, epoxy, PVC, hard-aggregate screed.', '硬质地面：水泥、大理石、环氧、PVC、金刚砂。')}</li>
           <li>${swx('Station mit 230 V; Wasseranschluss oder optionaler mobiler Tank. Für Aufzug und Türen klären wir die Schnittstellen mit Ihrer Haustechnik.', 'Station on 230 V; water connection or optional mobile tank. We clarify lift and door interfaces with your building services.', '工作站需 230 V 供电；接水管或选配移动水箱。电梯和门禁接口我们会与您的物业工程部对接。')}</li>
         </ul>
@@ -1731,19 +1731,19 @@ const RS_NEEDS = [
     opt: ['VENTURE oder PRO, wenn ein eigener Rechner per Ethernet angebunden wird. Zugriff auf Gelenkebene und nutzbare Regelfrequenz: vom Hersteller zu bestätigen.', 'VENTURE or PRO if you connect your own computer over Ethernet. Joint-level access and usable control rate: to be confirmed by the manufacturer.', '如需通过以太网连接自有计算机，建议 VENTURE 或 PRO。关节级访问与可用控制频率：待厂家确认。'] },
   { id: 'wahrnehmung',
     models: ['lite3', 'lynx-m20-pro'],
-    why: ['Lite3 LIDAR mit autonomer Navigation, PRO mit aktiver Hindernisvermeidung nach vorn; Lynx M20 Pro mit dreifachem Industrierechner, Gigabit-Ethernet und USB 3.0.', 'Lite3 LIDAR with autonomous navigation, PRO with forward active obstacle avoidance; Lynx M20 Pro with three industrial computers, Gigabit Ethernet and USB 3.0.', 'Lite3 LIDAR 版具备自主导航，PRO 版具备前向主动避障；Lynx M20 Pro 配备三台工业计算单元、千兆以太网与 USB 3.0。'],
-    opt: ['Lite3 LIDAR oder PRO; beim M20 Pro eigene Sensoren über die Datenschnittstellen. SDK- und ROS-Umfang für M20: vom Hersteller zu bestätigen.', 'Lite3 LIDAR or PRO; on the M20 Pro, own sensors via the data interfaces. SDK and ROS scope for M20: to be confirmed by the manufacturer.', 'Lite3 选 LIDAR 或 PRO 版；M20 Pro 可通过数据接口接入自有传感器。M20 的 SDK 与 ROS 支持范围：待厂家确认。'] },
+    why: ['NIC-L3 LIDAR mit autonomer Navigation, PRO mit aktiver Hindernisvermeidung nach vorn; NIC-M20 Pro mit dreifachem Industrierechner, Gigabit-Ethernet und USB 3.0.', 'NIC-L3 LIDAR with autonomous navigation, PRO with forward active obstacle avoidance; NIC-M20 Pro with three industrial computers, Gigabit Ethernet and USB 3.0.', 'NIC-L3 LIDAR 版具备自主导航，PRO 版具备前向主动避障；NIC-M20 Pro 配备三台工业计算单元、千兆以太网与 USB 3.0。'],
+    opt: ['NIC-L3 LIDAR oder PRO; beim NIC-M20 Pro eigene Sensoren über die Datenschnittstellen. SDK- und ROS-Umfang für NIC-M20: vom Hersteller zu bestätigen.', 'NIC-L3 LIDAR or PRO; on the NIC-M20 Pro, own sensors via the data interfaces. SDK and ROS scope for NIC-M20: to be confirmed by the manufacturer.', 'NIC-L3 选 LIDAR 或 PRO 版；NIC-M20 Pro 可通过数据接口接入自有传感器。NIC-M20 的 SDK 与 ROS 支持范围：待厂家确认。'] },
   { id: 'manipulation',
     models: ['x30', 'x50', 'dr02', 'q1'],
-    why: ['X30 und X50 tragen 20 bzw. 50 kg dauerhaft und bieten damit Reserve für einen Arm samt Rechner. DR02: Humanoid mit 275 TOPS Rechenleistung (optional 2.070 TOPS). Q1: kleiner Humanoid mit 22 Freiheitsgraden und SDK/HDK in der Explorer-Version.', 'X30 and X50 carry 20 and 50 kg continuously, leaving reserve for an arm plus computer. DR02: humanoid with 275 TOPS computing (2,070 TOPS optional). Q1: small humanoid with 22 degrees of freedom and SDK/HDK in the Explorer edition.', 'X30 与 X50 可持续负载 20 kg 和 50 kg，为加装机械臂与计算单元留有余量。DR02：人形机器人，标配 275 TOPS 算力（可选 2070 TOPS）。Q1：22 自由度小型人形，探索版提供 SDK/HDK。'],
+    why: ['NIC-30 und NIC-50 tragen 20 bzw. 50 kg dauerhaft und bieten damit Reserve für einen Arm samt Rechner. NIC-H02: Humanoid mit 275 TOPS Rechenleistung (optional 2.070 TOPS). NIC-N1: kleiner Humanoid mit 22 Freiheitsgraden und SDK/HDK in der Explorer-Version.', 'NIC-30 and NIC-50 carry 20 and 50 kg continuously, leaving reserve for an arm plus computer. NIC-H02: humanoid with 275 TOPS computing (2,070 TOPS optional). NIC-N1: small humanoid with 22 degrees of freedom and SDK/HDK in the Explorer edition.', 'NIC-30 与 NIC-50 可持续负载 20 kg 和 50 kg，为加装机械臂与计算单元留有余量。NIC-H02：人形机器人，标配 275 TOPS 算力（可选 2070 TOPS）。NIC-N1：22 自由度小型人形，探索版提供 SDK/HDK。'],
     opt: ['Arm, Greifer und deren mechanische und elektrische Anbindung sind nicht Teil des Datenblatts — Montagepunkte, Stromversorgung und Schnittstellen: vom Hersteller zu bestätigen.', 'Arm, gripper and their mechanical and electrical integration are not part of the datasheet — mounting points, power supply and interfaces: to be confirmed by the manufacturer.', '机械臂、夹爪及其机械与电气接入不在数据表范围内——安装位、供电与接口：待厂家确认。'] },
   { id: 'interaktion',
     models: ['lite3', 'q1'],
-    why: ['Lite3: Sprachsteuerung, visuelles Folgen und Formationen mit mehreren Geräten laut Datenblatt — klein genug für Studien mit Probanden. Q1: Sprache, Bild, Berührung und Gesichtserkennung in einem 88 cm großen Humanoiden.', 'Lite3: voice control, visual following and multi-unit formations per datasheet — small enough for studies with participants. Q1: voice, vision, touch and face recognition in an 88 cm humanoid.', 'Lite3：数据表列明语音控制、视觉跟随与多机编队，体型小，适合有受试者参与的研究。Q1：88 cm 人形，集语音、视觉、触摸与人脸识别于一身。'],
-    opt: ['Für Mehrroboter-Versuche mehrere Lite3 derselben Version. Zugriff auf Rohdaten von Kamera und Mikrofon sowie Datenschutz-Einstellungen: vom Hersteller zu bestätigen.', 'For multi-robot experiments, several Lite3 of the same version. Access to raw camera and microphone data and privacy settings: to be confirmed by the manufacturer.', '多机实验建议选用同一版本的多台 Lite3。摄像头与麦克风原始数据的访问方式及隐私设置：待厂家确认。'] },
+    why: ['NIC-L3: Sprachsteuerung, visuelles Folgen und Formationen mit mehreren Geräten laut Datenblatt — klein genug für Studien mit Probanden. NIC-N1: Sprache, Bild, Berührung und Gesichtserkennung in einem 88 cm großen Humanoiden.', 'NIC-L3: voice control, visual following and multi-unit formations per datasheet — small enough for studies with participants. NIC-N1: voice, vision, touch and face recognition in an 88 cm humanoid.', 'NIC-L3：数据表列明语音控制、视觉跟随与多机编队，体型小，适合有受试者参与的研究。NIC-N1：88 cm 人形，集语音、视觉、触摸与人脸识别于一身。'],
+    opt: ['Für Mehrroboter-Versuche mehrere NIC-L3 derselben Version. Zugriff auf Rohdaten von Kamera und Mikrofon sowie Datenschutz-Einstellungen: vom Hersteller zu bestätigen.', 'For multi-robot experiments, several NIC-L3 of the same version. Access to raw camera and microphone data and privacy settings: to be confirmed by the manufacturer.', '多机实验建议选用同一版本的多台 NIC-L3。摄像头与麦克风原始数据的访问方式及隐私设置：待厂家确认。'] },
   { id: 'feld',
     models: ['x30', 'x50', 'lynx-m20s'],
-    why: ['X30: IP67, −20 °C bis 55 °C, 20 kg Nutzlast, SDK für C++ / Python laut Datenblatt. X50: 50 kg Dauerlast für schwere Messtechnik. Lynx M20 S: IP67, bis 35 kg Nutzlast, Gigabit-Ethernet, USB und GMSL.', 'X30: IP67, −20 °C to 55 °C, 20 kg payload, SDK for C++ / Python per datasheet. X50: 50 kg continuous payload for heavy instruments. Lynx M20 S: IP67, up to 35 kg payload, Gigabit Ethernet, USB and GMSL.', 'X30：IP67，−20 °C 至 55 °C，20 kg 负载，数据表列明 C++ / Python SDK。X50：持续负载 50 kg，可搭载较重的测量设备。Lynx M20 S：IP67，负载最高 35 kg，千兆以太网、USB 与 GMSL。'],
+    why: ['NIC-30: IP67, −20 °C bis 55 °C, 20 kg Nutzlast, SDK für C++ / Python laut Datenblatt. NIC-50: 50 kg Dauerlast für schwere Messtechnik. NIC-M20 S: IP67, bis 35 kg Nutzlast, Gigabit-Ethernet, USB und GMSL.', 'NIC-30: IP67, −20 °C to 55 °C, 20 kg payload, SDK for C++ / Python per datasheet. NIC-50: 50 kg continuous payload for heavy instruments. NIC-M20 S: IP67, up to 35 kg payload, Gigabit Ethernet, USB and GMSL.', 'NIC-30：IP67，−20 °C 至 55 °C，20 kg 负载，数据表列明 C++ / Python SDK。NIC-50：持续负载 50 kg，可搭载较重的测量设备。NIC-M20 S：IP67，负载最高 35 kg，千兆以太网、USB 与 GMSL。'],
     opt: ['Nutzlast-Halterung und Stromversorgung für eigene Messtechnik klären wir mit Ihnen vor dem Angebot.', 'We clarify payload mounting and power for your own instruments with you before quoting.', '自有测量设备的安装与供电方案，我们会在报价前与您确认。'] },
   { id: 'lehre',
     models: ['lite3'],
@@ -1786,7 +1786,7 @@ function buildResearch() {
 
   const html = `${head({
     title: 'Forschung & Lehre',
-    description: 'Offene Roboterplattformen für Hochschulen und Forschungsinstitute: Lite3, X30 und Lynx M20 für Bewegungsregelung, Wahrnehmung, Feldforschung und Lehre — mit Unterlagen und Service in Deutschland.',
+    description: 'Offene Roboterplattformen für Hochschulen und Forschungsinstitute: NIC-L3, NIC-30 und NIC-M20 für Bewegungsregelung, Wahrnehmung, Feldforschung und Lehre — mit Unterlagen und Service in Deutschland.',
     path: '/forschung/',
     image: '/assets/img/scenes/lite3-hero.jpg',
     depth: 1
@@ -1976,7 +1976,7 @@ const ROI_CALCS = [
     ] },
   { id: 'reinigung', ic: 'garantie', kind: 'clean',
     t: ['Gewerbliche Reinigung', 'Commercial cleaning', '商业清洁'],
-    q: ['Bodenreinigung großer Flächen mit C4 oder C5.', 'Floor cleaning of large areas with C4 or C5.', '用 C4 或 C5 清洁大面积地面。'],
+    q: ['Bodenreinigung großer Flächen mit NIC-C4 oder NIC-C5.', 'Floor cleaning of large areas with NIC-C4 or NIC-C5.', '用 NIC-C4 或 NIC-C5 清洁大面积地面。'],
     prods: ['c4', 'c5'],
     groups: [
       [['Investition', 'Investment', '投入'], [F('preis'), F('anzahl')]],
@@ -1989,7 +1989,7 @@ const ROI_CALCS = [
         ['lohn', ['Stundenlohn (brutto) oder Verrechnungssatz', 'Hourly wage (gross) or billing rate', '时薪（税前）或外包单价'], '€/h', 15, ['Branchenmindestlohn Gebäudereinigung, Lohngruppe 1, seit 01.01.2026', 'Sector minimum wage, building cleaning, wage group 1, since 01.01.2026', '德国清洁行业最低工资（工资组 1），2026 年 1 月 1 日起'], {}]
       ]],
       [['Weitere Annahmen', 'More assumptions', '更多假设'], [
-        ['leistRobot', ['Flächenleistung Roboter (Praxis)', 'Robot area rate (in practice)', '机器人实际清洁效率'], 'm²/h', 350, ['Praxis-Richtwert 200–800 m²/h laut Branchen-Fallstudie; Herstellerangabe theoretisch bis 1.400 (C4) bzw. 1.980 m²/h (C5).', 'Practical guide value 200–800 m²/h per industry case study; manufacturer figure theoretically up to 1,400 (C4) or 1,980 m²/h (C5).', '行业实测参考 200–800 m²/h；厂家理论值最高 1,400（C4）/ 1,980 m²/h（C5）。'], { adv: true }],
+        ['leistRobot', ['Flächenleistung Roboter (Praxis)', 'Robot area rate (in practice)', '机器人实际清洁效率'], 'm²/h', 350, ['Praxis-Richtwert 200–800 m²/h laut Branchen-Fallstudie; Herstellerangabe theoretisch bis 1.400 (NIC-C4) bzw. 1.980 m²/h (NIC-C5).', 'Practical guide value 200–800 m²/h per industry case study; manufacturer figure theoretically up to 1,400 (NIC-C4) or 1,980 m²/h (NIC-C5).', '行业实测参考 200–800 m²/h；厂家理论值最高 1,400（NIC-C4）/ 1,980 m²/h（NIC-C5）。'], { adv: true }],
         ['rest', ['Manuelle Restfläche', 'Manual remainder', '仍需人工的面积'], '%', 10, ['Ränder, Ecken, verstellte Bereiche. Laut Fallstudie mindestens 10 %.', 'Edges, corners, obstructed areas. At least 10 % per case study.', '边角与被遮挡区域。案例研究建议至少 10%。'], { adv: true, max: 100 }],
         ['ruest', ['Betreuung je Einsatz', 'Attendance per run', '每次看护时间'], ['min', 'min', '分钟'], 15, ['Wasser, Schmutztank, Start', 'Water, waste tank, start', '加水、倒污水、启动'], { adv: true, ex: true }],
         F('faktor'), F('einmal'), F('betrieb'), F('jahre')
@@ -2074,8 +2074,8 @@ function buildRoi() {
     <div class="roi-inputs">
       <p class="roi-q">${swx(...c.q)}</p>
       ${c.id === 'reinigung' ? `<div class="roi-seg" role="group">
-        <label><input type="radio" name="modell" value="c4" checked><span>C4</span></label>
-        <label><input type="radio" name="modell" value="c5"><span>C5</span></label>
+        <label><input type="radio" name="modell" value="c4" checked><span>NIC-C4</span></label>
+        <label><input type="radio" name="modell" value="c5"><span>NIC-C5</span></label>
       </div>` : ''}
       ${c.groups.map(([gt, fs]) => fs.every((f) => (f[5] || {}).adv)
         ? `<details class="roi-adv"><summary>${swx(...gt)}</summary><div class="roi-grid">${fs.map((f) => field(c.id, f)).join('')}</div></details>`

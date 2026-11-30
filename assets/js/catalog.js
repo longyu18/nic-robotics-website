@@ -140,15 +140,15 @@ NIC.categories = [
    -------------------------------------------------------------------------- */
 NIC.products = [
 
-  /* ===================== X30 ===================== */
+  /* ===================== NIC-30 ===================== */
   {
     id: "x30",
-    slug: "x30",
-    sku: "NIC-QD-X30",
+    slug: "nic-30",
+    sku: "NIC-QD-30",
     category: "vierbeiner",
     brand: "NIC Robotics",
     order: 1,
-    name: "X30",
+    name: "NIC-30",
     family: { de: "Industrie-Vierbeiner", en: "Industrial Quadruped", zh: "工业四足机器人" },
     price: 5000,
     badge: { de: "Flaggschiff", en: "Flagship", zh: "旗舰机型" },
@@ -158,9 +158,9 @@ NIC.products = [
       zh: "全天候作业机型。IP67，−20 °C 至 55 °C，单班四小时。"
     },
     summary: {
-      de: "Der X30 ist für Anlagen gebaut, die nicht stillstehen: Umspannwerke, Chemieparks, Bergwerke, Tunnel. Er läuft autonom eine hinterlegte Route, steigt Treppen und Industrieleitern-Stufen, erkennt Hotspots per Wärmebild, misst Gase und Teilentladungen und fährt selbstständig in die Ladestation zurück. Schutzart IP67, Dauerbetrieb von −20 °C bis 55 °C, Explosionsschutz-Varianten auf Anfrage.",
-      en: "The X30 is built for plants that never stop: substations, chemical parks, mines, tunnels. It walks a stored route autonomously, climbs stairs and industrial step heights, finds hotspots by thermal imaging, measures gases and partial discharge, and returns to its dock on its own. IP67, continuous duty from −20 °C to 55 °C, explosion-protected variants on request.",
-      zh: "X30 是为不能停转的设施而造的：变电站、化工园区、矿井、隧道。它可自主执行预设路线，能上下楼梯和工业踏步，通过热成像识别发热点，检测气体与局部放电，并自行返回充电桩。防护等级 IP67，可在 −20 °C 至 55 °C 下持续作业，防爆版本可按需定制。"
+      de: "Der NIC-30 ist für Anlagen gebaut, die nicht stillstehen: Umspannwerke, Chemieparks, Bergwerke, Tunnel. Er läuft autonom eine hinterlegte Route, steigt Treppen und Industrieleitern-Stufen, erkennt Hotspots per Wärmebild, misst Gase und Teilentladungen und fährt selbstständig in die Ladestation zurück. Schutzart IP67, Dauerbetrieb von −20 °C bis 55 °C, Explosionsschutz-Varianten auf Anfrage.",
+      en: "The NIC-30 is built for plants that never stop: substations, chemical parks, mines, tunnels. It walks a stored route autonomously, climbs stairs and industrial step heights, finds hotspots by thermal imaging, measures gases and partial discharge, and returns to its dock on its own. IP67, continuous duty from −20 °C to 55 °C, explosion-protected variants on request.",
+      zh: "NIC-30 是为不能停转的设施而造的：变电站、化工园区、矿井、隧道。它可自主执行预设路线，能上下楼梯和工业踏步，通过热成像识别发热点，检测气体与局部放电，并自行返回充电桩。防护等级 IP67，可在 −20 °C 至 55 °C 下持续作业，防爆版本可按需定制。"
     },
     highlights: [
       { de: "IP67 — staubdicht und gegen zeitweiliges Untertauchen geschützt", en: "IP67 — dust-tight and protected against temporary immersion", zh: "IP67——完全防尘，可承受短时浸水" },
@@ -211,15 +211,15 @@ NIC.products = [
     useCases: ["industrie", "energie", "feuerwehr", "forschung"]
   },
 
-  /* ===================== LYNX M20 S ===================== */
+  /* ===================== LYNX NIC-M20 S ===================== */
   {
     id: "lynx-m20s",
-    slug: "lynx-m20s",
+    slug: "nic-m20s",
     sku: "NIC-WL-M20S",
     category: "radbein",
     brand: "NIC Robotics",
     order: 1,
-    name: "Lynx M20 S",
+    name: "NIC-M20 S",
     family: { de: "Rad-Bein-Roboter", en: "Wheel-Legged Robot", zh: "轮足机器人" },
     price: 5000,
     badge: { de: "Neu", en: "New", zh: "新品" },
@@ -229,9 +229,9 @@ NIC.products = [
       zh: "9 m/s。35 kg 负载。IP67。载重等于自重。"
     },
     summary: {
-      de: "Die zweite Generation der Lynx-Reihe und derzeit der fähigste Rad-Bein-Roboter im Programm. Bei 35 kg Eigengewicht trägt der M20 S bis zu 35 kg Nutzlast — ein Verhältnis von 1:1, das sonst kein Gerät dieser Größe erreicht. Schutzart IP67 erlaubt zeitweiliges vollständiges Untertauchen, der Betriebsbereich reicht von −30 °C bis 55 °C, und das Geräuschniveau bleibt unter 55 dB.",
-      en: "The second generation of the Lynx line and currently the most capable wheel-legged robot in the range. At 35 kg of its own, the M20 S carries up to 35 kg of payload — a 1:1 ratio nothing else this size matches. IP67 allows temporary full submersion, the operating window runs from −30 °C to 55 °C, and system noise stays under 55 dB.",
-      zh: "Lynx 系列第二代，也是目前我们产品线中性能最强的轮足机器人。自重 35 kg，却能承载最高 35 kg 负载——1:1 的载重自重比，同尺寸机型中无出其右。IP67 防护允许短时完全浸水，工作温度范围 −30 °C 至 55 °C，整机噪音低于 55 dB。"
+      de: "Die zweite Generation der NIC-M20-Reihe und derzeit der fähigste Rad-Bein-Roboter im Programm. Bei 35 kg Eigengewicht trägt der NIC-M20 S bis zu 35 kg Nutzlast — ein Verhältnis von 1:1, das sonst kein Gerät dieser Größe erreicht. Schutzart IP67 erlaubt zeitweiliges vollständiges Untertauchen, der Betriebsbereich reicht von −30 °C bis 55 °C, und das Geräuschniveau bleibt unter 55 dB.",
+      en: "The second generation of the NIC-M20 line and currently the most capable wheel-legged robot in the range. At 35 kg of its own, the NIC-M20 S carries up to 35 kg of payload — a 1:1 ratio nothing else this size matches. IP67 allows temporary full submersion, the operating window runs from −30 °C to 55 °C, and system noise stays under 55 dB.",
+      zh: "NIC-M20 系列第二代，也是目前我们产品线中性能最强的轮足机器人。自重 35 kg，却能承载最高 35 kg 负载——1:1 的载重自重比，同尺寸机型中无出其右。IP67 防护允许短时完全浸水，工作温度范围 −30 °C 至 55 °C，整机噪音低于 55 dB。"
     },
     highlights: [
       { de: "Nutzlast 35 kg auf Normaluntergrund, 25 kg in jedem Gelände", en: "35 kg payload on standard terrain, 25 kg across any terrain", zh: "常规路面负载 35 kg，任意地形负载 25 kg" },
@@ -283,15 +283,15 @@ NIC.products = [
     useCases: ["energie", "sicherheit", "feuerwehr", "logistik", "forschung"]
   },
 
-  /* ===================== LYNX M20 PRO ===================== */
+  /* ===================== LYNX NIC-M20 PRO ===================== */
   {
     id: "lynx-m20-pro",
-    slug: "lynx-m20-pro",
+    slug: "nic-m20-pro",
     sku: "NIC-WL-M20P",
     category: "radbein",
     brand: "NIC Robotics",
     order: 2,
-    name: "Lynx M20 Pro",
+    name: "NIC-M20 Pro",
     family: { de: "Rad-Bein-Roboter", en: "Wheel-Legged Robot", zh: "轮足机器人" },
     price: 5000,
     tagline: {
@@ -300,9 +300,9 @@ NIC.products = [
       zh: "配备三倍算力与自主充电的进阶版本。"
     },
     summary: {
-      de: "Der M20 Pro ist die Entwicklungsvariante der ersten Lynx-Generation: dreifacher Octa-Core-Industrierechner, USB-3.0-Schnittstelle neben Gigabit-Ethernet und optionales autonomes Laden. Für Teams, die eigene Wahrnehmung und Autonomie auf dem Gerät rechnen lassen wollen, statt nur fertige Funktionen abzurufen.",
-      en: "The M20 Pro is the development tier of the first Lynx generation: triple octa-core industrial compute, USB 3.0 alongside gigabit Ethernet, and optional autonomous charging. For teams that want to run their own perception and autonomy on the machine rather than only call finished functions.",
-      zh: "M20 Pro 是第一代 Lynx 的开发型版本：三组八核工业级处理器，在千兆以太网之外增加 USB 3.0 接口，并可选配自主充电。适合希望在机身上运行自研感知与自主算法、而不只是调用现成功能的团队。"
+      de: "Der NIC-M20 Pro ist die Entwicklungsvariante der ersten NIC-M20-Generation: dreifacher Octa-Core-Industrierechner, USB-3.0-Schnittstelle neben Gigabit-Ethernet und optionales autonomes Laden. Für Teams, die eigene Wahrnehmung und Autonomie auf dem Gerät rechnen lassen wollen, statt nur fertige Funktionen abzurufen.",
+      en: "The NIC-M20 Pro is the development tier of the first NIC-M20 generation: triple octa-core industrial compute, USB 3.0 alongside gigabit Ethernet, and optional autonomous charging. For teams that want to run their own perception and autonomy on the machine rather than only call finished functions.",
+      zh: "NIC-M20 Pro 是第一代 NIC-M20 的开发型版本：三组八核工业级处理器，在千兆以太网之外增加 USB 3.0 接口，并可选配自主充电。适合希望在机身上运行自研感知与自主算法、而不只是调用现成功能的团队。"
     },
     highlights: [
       { de: "3 × Octa-Core-64-Bit-Industrieprozessor für eigene Autonomie-Stacks", en: "3 × octa-core 64-bit industrial processors for your own autonomy stack", zh: "3 × 八核 64 位工业级处理器，可运行自研自主算法" },
@@ -347,15 +347,15 @@ NIC.products = [
     useCases: ["energie", "logistik", "forschung", "sicherheit"]
   },
 
-  /* ===================== LYNX M20 ===================== */
+  /* ===================== LYNX NIC-M20 ===================== */
   {
     id: "lynx-m20",
-    slug: "lynx-m20",
+    slug: "nic-m20",
     sku: "NIC-WL-M20",
     category: "radbein",
     brand: "NIC Robotics",
     order: 3,
-    name: "Lynx M20",
+    name: "NIC-M20",
     family: { de: "Rad-Bein-Roboter", en: "Wheel-Legged Robot", zh: "轮足机器人" },
     price: 5000,
     tagline: {
@@ -364,12 +364,12 @@ NIC.products = [
       zh: "轮足形态的入门机型。"
     },
     summary: {
-      de: "Die Basisvariante der Lynx-Reihe mit derselben Mechanik, demselben Gehäuse und derselben Geländeleistung wie die Pro-Version — mit doppeltem statt dreifachem Rechner und ohne autonomes Laden. Für Einsätze, bei denen der Roboter gesteuert oder auf fester Route fährt und die Autonomie nicht an Bord gerechnet werden muss.",
-      en: "The base variant of the Lynx line: the same mechanics, the same shell and the same terrain performance as the Pro, with dual rather than triple compute and no autonomous charging. For duties where the robot is driven or follows a fixed route and the autonomy need not be computed on board.",
-      zh: "Lynx 系列的基础版本，机械结构、外壳与越野性能与 Pro 版完全相同——算力为双核心组而非三组，且不含自主充电。适用于由人遥控或沿固定路线行驶、无需在机身上运算自主算法的场景。"
+      de: "Die Basisvariante der NIC-M20-Reihe mit derselben Mechanik, demselben Gehäuse und derselben Geländeleistung wie die Pro-Version — mit doppeltem statt dreifachem Rechner und ohne autonomes Laden. Für Einsätze, bei denen der Roboter gesteuert oder auf fester Route fährt und die Autonomie nicht an Bord gerechnet werden muss.",
+      en: "The base variant of the NIC-M20 line: the same mechanics, the same shell and the same terrain performance as the Pro, with dual rather than triple compute and no autonomous charging. For duties where the robot is driven or follows a fixed route and the autonomy need not be computed on board.",
+      zh: "NIC-M20 系列的基础版本，机械结构、外壳与越野性能与 Pro 版完全相同——算力为双核心组而非三组，且不含自主充电。适用于由人遥控或沿固定路线行驶、无需在机身上运算自主算法的场景。"
     },
     highlights: [
-      { de: "Gleiche Mechanik und Geländeleistung wie der M20 Pro", en: "Identical mechanics and terrain performance to the M20 Pro", zh: "机械结构与越野性能与 M20 Pro 完全相同" },
+      { de: "Gleiche Mechanik und Geländeleistung wie der NIC-M20 Pro", en: "Identical mechanics and terrain performance to the NIC-M20 Pro", zh: "机械结构与越野性能与 NIC-M20 Pro 完全相同" },
       { de: "IP66, −20 °C bis 55 °C", en: "IP66, −20 °C to 55 °C", zh: "IP66，−20 °C 至 55 °C" },
       { de: "Doppelter Octa-Core-64-Bit-Industrierechner", en: "Dual octa-core 64-bit industrial compute", zh: "双组八核 64 位工业级处理器" },
       { de: "Heißwechselakku, Nachtbeleuchtung vorn und hinten", en: "Hot-swap battery, night lighting front and rear", zh: "热插拔电池，前后夜间照明" },
@@ -411,12 +411,12 @@ NIC.products = [
   /* ===================== LITE 3 ===================== */
   {
     id: "lite3",
-    slug: "lite3",
-    sku: "NIC-QD-LITE3",
+    slug: "nic-l3",
+    sku: "NIC-QD-L3",
     category: "vierbeiner",
     brand: "NIC Robotics",
     order: 2,
-    name: "Lite3",
+    name: "NIC-L3",
     family: { de: "Forschungs- & Bildungsplattform", en: "Research & Education Platform", zh: "科研与教学平台" },
     price: 5000,
     badge: { de: "Für Hochschulen", en: "For universities", zh: "面向高校" },
@@ -426,9 +426,9 @@ NIC.products = [
       zh: "开放平台，12 kg，四种配置——从课堂到实验室。"
     },
     summary: {
-      de: "Der Lite3 ist die Lehr- und Forschungsplattform der Reihe: leicht genug, um ihn allein zu tragen, offen genug, um eigene Regler darauf laufen zu lassen. Modelle, Bewegungs-SDK, APIs und Wahrnehmungsschnittstellen liegen mit Beispielcode bei. Vier Ausbaustufen von BASIC bis LIDAR, nachrüstbar.",
-      en: "The Lite3 is the teaching and research platform of the range: light enough to carry alone, open enough to run your own controllers on. Models, motion SDK, APIs and perception interfaces ship with example code. Four build levels from BASIC to LIDAR, upgradeable.",
-      zh: "Lite3 是本系列的教学与科研平台：轻到一个人就能搬动，开放到可以在上面运行自研控制器。随机提供模型文件、运动控制 SDK、API 与感知接口，并附示例代码。从 BASIC 到 LIDAR 共四种配置，支持后期加装升级。"
+      de: "Der NIC-L3 ist die Lehr- und Forschungsplattform der Reihe: leicht genug, um ihn allein zu tragen, offen genug, um eigene Regler darauf laufen zu lassen. Modelle, Bewegungs-SDK, APIs und Wahrnehmungsschnittstellen liegen mit Beispielcode bei. Vier Ausbaustufen von BASIC bis LIDAR, nachrüstbar.",
+      en: "The NIC-L3 is the teaching and research platform of the range: light enough to carry alone, open enough to run your own controllers on. Models, motion SDK, APIs and perception interfaces ship with example code. Four build levels from BASIC to LIDAR, upgradeable.",
+      zh: "NIC-L3 是本系列的教学与科研平台：轻到一个人就能搬动，开放到可以在上面运行自研控制器。随机提供模型文件、运动控制 SDK、API 与感知接口，并附示例代码。从 BASIC 到 LIDAR 共四种配置，支持后期加装升级。"
     },
     highlights: [
       { de: "Vier Ausbaustufen: BASIC, VENTURE, PRO, LIDAR", en: "Four build levels: BASIC, VENTURE, PRO, LIDAR", zh: "四种配置：BASIC、VENTURE、PRO、LIDAR" },
@@ -489,13 +489,13 @@ NIC.products = [
   /* ===================== PATROL ===================== */
   {
     id: "patrol-m20",
-    slug: "streifenroboter-m20",
+    slug: "streifenroboter-nic-m20",
     sku: "NIC-WL-PATROL",
     category: "radbein",
     brand: "NIC Robotics",
     order: 4,
-    name: "Streifenroboter M20",
-    title: { de: "Streifenroboter M20", en: "Patrol Robot M20", zh: "巡逻机器人 M20" },
+    name: "Streifenroboter NIC-M20",
+    title: { de: "Streifenroboter NIC-M20", en: "Patrol Robot NIC-M20", zh: "巡逻机器人 NIC-M20" },
     family: { de: "Einsatzkonfiguration · Sicherheit", en: "Mission configuration · Security", zh: "任务配置 · 安防" },
     price: 5000,
     badge: { de: "Komplettsystem", en: "Turnkey", zh: "整套系统" },
@@ -505,9 +505,9 @@ NIC.products = [
       zh: "全天候巡逻：双光云台、5G、喊话器、自主回充。"
     },
     summary: {
-      de: "Eine fertig aufgebaute Einsatzkonfiguration auf Basis des Lynx M20 für Streifen- und Objektschutzdienst. Doppeloptik-Gimbal mit 33-fachem Zoom und Wärmebild, RTK-Ortung mit unter 3 cm Fehler, 5G-Rückübertragung, Vier-in-eins-Lautsprecher mit Rot-Blau-Blitzlicht und Personenfolgemodus über Einhandfernbedienung. Fährt selbstständig in die Ladestation und hält so einen 7×24-Stunden-Dienst.",
-      en: "A fully built mission configuration on the Lynx M20 platform for patrol and asset protection. Dual-optic gimbal with 33× zoom and thermal imaging, RTK positioning under 3 cm of error, 5G backhaul, a four-in-one hailer with red/blue strobe, and a person-following mode on a single-hand remote. It docks itself, sustaining a 7×24-hour watch.",
-      zh: "基于 Lynx M20 平台整装配置的巡逻与要害部位防护系统。配备 33 倍变焦与热成像的双光云台、误差小于 3 cm 的 RTK 定位、5G 实时回传、带红蓝爆闪的四合一喊话器，以及通过单手遥控器实现的人机跟随模式。可自主回到充电桩，从而维持 7×24 小时不间断值守。"
+      de: "Eine fertig aufgebaute Einsatzkonfiguration auf Basis des NIC-M20 für Streifen- und Objektschutzdienst. Doppeloptik-Gimbal mit 33-fachem Zoom und Wärmebild, RTK-Ortung mit unter 3 cm Fehler, 5G-Rückübertragung, Vier-in-eins-Lautsprecher mit Rot-Blau-Blitzlicht und Personenfolgemodus über Einhandfernbedienung. Fährt selbstständig in die Ladestation und hält so einen 7×24-Stunden-Dienst.",
+      en: "A fully built mission configuration on the NIC-M20 platform for patrol and asset protection. Dual-optic gimbal with 33× zoom and thermal imaging, RTK positioning under 3 cm of error, 5G backhaul, a four-in-one hailer with red/blue strobe, and a person-following mode on a single-hand remote. It docks itself, sustaining a 7×24-hour watch.",
+      zh: "基于 NIC-M20 平台整装配置的巡逻与要害部位防护系统。配备 33 倍变焦与热成像的双光云台、误差小于 3 cm 的 RTK 定位、5G 实时回传、带红蓝爆闪的四合一喊话器，以及通过单手遥控器实现的人机跟随模式。可自主回到充电桩，从而维持 7×24 小时不间断值守。"
     },
     highlights: [
       { de: "Doppeloptik-Gimbal, 360° drehbar: 33-fach-Zoom am Tag, Wärmebild bei Nacht", en: "Dual-optic gimbal, 360° rotation: 33× zoom by day, thermal by night", zh: "双光云台 360° 旋转：白天 33 倍变焦，夜间热成像" },
@@ -584,13 +584,13 @@ NIC.products = [
   /* ===================== FIRE CANNON ===================== */
   {
     id: "fire-cannon",
-    slug: "loeschroboter-x30",
-    sku: "NIC-QD-FIRE",
+    slug: "loeschroboter-nic-30-sp",
+    sku: "NIC-QD-30SP",
     category: "vierbeiner",
     brand: "NIC Robotics",
     order: 3,
-    name: "Löschroboter X30-SP",
-    title: { de: "Löschroboter X30-SP", en: "Fire Monitor Robot X30-SP", zh: "消防水炮机器人 X30-SP" },
+    name: "Löschroboter NIC-30-SP",
+    title: { de: "Löschroboter NIC-30-SP", en: "Fire Monitor Robot NIC-30-SP", zh: "消防水炮机器人 NIC-30-SP" },
     family: { de: "Einsatzkonfiguration · Brandbekämpfung", en: "Mission configuration · Firefighting", zh: "任务配置 · 消防灭火" },
     price: 5000,
     tagline: {
@@ -609,7 +609,7 @@ NIC.products = [
       { de: "Automatisches Lösen der Schlauchkupplung per Knopfdruck", en: "One-button automatic hose release", zh: "一键自动脱开水带接口" },
       { de: "Doppelte Sprühkühlung schützt den Roboterkörper", en: "Twin cooling spray shields the robot body", zh: "双层降温喷淋保护机器狗本体" },
       { de: "A/B-Punkt-Pendelbetrieb des Werfers", en: "A/B point oscillation of the monitor", zh: "水炮支持 A/B 点自摆功能" },
-      { de: "Fern- und Handsteuerung, Geländegängigkeit des X30", en: "Remote and manual control, X30 terrain capability", zh: "远程与手动双操控模式，具备 X30 的全地形通行能力" }
+      { de: "Fern- und Handsteuerung, Geländegängigkeit des NIC-30", en: "Remote and manual control, NIC-30 terrain capability", zh: "远程与手动双操控模式，具备 NIC-30 的全地形通行能力" }
     ],
     specs: [
       { group: { de: "Plattform", en: "Platform", zh: "平台" }, rows: [
@@ -645,13 +645,13 @@ NIC.products = [
   /* ===================== FIRE RECON ===================== */
   {
     id: "fire-recon",
-    slug: "erkundungsroboter-m20",
+    slug: "erkundungsroboter-nic-m20",
     sku: "NIC-WL-RECON",
     category: "radbein",
     brand: "NIC Robotics",
     order: 5,
-    name: "Erkundungsroboter M20",
-    title: { de: "Erkundungsroboter M20", en: "Reconnaissance Robot M20", zh: "消防侦察机器人 M20" },
+    name: "Erkundungsroboter NIC-M20",
+    title: { de: "Erkundungsroboter NIC-M20", en: "Reconnaissance Robot NIC-M20", zh: "消防侦察机器人 NIC-M20" },
     family: { de: "Einsatzkonfiguration · Erkundung", en: "Mission configuration · Reconnaissance", zh: "任务配置 · 侦察" },
     price: 5000,
     tagline: {
@@ -1008,9 +1008,9 @@ NIC.productsIn = function (catId) {
     "zh": "自动识别指针表、数字表、状态表、指示灯和红外温度"
    },
    {
-    "de": "Vierbeiner X30 für enge Gänge und Treppen, Rad-Bein-Roboter M20 für schnelle Runden — im Verbund ohne tote Winkel",
-    "en": "X30 quadruped for tight aisles and stairs, M20 wheel-legged robot for fast rounds — together with no blind spots",
-    "zh": "X30 四足机器人深入狭窄通道和楼梯，山猫 M20 轮足机器人快速巡检，协同作业消除视野盲区"
+    "de": "Vierbeiner NIC-30 für enge Gänge und Treppen, Rad-Bein-Roboter NIC-M20 für schnelle Runden — im Verbund ohne tote Winkel",
+    "en": "NIC-30 quadruped for tight aisles and stairs, NIC-M20 wheel-legged robot for fast rounds — together with no blind spots",
+    "zh": "NIC-30 四足机器人深入狭窄通道和楼梯，NIC-M20 轮足机器人快速巡检，协同作业消除视野盲区"
    },
    {
     "de": "Autonomes Laden: Der Roboter erkennt den Akkustand und fährt selbst zur Ladestation",
@@ -1030,9 +1030,9 @@ NIC.productsIn = function (catId) {
     "zh": "已在国内超过 100 座变电站实现全自主巡检"
    },
    {
-    "de": "Singapur: X30 inspiziert Stromtunnel — 480 Stunden Personalaufwand pro Tunnel und Jahr gespart",
-    "en": "Singapore: X30 inspects power tunnels — 480 staff hours saved per tunnel per year",
-    "zh": "新加坡电力隧道：X30 自主巡检，单条隧道每年节省 480 小时人工"
+    "de": "Singapur: NIC-30 inspiziert Stromtunnel — 480 Stunden Personalaufwand pro Tunnel und Jahr gespart",
+    "en": "Singapore: NIC-30 inspects power tunnels — 480 staff hours saved per tunnel per year",
+    "zh": "新加坡电力隧道：NIC-30 自主巡检，单条隧道每年节省 480 小时人工"
    },
    {
     "de": "Im Einsatz in Windpark-Umspannwerken in der Wüste und in einem europäischen Kernkraftwerk",
@@ -1042,9 +1042,9 @@ NIC.productsIn = function (catId) {
   ],
   "coming": [
    {
-    "de": "Humanoider Roboter DR02 — Feldtest im Umspannwerk abgeschlossen",
-    "en": "DR02 humanoid — substation field test completed",
-    "zh": "DR02 人形机器人——已完成变电站现场作业测试"
+    "de": "Humanoider Roboter NIC-H02 — Feldtest im Umspannwerk abgeschlossen",
+    "en": "NIC-H02 humanoid — substation field test completed",
+    "zh": "NIC-H02 人形机器人——已完成变电站现场作业测试"
    }
   ],
   "facts": [
@@ -1084,9 +1084,9 @@ NIC.productsIn = function (catId) {
     "zh": "自动识别指针表、数字表、状态表、指示灯和红外温度"
    },
    {
-    "de": "Vierbeiner X30 für enge Gänge und Treppen, Rad-Bein-Roboter M20 für schnelle Runden — im Verbund ohne tote Winkel",
-    "en": "X30 quadruped for tight aisles and stairs, M20 wheel-legged robot for fast rounds — together with no blind spots",
-    "zh": "X30 四足机器人深入狭窄通道和楼梯，山猫 M20 轮足机器人快速巡检，协同作业消除视野盲区"
+    "de": "Vierbeiner NIC-30 für enge Gänge und Treppen, Rad-Bein-Roboter NIC-M20 für schnelle Runden — im Verbund ohne tote Winkel",
+    "en": "NIC-30 quadruped for tight aisles and stairs, NIC-M20 wheel-legged robot for fast rounds — together with no blind spots",
+    "zh": "NIC-30 四足机器人深入狭窄通道和楼梯，NIC-M20 轮足机器人快速巡检，协同作业消除视野盲区"
    },
    {
     "de": "Autonomes Laden: Der Roboter erkennt den Akkustand und fährt selbst zur Ladestation",
@@ -1158,9 +1158,9 @@ NIC.productsIn = function (catId) {
   ],
   "proof": [
    {
-    "de": "X30 hat Einsätze in engen Räumen eines Kernkraftwerks ausgeführt",
-    "en": "X30 has carried out confined-space missions in a nuclear power plant",
-    "zh": "X30 已执行核电站密闭空间作业任务"
+    "de": "NIC-30 hat Einsätze in engen Räumen eines Kernkraftwerks ausgeführt",
+    "en": "NIC-30 has carried out confined-space missions in a nuclear power plant",
+    "zh": "NIC-30 已执行核电站密闭空间作业任务"
    },
    {
     "de": "Schutzart IP67, Einsatz von −20 °C bis 55 °C",
@@ -1280,16 +1280,16 @@ NIC.productsIn = function (catId) {
     "zh": "侦察、灭火、通信、运输一体化系统"
    },
    {
-    "de": "Humanoider DR02 hat Brandschutz-Übungen im Freien absolviert",
-    "en": "DR02 humanoid has completed outdoor fire-rescue drills",
-    "zh": "DR02 人形机器人已完成户外消防救援演练"
+    "de": "Humanoider NIC-H02 hat Brandschutz-Übungen im Freien absolviert",
+    "en": "NIC-H02 humanoid has completed outdoor fire-rescue drills",
+    "zh": "NIC-H02 人形机器人已完成户外消防救援演练"
    }
   ],
   "coming": [
    {
-    "de": "Lynx S10 — unter 20 kg, von einer Person tragbar, für Erkundung in Trümmern",
-    "en": "Lynx S10 — under 20 kg, one-person portable, for scouting in rubble",
-    "zh": "山猫 S10——含电池不到 20 kg，单人携行，用于废墟侦察"
+    "de": "NIC-S10 — unter 20 kg, von einer Person tragbar, für Erkundung in Trümmern",
+    "en": "NIC-S10 — under 20 kg, one-person portable, for scouting in rubble",
+    "zh": "NIC-S10——含电池不到 20 kg，单人携行，用于废墟侦察"
    },
    {
     "de": "Erkundungs- und Kommunikationsroboter für Bergwerke und Tunnel: Lageerkundung, Notfunknetz, Lebenszeichen-Ortung",
@@ -1565,9 +1565,9 @@ NIC.productsIn = function (catId) {
     "zh": "完整方案：硬件平台 + 课程体系 + 实训内容"
    },
    {
-    "de": "Lite3 in mehreren Ausführungen — vom Einstieg bis zur Lidar-Version",
-    "en": "Lite3 in several editions — from entry level to the lidar version",
-    "zh": "Lite3 多个版本：体验版、探索版、专业版、激光版"
+    "de": "NIC-L3 in mehreren Ausführungen — vom Einstieg bis zur Lidar-Version",
+    "en": "NIC-L3 in several editions — from entry level to the lidar version",
+    "zh": "NIC-L3 多个版本：体验版、探索版、专业版、激光版"
    },
    {
     "de": "Offene SDKs und ROS-2-Schnittstelle für eigene Algorithmen",
@@ -1575,16 +1575,16 @@ NIC.productsIn = function (catId) {
     "zh": "开放 SDK 和 ROS 2 接口，便于二次开发"
    },
    {
-    "de": "X30 und M20 als Plattformen für anspruchsvolle Feldforschung",
-    "en": "X30 and M20 as platforms for demanding field research",
-    "zh": "X30 与山猫 M20 可作为高端科研平台"
+    "de": "NIC-30 und NIC-M20 als Plattformen für anspruchsvolle Feldforschung",
+    "en": "NIC-30 and NIC-M20 as platforms for demanding field research",
+    "zh": "NIC-30 与NIC-M20 可作为高端科研平台"
    }
   ],
   "proof": [
    {
-    "de": "Lite3: bis 7,5 kg Nutzlast, 5 km Reichweite, 18 cm Stufen",
-    "en": "Lite3: up to 7.5 kg payload, 5 km range, 18 cm steps",
-    "zh": "Lite3：最大负载 7.5 kg，续航 5 km，可跨越 18 cm 台阶"
+    "de": "NIC-L3: bis 7,5 kg Nutzlast, 5 km Reichweite, 18 cm Stufen",
+    "en": "NIC-L3: up to 7.5 kg payload, 5 km range, 18 cm steps",
+    "zh": "NIC-L3：最大负载 7.5 kg，续航 5 km，可跨越 18 cm 台阶"
    }
   ],
   "coming": [],
@@ -1600,9 +1600,9 @@ NIC.productsIn = function (catId) {
     "zh": "完整方案：硬件平台 + 课程体系 + 实训内容"
    },
    {
-    "de": "Lite3 in mehreren Ausführungen — vom Einstieg bis zur Lidar-Version",
-    "en": "Lite3 in several editions — from entry level to the lidar version",
-    "zh": "Lite3 多个版本：体验版、探索版、专业版、激光版"
+    "de": "NIC-L3 in mehreren Ausführungen — vom Einstieg bis zur Lidar-Version",
+    "en": "NIC-L3 in several editions — from entry level to the lidar version",
+    "zh": "NIC-L3 多个版本：体验版、探索版、专业版、激光版"
    },
    {
     "de": "Offene SDKs und ROS-2-Schnittstelle für eigene Algorithmen",
@@ -1610,9 +1610,9 @@ NIC.productsIn = function (catId) {
     "zh": "开放 SDK 和 ROS 2 接口，便于二次开发"
    },
    {
-    "de": "X30 und M20 als Plattformen für anspruchsvolle Feldforschung",
-    "en": "X30 and M20 as platforms for demanding field research",
-    "zh": "X30 与山猫 M20 可作为高端科研平台"
+    "de": "NIC-30 und NIC-M20 als Plattformen für anspruchsvolle Feldforschung",
+    "en": "NIC-30 and NIC-M20 as platforms for demanding field research",
+    "zh": "NIC-30 与NIC-M20 可作为高端科研平台"
    }
   ]
  },
@@ -1659,9 +1659,9 @@ NIC.productsIn = function (catId) {
   ],
   "proof": [
    {
-    "de": "Lynx M20 S: IP67, Sprung auf 80-cm-Podest, bis 9 m/s",
-    "en": "Lynx M20 S: IP67, jumps onto an 80 cm platform, up to 9 m/s",
-    "zh": "山猫 M20S：IP67，可跃上 80 cm 高台，最高 9 m/s"
+    "de": "NIC-M20 S: IP67, Sprung auf 80-cm-Podest, bis 9 m/s",
+    "en": "NIC-M20 S: IP67, jumps onto an 80 cm platform, up to 9 m/s",
+    "zh": "NIC-M20 S：IP67，可跃上 80 cm 高台，最高 9 m/s"
    }
   ],
   "coming": [],
@@ -1728,7 +1728,7 @@ NIC.productsIn = function (catId) {
   NIC.products.forEach(function (p) { if (A.extra[p.id]) A.extra[p.id].forEach(function (h) { if (!p.highlights.some(function (x) { return x.de === h.de; })) p.highlights.push(h); }); p.brand = 'NIC Robotics'; });
   NIC.categories.forEach(function (c) { if (c.id === 'humanoid') { c.status = 'live'; c.image = 'dr02-main'; c.intro = A.humanoidIntro; } });
   NIC.cases = A.cases; NIC.caseGallery = A.gallery; NIC.partner = A.partner;
-  /* DR02 und Lynx S10 sind jetzt im Programm: aus „Bald verfügbar“ in die Modellliste */
+  /* NIC-H02 und NIC-S10 sind jetzt im Programm: aus „Bald verfügbar“ in die Modellliste */
   NIC.useCases.forEach(function (u) {
     (u.coming || []).slice().forEach(function (c) {
       var id = /DR02/.test(c.de) ? 'dr02' : /S10/.test(c.de) ? 'lynx-s10' : null;
@@ -1737,7 +1737,7 @@ NIC.productsIn = function (catId) {
       if (u.products.indexOf(id) === -1) u.products.push(id);
     });
   });
-})({"newProducts": [{"id": "dr02", "slug": "humanoid-dr02", "sku": "NIC-HU-DR02", "category": "humanoid", "brand": "NIC Robotics", "order": 1, "name": "DR02", "family": {"de": "Industrieller Humanoid", "en": "Industrial Humanoid", "zh": "工业级人形机器人"}, "price": 5000, "badge": {"de": "Weltpremiere", "en": "World first", "zh": "全球首款"}, "photo": true, "tagline": {"de": "Der erste industrielle Humanoid für jedes Wetter. IP66, −20 °C bis 55 °C.", "en": "The first industrial humanoid built for any weather. IP66, −20 °C to 55 °C.", "zh": "全球首款行业级全天候人形机器人。IP66，−20 °C 至 55 °C。"}, "summary": {"de": "Der DR02 bringt die Menschengestalt dorthin, wo bisher nur Menschen arbeiten konnten: an Schalttafeln, Treppen und Werkzeuge, die für Hände und Beine gebaut sind — und das draußen, bei Regen, Staub, Frost und Hitze. Er hat Feldtests im Umspannwerk und Brandschutz-Übungen im Freien absolviert und ist für Einsätze mit hohem Risiko und hoher Belastung ausgelegt.", "en": "The DR02 brings the human form to places only people could work until now: control panels, stairs and tools built for hands and legs — outdoors, in rain, dust, frost and heat. It has completed substation field tests and outdoor fire-rescue drills, and is designed for high-risk, high-intensity work.", "zh": "DR02 把人的形态带到过去只有人能干活的地方：为人手和人腿设计的控制柜、楼梯和工具——而且是在户外，风雨、粉尘、严寒、酷暑都能作业。它已完成变电站现场作业测试和户外消防救援演练，面向高危、高强度任务设计。"}, "highlights": [{"de": "Ganzkörper wasser- und staubdicht nach IP66 — für Einsätze im Freien rund ums Jahr", "en": "Full-body IP66 water and dust protection — for outdoor work all year round", "zh": "整机 IP66 防水防尘，满足全天候户外作业"}, {"de": "Arbeitsbereich −20 °C bis 55 °C", "en": "Operating range −20 °C to 55 °C", "zh": "工作温度 −20 °C 至 55 °C"}, {"de": "Gehen 1,5 m/s, Spitze 4 m/s", "en": "Walking 1.5 m/s, peak 4 m/s", "zh": "行走速度 1,5 m/s，极限速度 4 m/s"}, {"de": "Treppenstufen bis 25 cm, Steigungen bis 20°", "en": "Stairs up to 25 cm, slopes up to 20°", "zh": "可上 25 cm 台阶，爬 20° 斜坡"}, {"de": "275 TOPS Rechenleistung serienmäßig, optional 2.070 TOPS", "en": "275 TOPS computing as standard, 2,070 TOPS optional", "zh": "标配 275 TOPS 算力，可选配 2070 TOPS"}, {"de": "Sensorfusion aus Lidar, Tiefenkamera und Weitwinkelkameras", "en": "Sensor fusion of lidar, depth camera and wide-angle cameras", "zh": "激光雷达 + 深度相机 + 广角相机多传感器融合"}, {"de": "Feldtest im Umspannwerk und Brandschutz-Übung im Freien abgeschlossen", "en": "Substation field test and outdoor fire-rescue drill completed", "zh": "已完成变电站现场作业测试与户外消防救援演练"}], "specs": [{"group": {"de": "Körper", "en": "Body", "zh": "机体"}, "rows": [{"k": {"de": "Schutzart", "en": "Ingress protection", "zh": "防护等级"}, "v": "IP66"}, {"k": {"de": "Umgebungstemperatur", "en": "Ambient temperature", "zh": "环境温度"}, "v": "−20 °C … 55 °C"}]}, {"group": {"de": "Bewegung", "en": "Motion", "zh": "运动性能"}, "rows": [{"k": {"de": "Gehgeschwindigkeit", "en": "Walking speed", "zh": "行走速度"}, "v": "1,5 m/s"}, {"k": {"de": "Höchstgeschwindigkeit", "en": "Top speed", "zh": "极限速度"}, "v": "4 m/s"}, {"k": {"de": "Treppenstufe", "en": "Stair height", "zh": "楼梯高度"}, "v": "25 cm"}, {"k": {"de": "Steigung", "en": "Slope", "zh": "斜坡角度"}, "v": "20°"}]}, {"group": {"de": "Wahrnehmung & Rechner", "en": "Perception & compute", "zh": "感知与算力"}, "rows": [{"k": {"de": "Rechenleistung", "en": "Computing power", "zh": "算力"}, "v": {"de": "275 TOPS (optional 2.070 TOPS)", "en": "275 TOPS (2,070 TOPS optional)", "zh": "275 TOPS（可选 2070 TOPS）"}}, {"k": {"de": "Sensoren", "en": "Sensors", "zh": "传感器"}, "v": {"de": "Lidar, Tiefenkamera, Weitwinkelkameras", "en": "Lidar, depth camera, wide-angle cameras", "zh": "激光雷达、深度相机、广角相机"}}]}], "gallery": ["dr02-main"], "scenes": [], "hero": "x30-control", "useCases": ["energie", "feuerwehr", "industrie"]}, {"id": "lynx-s10", "slug": "lynx-s10", "sku": "NIC-WL-S10", "category": "radbein", "brand": "NIC Robotics", "order": 0, "name": "Lynx S10", "family": {"de": "Kompakter Rad-Bein-Roboter", "en": "Compact Wheel-Legged Robot", "zh": "小型轮足机器人"}, "price": 5000, "badge": {"de": "Neu", "en": "New", "zh": "新品"}, "photo": true, "tagline": {"de": "Unter 20 kg, von einer Person tragbar, über 8 m/s.", "en": "Under 20 kg, one-person portable, over 8 m/s.", "zh": "含电池不到 20 kg，单人可携，极速超 8 m/s。"}, "summary": {"de": "Der Lynx S10 ist der kleine Rad-Bein-Roboter für Einsätze, bei denen jede Minute zählt: Eine Person trägt ihn aus dem Fahrzeug und setzt ihn sofort ab. Er schlüpft durch enge Gänge und Trümmerspalten, steht auf zwei Beinen und gleitet vorwärts wie rückwärts — gedacht für Rettung, Erkundung und Inspektion auf engem Raum.", "en": "The Lynx S10 is the small wheel-legged robot for jobs where every minute counts: one person carries it from the vehicle and deploys it immediately. It slips through narrow passages and rubble gaps, stands on two legs and glides forwards and backwards — built for rescue, reconnaissance and inspection in tight spaces.", "zh": "山猫 S10 是为分秒必争的任务打造的小型轮足机器人：一个人就能从车上搬下来、立即投入使用。它能穿过狭窄通道和废墟缝隙，可双足站立、正反向滑行——专为救援侦察和狭小空间巡检设计。"}, "highlights": [{"de": "Gewicht inklusive Akku unter 20 kg — Einsatz durch eine Person", "en": "Under 20 kg including battery — deployed by one person", "zh": "含电池整机不到 20 kg，单人即可部署"}, {"de": "Höchstgeschwindigkeit über 8 m/s", "en": "Top speed over 8 m/s", "zh": "极限速度超过 8 m/s"}, {"de": "Zweibeiniger Stand, Vorwärts- und Rückwärtsgleiten", "en": "Bipedal stance, forward and reverse gliding", "zh": "支持双足站立、正反向滑行等极限动作"}, {"de": "Vier Weitwinkelkameras, Lidar vorn und hinten, hardwaresynchronisiert", "en": "Four wide-angle cameras, front and rear lidar, hardware-synchronised", "zh": "四向广角相机 + 前后双激光雷达，硬件级时间同步"}, {"de": "IP66 — staubdicht und gegen Starkregen geschützt", "en": "IP66 — dust-tight and protected against heavy rain", "zh": "IP66 防护，防尘防暴雨"}, {"de": "Arbeitsbereich −20 °C bis 55 °C, ganzjährig in jedem Gelände", "en": "Operating range −20 °C to 55 °C, all year, any terrain", "zh": "−20 °C 至 55 °C 宽温作业，全天候全地形"}], "specs": [{"group": {"de": "Körper", "en": "Body", "zh": "机体"}, "rows": [{"k": {"de": "Gewicht inkl. Akku", "en": "Weight incl. battery", "zh": "整机重量（含电池）"}, "v": "< 20 kg"}, {"k": {"de": "Schutzart", "en": "Ingress protection", "zh": "防护等级"}, "v": "IP66"}, {"k": {"de": "Umgebungstemperatur", "en": "Ambient temperature", "zh": "环境温度"}, "v": "−20 °C … 55 °C"}]}, {"group": {"de": "Leistung", "en": "Performance", "zh": "性能"}, "rows": [{"k": {"de": "Höchstgeschwindigkeit", "en": "Top speed", "zh": "极限速度"}, "v": "> 8 m/s"}, {"k": {"de": "Sonderbewegungen", "en": "Special motions", "zh": "特技动作"}, "v": {"de": "Zweibeiniger Stand, Gleiten vorwärts/rückwärts", "en": "Bipedal stance, forward/reverse gliding", "zh": "双足站立、正反滑行"}}]}, {"group": {"de": "Wahrnehmung", "en": "Perception", "zh": "感知"}, "rows": [{"k": {"de": "Kameras", "en": "Cameras", "zh": "相机"}, "v": {"de": "4 × Weitwinkel, rundum", "en": "4 × wide-angle, all-round", "zh": "四向广角"}}, {"k": {"de": "Lidar", "en": "Lidar", "zh": "激光雷达"}, "v": {"de": "vorn und hinten", "en": "front and rear", "zh": "前后双雷达"}}]}], "gallery": ["s10-main"], "scenes": [], "hero": "m20s-dust", "useCases": ["feuerwehr", "sicherheit", "industrie"]}], "extra": {"x30": [{"de": "Freitragende Industrie-Gittertreppen bis 45° auf- und abwärts", "en": "Open-riser industrial grating stairs up to 45°, up and down", "zh": "可灵活上下 45° 工业镂空楼梯"}, {"de": "Autonome Navigation auch bei Dunkelheit, Gegenlicht und Flackerlicht", "en": "Autonomous navigation in darkness, glare and flickering light", "zh": "在昏暗、强光、闪烁甚至无光环境下自主导航作业"}, {"de": "25 % mehr Laufzeit unter Last, Akkutausch direkt vor Ort", "en": "25 % more runtime under load, battery swap on site", "zh": "负载续航提升 25%，电池支持现场快速拆换"}], "lite3": [{"de": "Nutzlast beim Gehen bis 7,5 kg (+40 %), 90 Minuten Dauerbetrieb", "en": "Walking payload up to 7.5 kg (+40 %), 90 minutes continuous operation", "zh": "极限行走负载提升 40% 至 7.5 kg，持续运动 90 分钟"}, {"de": "Rund dreifache Rechenleistung, Funktionen per OTA-Update", "en": "Around three times the computing power, features via OTA updates", "zh": "整体算力提升近 3 倍，支持 OTA 升级持续进化"}]}, "cases": [{"id": "sg-tunnel", "img": "sg-tunnel", "region": "intl", "ind": "energie", "featured": true, "product": "x30", "place": {"de": "Singapur", "en": "Singapore", "zh": "新加坡"}, "client": {"de": "SP Group (Singapore Power)", "en": "SP Group (Singapore Power)", "zh": "新加坡能源集团（SP Group）"}, "title": {"de": "Unterirdische Stromtunnel — der erste Einsatz eines chinesischen Industrie-Vierbeiners in einem ausländischen Stromnetz", "en": "Underground power tunnels — the first deployment of a Chinese industrial quadruped in a foreign power grid", "zh": "地下电力隧道——首台在海外电力系统落地的国产行业级四足机器人"}, "pain": {"de": "Techniker liefen für jede Kontrolle bis zu 6 km durch den Kabeltunnel — zwei bis drei Stunden pro Rundgang, in engen, warmen Röhren.", "en": "Technicians walked up to 6 km through the cable tunnel for every check — two to three hours per round, in narrow, warm tubes.", "zh": "技术人员每次巡检要在电缆隧道里步行最长 6 公里，每轮耗时 2–3 小时，环境狭窄闷热。"}, "sol": {"de": "Ein X30 mit Kamera und Wärmebild läuft Abschnitte des rund 40 km langen Tunnelnetzes autonom ab, erkennt Risse, Feuchtigkeit und Anomalien und liefert nach jeder Runde einen Bericht. Im Notfall geht er als Erster hinein und meldet die Lage live. Sensorik, Erkennung und Navigation wurden an die Tunnelbauweise vor Ort angepasst.", "en": "An X30 with camera and thermal imaging autonomously patrols sections of the roughly 40 km tunnel network, detects cracks, damp and anomalies, and delivers a report after every round. In an emergency it goes in first and reports the situation live. Sensors, recognition and navigation were adapted to the local tunnel design.", "zh": "X30 搭载高清相机与红外热像仪，在约 40 公里的隧道网络中自主巡检，识别裂缝、渗水等异常，每轮结束自动生成报告。紧急情况下可作为\"先遣员\"进入隧道实时回传现场情况。传感器、识别算法与导航逻辑均针对当地隧道结构做了定制。"}, "result": [["480 h", {"de": "Personalzeit pro Jahr gespart", "en": "Staff hours saved per year", "zh": "每年节省人工巡检"}], ["40 km", {"de": "Tunnelnetz", "en": "Tunnel network", "zh": "隧道网络"}], ["#1", {"de": "erster Auslandseinsatz im Stromnetz", "en": "first overseas grid deployment", "zh": "首个海外电力落地"}]]}, {"id": "eu-nuclear", "img": "eu-nuclear", "region": "intl", "ind": "energie", "featured": true, "product": "x30", "place": {"de": "Leibstadt, Schweiz — direkt an der deutschen Grenze", "en": "Leibstadt, Switzerland — right on the German border", "zh": "瑞士莱布施塔特——紧邻德国边境"}, "client": {"de": "Kernkraftwerk Leibstadt (KKL)", "en": "Leibstadt Nuclear Power Plant (KKL)", "zh": "莱布施塔特核电站（KKL）"}, "title": {"de": "Digitale Instandhaltung in einem der leistungsstärksten Kernkraftwerke der Schweiz", "en": "Digital maintenance at one of Switzerland’s most powerful nuclear plants", "zh": "瑞士发电量最大的核电站之一，推进数字化运维"}, "pain": {"de": "Das KKL deckt rund ein Siebtel des Schweizer Strombedarfs. Rundgänge in kontrollierten Bereichen sollen kürzer werden, die Aufenthaltszeit des Personals sinken — ohne dass Anlagedaten das Werk verlassen.", "en": "KKL covers about one seventh of Swiss electricity demand. Rounds in controlled areas should get shorter and staff exposure time lower — without plant data leaving the site.", "zh": "KKL 承担瑞士约七分之一的用电需求。电站希望缩短受控区域内的人工巡检、减少人员停留时间，同时确保电站数据不出厂。"}, "sol": {"de": "Vierbeiner-Inspektion mit Geländegängigkeit und multimodaler Sensorik. Alle Daten laufen in ein lokales Managementsystem im gesicherten Werksnetz — automatische Alarme und Fernsteuerung ausschließlich unter der IT-Hoheit des Kraftwerks, ohne Datenübertragung nach außen.", "en": "Quadruped inspection with all-terrain mobility and multimodal sensing. All data flows into a local management system inside the secured plant network — automatic alerts and remote dispatch strictly under the plant’s own IT governance, with no external data transfer.", "zh": "四足机器人凭借复杂地形通行与多模态感知开展巡检。所有数据同步到电站安全内网中的本地管理系统，自动告警与远程调度完全在电站自己的 IT 管控下运行，不向外部传输任何数据。"}, "result": [["1/7", {"de": "des Schweizer Stroms", "en": "of Swiss electricity", "zh": "瑞士用电量"}], ["0", {"de": "Daten nach außen", "en": "data leaves the site", "zh": "数据外传"}], ["EU", {"de": "Datenhoheit gewahrt", "en": "data sovereignty kept", "zh": "数据主权合规"}]]}, {"id": "worldcup", "img": "worldcup", "region": "intl", "ind": "sicherheit", "featured": true, "product": "lynx-m20", "place": {"de": "Monterrey, Mexiko", "en": "Monterrey, Mexico", "zh": "墨西哥蒙特雷"}, "client": {"de": "FIFA-Weltmeisterschaft 2026, Estadio Monterrey", "en": "FIFA World Cup 2026, Monterrey Stadium", "zh": "2026 美加墨世界杯·蒙特雷体育场"}, "title": {"de": "Sicherheitsstreife bei der Fußball-WM 2026", "en": "Security patrol at the 2026 FIFA World Cup", "zh": "2026 世界杯赛场安防巡逻"}, "pain": {"de": "Rund 53.000 Zuschauer, etwa 125.000 m² Fläche: Manuelle Streifen sind langsam, haben tote Winkel und melden Vorfälle zu spät.", "en": "Some 53,000 spectators and about 125,000 m² of floor area: manual patrols are slow, leave blind spots and report incidents too late.", "zh": "约 5.3 万名观众、约 12.5 万平方米场地：人工巡逻效率低、盲区多、上报慢。"}, "sol": {"de": "Eine Staffel Lynx M20 streift innen und außen um das Stadion: autonome Routen, Ausweichen vor Personen und Fahrzeugen, Treppen und enge Durchgänge. Rundumkameras übertragen live; die Auswertung an Bord erkennt Menschenansammlungen und Auffälligkeiten an Anlagen und warnt sofort per Durchsage.", "en": "A squad of Lynx M20 patrols inside and outside the stadium: autonomous routes, avoiding people and vehicles, stairs and narrow passages. All-round cameras stream live; on-board analysis spots abnormal crowds and facility issues and warns instantly by loudspeaker.", "zh": "山猫 M20 组成巡逻小队，在体育场内外按预设路线自主巡逻，避让行人车辆，上下楼梯、穿越狭窄通道。全景相机实时回传画面，端侧智能分析识别人群异常聚集和设施异常，立即语音告警。"}, "result": [["53.000", {"de": "Zuschauerkapazität", "en": "spectator capacity", "zh": "观众容量"}], ["125.000 m²", {"de": "Fläche überwacht", "en": "area covered", "zh": "覆盖面积"}], ["24/7", {"de": "Streife ohne Lücken", "en": "gap-free patrol", "zh": "全天候巡逻"}]]}, {"id": "sg-park", "img": "sg-park", "region": "intl", "ind": "sicherheit", "product": "x30", "place": {"de": "Singapur", "en": "Singapore", "zh": "新加坡"}, "client": {"de": "Sicherheitsdienstleister Certis — Industriepark", "en": "Security provider Certis — industrial park", "zh": "Certis 安保集团·产业园区"}, "title": {"de": "Werkschutz mit Treppen, Kies und Brandschutzzonen", "en": "Site security across stairs, gravel and fire lanes", "zh": "园区安防：楼梯、碎石路、消防通道全覆盖"}, "pain": {"de": "Große Gelände mit Treppen und Grünflächen, viele tote Winkel, Verstöße werden selten belegbar dokumentiert.", "en": "Large sites with stairs and green areas, many blind spots, violations rarely documented in a provable way.", "zh": "园区大、楼梯和绿化带多，盲区多，违规行为难以留证。"}, "sol": {"de": "Der X30 läuft Treppen und Kieswege, erkennt Fußgängerüberwege, prüft Personen, Fahrzeuge und den Zustand von Anlagen wie Ladesäulen. Ein Falschparker in der Feuerwehrzufahrt wird mit Position automatisch an die Leitstelle gemeldet.", "en": "The X30 climbs stairs and gravel paths, recognises crosswalks, and checks people, vehicles and the status of assets such as charging points. A car parked in a fire lane is reported automatically to the control room with its exact position.", "zh": "X30 稳定上下楼梯、穿越碎石路，识别人行横道，实时检查人员、车辆和充电桩等设施状态。发现消防通道违停时自动上报并记录精确坐标。"}, "result": [["100 %", {"de": "Route lückenlos", "en": "route covered", "zh": "路线全覆盖"}], ["GPS", {"de": "Verstoß mit Position belegt", "en": "violations geo-tagged", "zh": "违规带坐标留证"}]]}, {"id": "na-delivery", "img": "na-delivery", "region": "intl", "ind": "logistik", "product": "lynx-m20s", "place": {"de": "Nordamerika", "en": "North America", "zh": "北美"}, "client": {"de": "Weltweit bekannter Onlinehändler", "en": "Well-known global e-commerce company", "zh": "全球知名电商企业"}, "title": {"de": "Zustellung bis an die Haustür — Stufen inklusive", "en": "Delivery to the front door — steps included", "zh": "包裹送到家门口——台阶也不怕"}, "pain": {"de": "Die letzten Meter enden oft an Stufen, Bordsteinen und Rasen — dort scheitern Lieferroboter auf Rädern.", "en": "The last few metres often end at steps, kerbs and lawns — where wheeled delivery robots fail.", "zh": "最后几米常常是台阶、路沿和草坪，轮式配送机器人到不了。"}, "sol": {"de": "Rad-Bein-Roboter fahren auf dem Gehweg schnell auf Rädern und steigen an der Haustür die Stufen hinauf — mit Paket auf dem Rücken.", "en": "Wheel-legged robots drive fast along the pavement on wheels and climb the steps at the door — parcel on their back.", "zh": "轮足机器人在人行道上用轮子快速行驶，到门口直接迈上台阶，把包裹送到门前。"}, "result": [["35 kg", {"de": "Nutzlast", "en": "payload", "zh": "负载"}], ["30 cm", {"de": "Stufen unter Last", "en": "steps under load", "zh": "负载跨台阶"}]]}, {"id": "na-warehouse", "img": "na-warehouse", "region": "intl", "ind": "industrie", "product": "x30", "place": {"de": "Nordamerika", "en": "North America", "zh": "北美"}, "client": {"de": "Produktions- und Lagerstandorte", "en": "Manufacturing and warehouse sites", "zh": "制造与仓储园区"}, "title": {"de": "Lager- und Werksinspektion mit Manipulator", "en": "Warehouse and plant inspection with manipulator arm", "zh": "搭载机械臂的仓储与工厂巡检"}, "pain": {"de": "Weitläufige Hallen und Außenflächen — die Kontrollgänge binden viel Personal.", "en": "Extensive halls and outdoor areas — inspection rounds tie up a lot of staff.", "zh": "厂房和室外区域面积大，巡检占用大量人手。"}, "sol": {"de": "Ein X30 mit Greifarm und Sensorpaket kontrolliert Hallen, Tore und Außenanlagen — und kann einfache Handgriffe selbst ausführen.", "en": "An X30 with gripper arm and sensor package checks halls, doors and outdoor assets — and can carry out simple manual tasks itself.", "zh": "X30 搭载机械臂和传感器组件，巡查厂房、出入口和室外设施，还能完成简单的操作动作。"}, "result": [["24/7", {"de": "Inspektion", "en": "inspection", "zh": "巡检"}], ["IP67", {"de": "drinnen und draußen", "en": "indoors and out", "zh": "室内外通用"}]]}, {"id": "sa-factory", "img": "sa-factory", "region": "intl", "ind": "industrie", "product": "x30", "place": {"de": "Südamerika", "en": "South America", "zh": "南美"}, "client": {"de": "Pipeline- und Werksanlagen", "en": "Pipeline and plant facilities", "zh": "管线与工厂设施"}, "title": {"de": "Inspektion an Rohrleitungen und Armaturen", "en": "Inspection of pipelines and valves", "zh": "管线与阀门巡检"}, "pain": {"de": "Ventile, Rohrleitungen und Messstellen verteilt über weite Außenflächen, bei Hitze und wechselndem Wetter.", "en": "Valves, pipelines and measuring points spread over large outdoor areas, in heat and changing weather.", "zh": "阀门、管线和测点分布在大面积室外区域，高温和天气多变。"}, "sol": {"de": "Vierbeiner mit Kamera- und Gassensorik laufen feste Routen, lesen Anzeigen ab und melden Leckagen oder Übertemperatur.", "en": "Quadrupeds with camera and gas sensing walk fixed routes, read gauges and report leaks or overheating.", "zh": "四足机器人搭载相机和气体传感器按固定路线巡检，读取仪表，发现泄漏或过温立即告警。"}, "result": [["−20…55 °C", {"de": "Einsatzbereich", "en": "operating range", "zh": "工作温度"}], ["IP67", {"de": "Schutzart", "en": "protection", "zh": "防护等级"}]]}, {"id": "substations", "img": "hz-substation", "region": "cn", "ind": "energie", "featured": true, "product": "x30", "place": {"de": "China — über 100 Standorte", "en": "China — more than 100 sites", "zh": "中国——超过 100 座站点"}, "client": {"de": "State Grid, China Southern Power Grid u. a.", "en": "State Grid, China Southern Power Grid and others", "zh": "国家电网、南方电网等"}, "title": {"de": "Vollautonome Umspannwerk-Inspektion — als Erste weltweit", "en": "Fully autonomous substation inspection — first in the world", "zh": "全球首个实现变电站全自主巡检的四足机器人"}, "pain": {"de": "Ein manueller Rundgang dauert 2–3 Stunden, mit Stromschlag- und Absturzgefahr; Messwerte werden unterschiedlich abgelesen.", "en": "A manual round takes 2–3 hours, with electrocution and fall hazards; readings vary from person to person.", "zh": "人工巡检一次 2–3 小时，存在触电、跌落风险，读数因人而异。"}, "sol": {"de": "Vierbeiner lesen Zeiger-, Digital- und Zustandsanzeigen, Meldeleuchten und Infrarot-Temperaturen automatisch ab, laden selbst und kehren bei Funkabbruch autonom zurück. Im Einsatz u. a. in Konverterstationen in Zhejiang, im 110-kV-Netz in Xinjiang und an Windpark-Umspannwerken in der Wüste von Ningxia.", "en": "Quadrupeds automatically read analogue, digital and status gauges, indicator lights and infrared temperatures, charge themselves and return autonomously if the link drops. In use at converter stations in Zhejiang, on the 110 kV grid in Xinjiang and at desert wind-farm substations in Ningxia, among others.", "zh": "四足机器人自动识别指针表、数字表、状态表、指示灯和红外温度，自主充电，断网也能自主返航。已在浙江换流站、新疆 110kV 变电站、宁夏戈壁风电场升压站等地投用。"}, "result": [["100+", {"de": "Umspannwerke", "en": "substations", "zh": "变电站"}], ["96,5 %", {"de": "Erkennungsgenauigkeit", "en": "recognition accuracy", "zh": "识别准确率"}], [">1000 h", {"de": "ohne Störung (MTBF)", "en": "MTBF", "zh": "平均无故障"}]]}, {"id": "ningbo-steel", "img": "ningbo-steel", "region": "cn", "ind": "industrie", "featured": true, "product": "x30", "place": {"de": "Ningbo, China", "en": "Ningbo, China", "zh": "中国宁波"}, "client": {"de": "Ningbo Iron & Steel", "en": "Ningbo Iron & Steel", "zh": "宁波钢铁"}, "title": {"de": "Hochofen-Inspektion bei 50 °C", "en": "Blast-furnace inspection at 50 °C", "zh": "50 °C 高炉区智能巡检"}, "pain": {"de": "Hochofenvorplatz, Windformbühne, Kohle- und Brennstoffförderung: heiß, staubig, gefährlich — und doch täglich zu kontrollieren.", "en": "Blast-furnace front, tuyere platform, coal and fuel conveying: hot, dusty, dangerous — yet checked daily.", "zh": "高炉炉前区域、风口平台、输煤与燃料系统：高温、粉尘、危险，却必须每天巡查。"}, "sol": {"de": "Ein X30 läuft die Routen täglich über acht Stunden ab, überträgt Bilder und Messwerte in die Leitwarte und digitalisiert den gesamten Inspektionsablauf.", "en": "An X30 walks the routes for over eight hours a day, transmits images and readings to the control room and digitises the entire inspection process.", "zh": "X30 每天巡检超过 8 小时，图像和数据实时回传控制室，实现关键生产区域巡检流程的自动化和数字化。"}, "result": [[">8 h", {"de": "Inspektion pro Tag", "en": "inspection per day", "zh": "每天巡检时长"}], [">95 %", {"de": "Störungserkennung", "en": "fault recognition", "zh": "故障识别率"}], ["50 °C", {"de": "Umgebung auf der Route", "en": "ambient on route", "zh": "巡检环境温度"}]]}, {"id": "nanchang-police", "img": "nanchang-police", "region": "cn", "ind": "sicherheit", "product": "x30", "place": {"de": "Nanchang, China", "en": "Nanchang, China", "zh": "中国南昌"}, "client": {"de": "Polizei Nanchang", "en": "Nanchang police", "zh": "南昌公安"}, "title": {"de": "Intelligente Straßenstreife mit der Polizei", "en": "Smart street patrol alongside the police", "zh": "与警队协同的街面智能巡逻"}, "pain": {"de": "Zu wenig Personal für die Zahl der Streifen; Verstöße und Auffälligkeiten werden übersehen.", "en": "Too few officers for the number of patrols; violations and unusual behaviour get missed.", "zh": "警力不足，巡逻班次排不过来，违规和异常行为容易漏看。"}, "sol": {"de": "Vierbeiner streifen viermal täglich mit, erkennen Regelverstöße und auffälliges Verhalten und informieren Passanten per Lautsprecher. Weitere Aufgaben: Nachtstreife, Verkehrslenkung, Schutz öffentlicher Einrichtungen, Lagehilfe bei Notfällen.", "en": "Quadrupeds join the patrol four times a day, recognise rule violations and unusual behaviour, and inform passers-by over the loudspeaker. Further tasks: night patrol, traffic guidance, protection of public facilities, support in emergencies.", "zh": "机器狗每天参与 4 次巡逻，识别违章和异常行为，并通过喇叭开展安全宣教。拓展任务包括夜间防控、交通疏导、公共设施保护和突发应急支援。"}, "result": [["4×", {"de": "Streifen pro Tag", "en": "patrols per day", "zh": "每日巡逻"}], ["95 %", {"de": "Erkennung von Verstößen", "en": "violation recognition", "zh": "违章识别率"}], ["−80 %", {"de": "manuelle Streifenschichten", "en": "manual patrol shifts", "zh": "人工巡逻班次"}]]}, {"id": "flood-warrior", "img": "flood-warrior", "region": "cn", "ind": "feuerwehr", "featured": true, "product": "lynx-m20-pro", "place": {"de": "Zhejiang, China", "en": "Zhejiang, China", "zh": "中国浙江"}, "client": {"de": "Notfallmanagement-Behörde der Provinz Zhejiang", "en": "Zhejiang Provincial Department of Emergency Management", "zh": "浙江省应急管理厅"}, "title": {"de": "„KI-Hochwasserhelfer“ — der erste verkörperte KI-Roboter für Hochwasser- und Taifunschutz", "en": "“AI Flood Warrior” — the first embodied-AI robot for flood and typhoon protection", "zh": "\"AI 防汛勇士\"——全国首个防汛防台具身智能机器人"}, "pain": {"de": "Deiche, Hänge und überflutete Wege müssen bei Sturm kontrolliert werden — genau dann, wenn es für Menschen am gefährlichsten ist.", "en": "Dykes, slopes and flooded paths need checking during storms — exactly when it is most dangerous for people.", "zh": "台风暴雨时最需要巡查堤坝、山坡和积水道路，而这正是人员最危险的时候。"}, "sol": {"de": "Auf Basis des Lynx M20: KI-Großmodell und Zwei-Spektrum-Kamerakopf, durchquert schwieriges Gelände und 40 cm tiefes Wasser, erkennt Gefahrenstellen selbstständig und gibt abgestufte Warnungen aus. Übernimmt Kontrollgänge, Erkundung und Suche.", "en": "Based on the Lynx M20: AI large model and dual-spectrum camera head, crosses rough terrain and 40 cm deep water, identifies hazards on its own and issues graded warnings. Takes over patrols, reconnaissance and search.", "zh": "以山猫 M20 为平台，集成大模型与双光谱吊舱，可通行复杂地形、涉水 40 cm，独立完成隐患识别与分级预警，代替人工执行巡查、侦察与搜救。"}, "result": [["40 cm", {"de": "Wattiefe", "en": "wading depth", "zh": "涉水深度"}], ["#1", {"de": "erster seiner Art in China", "en": "first of its kind in China", "zh": "全国首个"}]]}, {"id": "confined-space", "img": "confined-space", "region": "cn", "ind": "feuerwehr", "product": "lynx-m20-pro", "place": {"de": "Zhejiang, China", "en": "Zhejiang, China", "zh": "中国浙江"}, "client": {"de": "Katastrophenschutzbehörde der Provinz", "en": "Provincial emergency management authority", "zh": "浙江省应急管理厅"}, "title": {"de": "Erkundung und Funk in Bergwerken und Tunneln", "en": "Reconnaissance and communications in mines and tunnels", "zh": "矿山与隧道密闭空间侦察通信"}, "pain": {"de": "In engen Räumen unter Tage: schlechte Sicht, kein Funk, hohe Gefahr für Rettungskräfte.", "en": "In confined spaces underground: poor visibility, no radio signal, high risk for rescuers.", "zh": "地下密闭空间能见度低、信号被屏蔽、救援人员风险极高。"}, "sol": {"de": "Auf Basis des Lynx M20 mit Edge-Cloud-KI, 5G- und Satellitenfunk sowie Lebenszeichen-Detektor: geht vor den Rettern hinein, erkundet die Lage, baut ein Notfunknetz auf und sucht nach Verschütteten.", "en": "Based on the Lynx M20 with edge-cloud AI, 5G and satellite communications and a life detector: goes in ahead of rescuers, assesses the situation, sets up an emergency network and searches for trapped people.", "zh": "以山猫 M20 为平台，融合端云协同 AI 与 5G + 卫星通信，搭载生命探测仪，先于救援人员进入，超前侦察、态势研判、应急组网并搜寻被困人员。"}, "result": [["5G + Sat", {"de": "Funk unter Tage", "en": "comms underground", "zh": "井下通信"}], ["#1", {"de": "erster Branchenroboter dieser Art", "en": "first industry robot of its kind", "zh": "行业首个"}]]}, {"id": "kekexili", "img": "kekexili", "region": "cn", "ind": "museum", "product": "x30", "place": {"de": "Hoh Xil, Tibet-Hochebene", "en": "Hoh Xil, Tibetan Plateau", "zh": "可可西里"}, "client": {"de": "Naturschutzgebiet", "en": "Nature reserve", "zh": "自然保护区"}, "title": {"de": "Der „Roboter-Tibetantilope“ — Wildtierbeobachtung ohne Störung", "en": "The “robot Tibetan antelope” — wildlife observation without disturbance", "zh": "\"机器藏羚羊\"——零打扰观测野生动物"}, "pain": {"de": "Scheue Wildtiere lassen sich mit herkömmlichen Mitteln weder lange noch aus der Nähe beobachten.", "en": "Shy wild animals cannot be observed for long or up close with conventional methods.", "zh": "敏感野生动物用传统手段难以长时间、近距离观测。"}, "sol": {"de": "Ein als Antilope verkleideter X30 mischt sich unter die Herde und zeichnet Wanderung und Fortpflanzung aus nächster Nähe auf — wertvolle Rohdaten für die Forschung, weniger Störung im Lebensraum.", "en": "An X30 disguised as an antelope joins the herd and records migration and breeding at close range — valuable raw data for research, less disturbance of the habitat.", "zh": "X30 化身\"藏羚羊\"融入羊群，以\"同伴\"视角近距离记录迁徙、繁殖等行为，为科研提供一手数据，同时减少对栖息地的干扰。"}, "result": [["4.600 m", {"de": "Höhe", "en": "altitude", "zh": "海拔"}], ["#1", {"de": "weltweit erste Roboter-Antilope", "en": "world’s first robot antelope", "zh": "全球首只"}]]}], "gallery": {"energie": [["hz-substation", {"de": "Umspannwerk, Hangzhou", "en": "Substation, Hangzhou", "zh": "杭州某变电站"}], ["ningxia-gobi", {"de": "Wüsten-Umspannwerk, Ningxia", "en": "Desert substation, Ningxia", "zh": "宁夏戈壁滩"}], ["xinjiang-110kv", {"de": "110-kV-Station, Xinjiang", "en": "110 kV station, Xinjiang", "zh": "新疆 110kV 变电站"}], ["zj-converter", {"de": "Konverterstation, Zhejiang", "en": "Converter station, Zhejiang", "zh": "浙江某换流站"}], ["sx-converter", {"de": "Konverterstation, Shaoxing", "en": "Converter station, Shaoxing", "zh": "绍兴换流站"}], ["datengxia", {"de": "Wasserkraft Datengxia", "en": "Datengxia hydro project", "zh": "大藤峡水利枢纽"}], ["hz-thermal", {"de": "Wärmekraftwerk, Hangzhou", "en": "Thermal power plant, Hangzhou", "zh": "杭州某火电厂"}], ["eu-nuclear", {"de": "Kernkraftwerk, Europa", "en": "Nuclear power plant, Europe", "zh": "欧洲核电站"}]], "feuerwehr": [["mission-2026", {"de": "Übung „Mission 2026“", "en": "Drill “Mission 2026”", "zh": "应急使命·2026"}], ["changsha-fire", {"de": "Feuerwehr Changsha", "en": "Changsha fire brigade", "zh": "长沙消防"}], ["xihu-forest", {"de": "Waldbrandschutz West Lake", "en": "West Lake forest fire service", "zh": "西湖森林消防"}], ["zj-forest", {"de": "Waldbrandschutz Zhejiang", "en": "Zhejiang forest fire service", "zh": "浙江森林消防"}], ["hz-fire", {"de": "Feuerwehr Hangzhou", "en": "Hangzhou fire brigade", "zh": "杭州消防支队"}], ["shanxi-forest", {"de": "Forstübung Shanxi", "en": "Forestry drill, Shanxi", "zh": "山西林草局演练"}], ["henan-highrise", {"de": "Hochhaus-Übung, Henan", "en": "High-rise drill, Henan", "zh": "河南超高层实战演练"}], ["yulin-chem", {"de": "Chemie-Notfall, Yulin", "en": "Chemical emergency, Yulin", "zh": "榆林化学应急救援"}]], "sicherheit": [["games-venue", {"de": "Nationale Spiele", "en": "National Games venue", "zh": "全运会场馆"}], ["sh-police", {"de": "Straßenstreife der Polizei Shanghai", "en": "Shanghai police street patrol", "zh": "上海公安街面巡逻"}], ["bj-patrol", {"de": "Streife Beijing E-Town", "en": "Beijing E-Town patrol", "zh": "北京经开区巡逻"}], ["cd-police", {"de": "Straßenstreife der Polizei Chengdu", "en": "Chengdu police street patrol", "zh": "成都公安街面巡逻"}], ["hz-police", {"de": "Revierstreife der Polizei Hangzhou", "en": "Hangzhou police district patrol", "zh": "杭州公安辖区巡逻"}], ["yiwu-market", {"de": "Großmarkt Yiwu", "en": "Yiwu trade market", "zh": "义乌国际商贸城"}], ["sg-park", {"de": "Industriepark, Singapur", "en": "Industrial park, Singapore", "zh": "新加坡园区巡逻"}], ["worldcup", {"de": "WM 2026, Monterrey", "en": "World Cup 2026, Monterrey", "zh": "美加墨世界杯"}]], "industrie": [["faw-mould", {"de": "Werkzeugbau FAW", "en": "FAW tooling plant", "zh": "一汽模具厂"}], ["js-water", {"de": "Wasserwerk, Jiangsu", "en": "Waterworks, Jiangsu", "zh": "江苏某自来水厂"}], ["reservoir", {"de": "Stausee Süd-Nord-Kanal", "en": "South–North Water reservoir", "zh": "南水北调某水库"}], ["hz-construction", {"de": "Baustelle, Hangzhou", "en": "Construction site, Hangzhou", "zh": "杭州某建筑工地"}], ["zz-water", {"de": "Wasserwerk, Zhengzhou", "en": "Waterworks, Zhengzhou", "zh": "郑州某自来水厂"}], ["tangshan-port", {"de": "Förderband, Hafen Tangshan", "en": "Conveyor, Tangshan port", "zh": "唐山港口皮带机"}], ["sa-factory", {"de": "Werk, Südamerika", "en": "Plant, South America", "zh": "南美工厂"}], ["na-warehouse", {"de": "Lager, Nordamerika", "en": "Warehouse, North America", "zh": "北美仓储"}]], "museum": [["na-delivery", {"de": "Zustellung, Nordamerika", "en": "Delivery, North America", "zh": "北美物流配送"}], ["scenic-transport", {"de": "Materialtransport im Ausflugsgebiet", "en": "Transport in a scenic area", "zh": "景区物资搬运"}], ["bayberry", {"de": "Erntehilfe Pappelbeere", "en": "Bayberry harvest help", "zh": "仙居杨梅助收"}], ["longjing-tea", {"de": "Erntehilfe Longjing-Tee", "en": "Longjing tea harvest help", "zh": "西湖龙井茶助收"}], ["suchao-live", {"de": "Live-Übertragung Fußballliga", "en": "Football league live broadcast", "zh": "苏超赛事直播"}]], "forschung": [["shu", {"de": "Universität Shanghai — Lehre", "en": "Shanghai University — teaching", "zh": "上海大学 智能机器人教学研究"}], ["xjtu", {"de": "Xi’an Jiaotong — Datenerfassung", "en": "Xi’an Jiaotong — data collection", "zh": "西安交通大学 智能数据采集"}], ["zjut", {"de": "Zhejiang Univ. of Technology — Labor", "en": "Zhejiang Univ. of Technology — lab", "zh": "浙江工业大学 联合实验室"}], ["cjlu", {"de": "China Jiliang Univ. — Wahrnehmung", "en": "China Jiliang Univ. — perception", "zh": "中国计量大学 感知实验室"}], ["xust", {"de": "Xi’an Univ. of Sci. & Tech. — Campusstreife", "en": "Xi’an Univ. of Sci. & Tech. — campus patrol", "zh": "西安科技大学 校园巡检"}], ["huzhou", {"de": "Berufskolleg Huzhou — Ausbildung", "en": "Huzhou Vocational — training", "zh": "湖州职业技术学院 实训基地"}]]}, "partner": {"ranks": [["#1", {"de": "weltweit bei Vierbeinern im Industrieeinsatz", "en": "worldwide in industrial quadruped applications", "zh": "全球四足机器人行业应用第一"}], ["#2", {"de": "weltweit bei Vierbeiner-Robotern insgesamt", "en": "worldwide in quadruped robots overall", "zh": "全球四足机器人第二"}], ["#4", {"de": "weltweit bei verkörperter KI-Robotik", "en": "worldwide in embodied-AI robotics", "zh": "全球具身智能机器人第四"}]], "numbers": [["200+", {"de": "Patentanmeldungen", "en": "patent applications", "zh": "专利申请"}], ["130+", {"de": "erteilte Patente", "en": "granted patents", "zh": "专利授权"}], ["36", {"de": "Erfindungspatente", "en": "invention patents", "zh": "发明授权"}], ["8", {"de": "nationale & Verbandsnormen", "en": "national & industry standards", "zh": "国家级与团体标准"}], ["45", {"de": "Länder und Regionen", "en": "countries and regions", "zh": "国家和地区"}], ["1.200+", {"de": "reale Einsatzszenarien", "en": "real deployment scenarios", "zh": "真实落地场景"}]], "firsts": [["2021", {"de": "Weltweit erster Vierbeiner mit vollautonomer Umspannwerk-Inspektion", "en": "World’s first quadruped to inspect a substation fully autonomously", "zh": "全球首个实现变电站全自主巡检的四足机器人"}], ["2022", {"de": "Weltweit erste Brandschutz- und Rettungslösung mit Vierbeinern", "en": "World’s first emergency firefighting solution built on quadrupeds", "zh": "全球首个推出应急消防解决方案的四足机器人"}], ["2024", {"de": "Erster chinesischer Industrie-Vierbeiner im Stromnetz im Ausland (Singapur)", "en": "First Chinese industrial quadruped in a foreign power grid (Singapore)", "zh": "国产四足机器人首次海外行业应用（新加坡电网）"}], ["2025", {"de": "Weltweit erster industrieller Humanoid für jedes Wetter (IP66)", "en": "World’s first all-weather industrial humanoid (IP66)", "zh": "全球首款行业级全天候人形机器人（IP66）"}]], "standards": [{"de": "Sicherheitsanforderungen für Inspektionsroboter (national)", "en": "Safety requirements for inspection robots (national)", "zh": "巡检机器人安全要求（国家标准）"}, {"de": "Leistung und Prüfverfahren integrierter Robotergelenke (national)", "en": "Performance and test methods for integrated robot joints (national)", "zh": "机器人一体化关节性能及试验方法（国家标准）"}, {"de": "Allgemeine Technik für Industrie-Inspektionsvierbeiner", "en": "General specification for industrial inspection quadrupeds", "zh": "工业巡检四足机器人通用技术条件"}, {"de": "Beinroboter-Inspektion in Kraftwerken und Umspannwerken", "en": "Legged-robot inspection in power plants and substations", "zh": "电力厂站足式机器人巡检"}]}, "humanoidIntro": {"de": "Zweibeinige Ganzkörperplattformen für Arbeitsplätze, Werkzeuge und Wege, die für Menschen gebaut wurden. Den Anfang macht der DR02 — der erste industrielle Humanoid, der nach IP66 bei jedem Wetter draußen arbeitet.", "en": "Bipedal whole-body platforms for workstations, tools and routes built for people. First up is the DR02 — the first industrial humanoid that works outdoors in any weather to IP66.", "zh": "面向为人设计的工位、工具与通道的双足全身平台。首发型号 DR02——首款可在户外全天候作业（IP66）的行业级人形机器人。"}});
+})({"newProducts": [{"id": "dr02", "slug": "humanoid-nic-h02", "sku": "NIC-HU-H02", "category": "humanoid", "brand": "NIC Robotics", "order": 1, "name": "NIC-H02", "family": {"de": "Industrieller Humanoid", "en": "Industrial Humanoid", "zh": "工业级人形机器人"}, "price": 5000, "badge": {"de": "Weltpremiere", "en": "World first", "zh": "全球首款"}, "photo": true, "tagline": {"de": "Der erste industrielle Humanoid für jedes Wetter. IP66, −20 °C bis 55 °C.", "en": "The first industrial humanoid built for any weather. IP66, −20 °C to 55 °C.", "zh": "全球首款行业级全天候人形机器人。IP66，−20 °C 至 55 °C。"}, "summary": {"de": "Der NIC-H02 bringt die Menschengestalt dorthin, wo bisher nur Menschen arbeiten konnten: an Schalttafeln, Treppen und Werkzeuge, die für Hände und Beine gebaut sind — und das draußen, bei Regen, Staub, Frost und Hitze. Er hat Feldtests im Umspannwerk und Brandschutz-Übungen im Freien absolviert und ist für Einsätze mit hohem Risiko und hoher Belastung ausgelegt.", "en": "The NIC-H02 brings the human form to places only people could work until now: control panels, stairs and tools built for hands and legs — outdoors, in rain, dust, frost and heat. It has completed substation field tests and outdoor fire-rescue drills, and is designed for high-risk, high-intensity work.", "zh": "NIC-H02 把人的形态带到过去只有人能干活的地方：为人手和人腿设计的控制柜、楼梯和工具——而且是在户外，风雨、粉尘、严寒、酷暑都能作业。它已完成变电站现场作业测试和户外消防救援演练，面向高危、高强度任务设计。"}, "highlights": [{"de": "Ganzkörper wasser- und staubdicht nach IP66 — für Einsätze im Freien rund ums Jahr", "en": "Full-body IP66 water and dust protection — for outdoor work all year round", "zh": "整机 IP66 防水防尘，满足全天候户外作业"}, {"de": "Arbeitsbereich −20 °C bis 55 °C", "en": "Operating range −20 °C to 55 °C", "zh": "工作温度 −20 °C 至 55 °C"}, {"de": "Gehen 1,5 m/s, Spitze 4 m/s", "en": "Walking 1.5 m/s, peak 4 m/s", "zh": "行走速度 1,5 m/s，极限速度 4 m/s"}, {"de": "Treppenstufen bis 25 cm, Steigungen bis 20°", "en": "Stairs up to 25 cm, slopes up to 20°", "zh": "可上 25 cm 台阶，爬 20° 斜坡"}, {"de": "275 TOPS Rechenleistung serienmäßig, optional 2.070 TOPS", "en": "275 TOPS computing as standard, 2,070 TOPS optional", "zh": "标配 275 TOPS 算力，可选配 2070 TOPS"}, {"de": "Sensorfusion aus Lidar, Tiefenkamera und Weitwinkelkameras", "en": "Sensor fusion of lidar, depth camera and wide-angle cameras", "zh": "激光雷达 + 深度相机 + 广角相机多传感器融合"}, {"de": "Feldtest im Umspannwerk und Brandschutz-Übung im Freien abgeschlossen", "en": "Substation field test and outdoor fire-rescue drill completed", "zh": "已完成变电站现场作业测试与户外消防救援演练"}], "specs": [{"group": {"de": "Körper", "en": "Body", "zh": "机体"}, "rows": [{"k": {"de": "Schutzart", "en": "Ingress protection", "zh": "防护等级"}, "v": "IP66"}, {"k": {"de": "Umgebungstemperatur", "en": "Ambient temperature", "zh": "环境温度"}, "v": "−20 °C … 55 °C"}]}, {"group": {"de": "Bewegung", "en": "Motion", "zh": "运动性能"}, "rows": [{"k": {"de": "Gehgeschwindigkeit", "en": "Walking speed", "zh": "行走速度"}, "v": "1,5 m/s"}, {"k": {"de": "Höchstgeschwindigkeit", "en": "Top speed", "zh": "极限速度"}, "v": "4 m/s"}, {"k": {"de": "Treppenstufe", "en": "Stair height", "zh": "楼梯高度"}, "v": "25 cm"}, {"k": {"de": "Steigung", "en": "Slope", "zh": "斜坡角度"}, "v": "20°"}]}, {"group": {"de": "Wahrnehmung & Rechner", "en": "Perception & compute", "zh": "感知与算力"}, "rows": [{"k": {"de": "Rechenleistung", "en": "Computing power", "zh": "算力"}, "v": {"de": "275 TOPS (optional 2.070 TOPS)", "en": "275 TOPS (2,070 TOPS optional)", "zh": "275 TOPS（可选 2070 TOPS）"}}, {"k": {"de": "Sensoren", "en": "Sensors", "zh": "传感器"}, "v": {"de": "Lidar, Tiefenkamera, Weitwinkelkameras", "en": "Lidar, depth camera, wide-angle cameras", "zh": "激光雷达、深度相机、广角相机"}}]}], "gallery": ["dr02-main"], "scenes": [], "hero": "x30-control", "useCases": ["energie", "feuerwehr", "industrie"]}, {"id": "lynx-s10", "slug": "nic-s10", "sku": "NIC-WL-S10", "category": "radbein", "brand": "NIC Robotics", "order": 0, "name": "NIC-S10", "family": {"de": "Kompakter Rad-Bein-Roboter", "en": "Compact Wheel-Legged Robot", "zh": "小型轮足机器人"}, "price": 5000, "badge": {"de": "Neu", "en": "New", "zh": "新品"}, "photo": true, "tagline": {"de": "Unter 20 kg, von einer Person tragbar, über 8 m/s.", "en": "Under 20 kg, one-person portable, over 8 m/s.", "zh": "含电池不到 20 kg，单人可携，极速超 8 m/s。"}, "summary": {"de": "Der NIC-S10 ist der kleine Rad-Bein-Roboter für Einsätze, bei denen jede Minute zählt: Eine Person trägt ihn aus dem Fahrzeug und setzt ihn sofort ab. Er schlüpft durch enge Gänge und Trümmerspalten, steht auf zwei Beinen und gleitet vorwärts wie rückwärts — gedacht für Rettung, Erkundung und Inspektion auf engem Raum.", "en": "The NIC-S10 is the small wheel-legged robot for jobs where every minute counts: one person carries it from the vehicle and deploys it immediately. It slips through narrow passages and rubble gaps, stands on two legs and glides forwards and backwards — built for rescue, reconnaissance and inspection in tight spaces.", "zh": "NIC-S10 是为分秒必争的任务打造的小型轮足机器人：一个人就能从车上搬下来、立即投入使用。它能穿过狭窄通道和废墟缝隙，可双足站立、正反向滑行——专为救援侦察和狭小空间巡检设计。"}, "highlights": [{"de": "Gewicht inklusive Akku unter 20 kg — Einsatz durch eine Person", "en": "Under 20 kg including battery — deployed by one person", "zh": "含电池整机不到 20 kg，单人即可部署"}, {"de": "Höchstgeschwindigkeit über 8 m/s", "en": "Top speed over 8 m/s", "zh": "极限速度超过 8 m/s"}, {"de": "Zweibeiniger Stand, Vorwärts- und Rückwärtsgleiten", "en": "Bipedal stance, forward and reverse gliding", "zh": "支持双足站立、正反向滑行等极限动作"}, {"de": "Vier Weitwinkelkameras, Lidar vorn und hinten, hardwaresynchronisiert", "en": "Four wide-angle cameras, front and rear lidar, hardware-synchronised", "zh": "四向广角相机 + 前后双激光雷达，硬件级时间同步"}, {"de": "IP66 — staubdicht und gegen Starkregen geschützt", "en": "IP66 — dust-tight and protected against heavy rain", "zh": "IP66 防护，防尘防暴雨"}, {"de": "Arbeitsbereich −20 °C bis 55 °C, ganzjährig in jedem Gelände", "en": "Operating range −20 °C to 55 °C, all year, any terrain", "zh": "−20 °C 至 55 °C 宽温作业，全天候全地形"}], "specs": [{"group": {"de": "Körper", "en": "Body", "zh": "机体"}, "rows": [{"k": {"de": "Gewicht inkl. Akku", "en": "Weight incl. battery", "zh": "整机重量（含电池）"}, "v": "< 20 kg"}, {"k": {"de": "Schutzart", "en": "Ingress protection", "zh": "防护等级"}, "v": "IP66"}, {"k": {"de": "Umgebungstemperatur", "en": "Ambient temperature", "zh": "环境温度"}, "v": "−20 °C … 55 °C"}]}, {"group": {"de": "Leistung", "en": "Performance", "zh": "性能"}, "rows": [{"k": {"de": "Höchstgeschwindigkeit", "en": "Top speed", "zh": "极限速度"}, "v": "> 8 m/s"}, {"k": {"de": "Sonderbewegungen", "en": "Special motions", "zh": "特技动作"}, "v": {"de": "Zweibeiniger Stand, Gleiten vorwärts/rückwärts", "en": "Bipedal stance, forward/reverse gliding", "zh": "双足站立、正反滑行"}}]}, {"group": {"de": "Wahrnehmung", "en": "Perception", "zh": "感知"}, "rows": [{"k": {"de": "Kameras", "en": "Cameras", "zh": "相机"}, "v": {"de": "4 × Weitwinkel, rundum", "en": "4 × wide-angle, all-round", "zh": "四向广角"}}, {"k": {"de": "Lidar", "en": "Lidar", "zh": "激光雷达"}, "v": {"de": "vorn und hinten", "en": "front and rear", "zh": "前后双雷达"}}]}], "gallery": ["s10-main"], "scenes": [], "hero": "m20s-dust", "useCases": ["feuerwehr", "sicherheit", "industrie"]}], "extra": {"x30": [{"de": "Freitragende Industrie-Gittertreppen bis 45° auf- und abwärts", "en": "Open-riser industrial grating stairs up to 45°, up and down", "zh": "可灵活上下 45° 工业镂空楼梯"}, {"de": "Autonome Navigation auch bei Dunkelheit, Gegenlicht und Flackerlicht", "en": "Autonomous navigation in darkness, glare and flickering light", "zh": "在昏暗、强光、闪烁甚至无光环境下自主导航作业"}, {"de": "25 % mehr Laufzeit unter Last, Akkutausch direkt vor Ort", "en": "25 % more runtime under load, battery swap on site", "zh": "负载续航提升 25%，电池支持现场快速拆换"}], "lite3": [{"de": "Nutzlast beim Gehen bis 7,5 kg (+40 %), 90 Minuten Dauerbetrieb", "en": "Walking payload up to 7.5 kg (+40 %), 90 minutes continuous operation", "zh": "极限行走负载提升 40% 至 7.5 kg，持续运动 90 分钟"}, {"de": "Rund dreifache Rechenleistung, Funktionen per OTA-Update", "en": "Around three times the computing power, features via OTA updates", "zh": "整体算力提升近 3 倍，支持 OTA 升级持续进化"}]}, "cases": [{"id": "sg-tunnel", "img": "sg-tunnel", "region": "intl", "ind": "energie", "featured": true, "product": "x30", "place": {"de": "Singapur", "en": "Singapore", "zh": "新加坡"}, "client": {"de": "SP Group (Singapore Power)", "en": "SP Group (Singapore Power)", "zh": "新加坡能源集团（SP Group）"}, "title": {"de": "Unterirdische Stromtunnel — der erste Einsatz eines chinesischen Industrie-Vierbeiners in einem ausländischen Stromnetz", "en": "Underground power tunnels — the first deployment of a Chinese industrial quadruped in a foreign power grid", "zh": "地下电力隧道——首台在海外电力系统落地的国产行业级四足机器人"}, "pain": {"de": "Techniker liefen für jede Kontrolle bis zu 6 km durch den Kabeltunnel — zwei bis drei Stunden pro Rundgang, in engen, warmen Röhren.", "en": "Technicians walked up to 6 km through the cable tunnel for every check — two to three hours per round, in narrow, warm tubes.", "zh": "技术人员每次巡检要在电缆隧道里步行最长 6 公里，每轮耗时 2–3 小时，环境狭窄闷热。"}, "sol": {"de": "Ein NIC-30 mit Kamera und Wärmebild läuft Abschnitte des rund 40 km langen Tunnelnetzes autonom ab, erkennt Risse, Feuchtigkeit und Anomalien und liefert nach jeder Runde einen Bericht. Im Notfall geht er als Erster hinein und meldet die Lage live. Sensorik, Erkennung und Navigation wurden an die Tunnelbauweise vor Ort angepasst.", "en": "A NIC-30 with camera and thermal imaging autonomously patrols sections of the roughly 40 km tunnel network, detects cracks, damp and anomalies, and delivers a report after every round. In an emergency it goes in first and reports the situation live. Sensors, recognition and navigation were adapted to the local tunnel design.", "zh": "NIC-30 搭载高清相机与红外热像仪，在约 40 公里的隧道网络中自主巡检，识别裂缝、渗水等异常，每轮结束自动生成报告。紧急情况下可作为\"先遣员\"进入隧道实时回传现场情况。传感器、识别算法与导航逻辑均针对当地隧道结构做了定制。"}, "result": [["480 h", {"de": "Personalzeit pro Jahr gespart", "en": "Staff hours saved per year", "zh": "每年节省人工巡检"}], ["40 km", {"de": "Tunnelnetz", "en": "Tunnel network", "zh": "隧道网络"}], ["#1", {"de": "erster Auslandseinsatz im Stromnetz", "en": "first overseas grid deployment", "zh": "首个海外电力落地"}]]}, {"id": "eu-nuclear", "img": "eu-nuclear", "region": "intl", "ind": "energie", "featured": true, "product": "x30", "place": {"de": "Leibstadt, Schweiz — direkt an der deutschen Grenze", "en": "Leibstadt, Switzerland — right on the German border", "zh": "瑞士莱布施塔特——紧邻德国边境"}, "client": {"de": "Kernkraftwerk Leibstadt (KKL)", "en": "Leibstadt Nuclear Power Plant (KKL)", "zh": "莱布施塔特核电站（KKL）"}, "title": {"de": "Digitale Instandhaltung in einem der leistungsstärksten Kernkraftwerke der Schweiz", "en": "Digital maintenance at one of Switzerland’s most powerful nuclear plants", "zh": "瑞士发电量最大的核电站之一，推进数字化运维"}, "pain": {"de": "Das KKL deckt rund ein Siebtel des Schweizer Strombedarfs. Rundgänge in kontrollierten Bereichen sollen kürzer werden, die Aufenthaltszeit des Personals sinken — ohne dass Anlagedaten das Werk verlassen.", "en": "KKL covers about one seventh of Swiss electricity demand. Rounds in controlled areas should get shorter and staff exposure time lower — without plant data leaving the site.", "zh": "KKL 承担瑞士约七分之一的用电需求。电站希望缩短受控区域内的人工巡检、减少人员停留时间，同时确保电站数据不出厂。"}, "sol": {"de": "Vierbeiner-Inspektion mit Geländegängigkeit und multimodaler Sensorik. Alle Daten laufen in ein lokales Managementsystem im gesicherten Werksnetz — automatische Alarme und Fernsteuerung ausschließlich unter der IT-Hoheit des Kraftwerks, ohne Datenübertragung nach außen.", "en": "Quadruped inspection with all-terrain mobility and multimodal sensing. All data flows into a local management system inside the secured plant network — automatic alerts and remote dispatch strictly under the plant’s own IT governance, with no external data transfer.", "zh": "四足机器人凭借复杂地形通行与多模态感知开展巡检。所有数据同步到电站安全内网中的本地管理系统，自动告警与远程调度完全在电站自己的 IT 管控下运行，不向外部传输任何数据。"}, "result": [["1/7", {"de": "des Schweizer Stroms", "en": "of Swiss electricity", "zh": "瑞士用电量"}], ["0", {"de": "Daten nach außen", "en": "data leaves the site", "zh": "数据外传"}], ["EU", {"de": "Datenhoheit gewahrt", "en": "data sovereignty kept", "zh": "数据主权合规"}]]}, {"id": "worldcup", "img": "worldcup", "region": "intl", "ind": "sicherheit", "featured": true, "product": "lynx-m20", "place": {"de": "Monterrey, Mexiko", "en": "Monterrey, Mexico", "zh": "墨西哥蒙特雷"}, "client": {"de": "FIFA-Weltmeisterschaft 2026, Estadio Monterrey", "en": "FIFA World Cup 2026, Monterrey Stadium", "zh": "2026 美加墨世界杯·蒙特雷体育场"}, "title": {"de": "Sicherheitsstreife bei der Fußball-WM 2026", "en": "Security patrol at the 2026 FIFA World Cup", "zh": "2026 世界杯赛场安防巡逻"}, "pain": {"de": "Rund 53.000 Zuschauer, etwa 125.000 m² Fläche: Manuelle Streifen sind langsam, haben tote Winkel und melden Vorfälle zu spät.", "en": "Some 53,000 spectators and about 125,000 m² of floor area: manual patrols are slow, leave blind spots and report incidents too late.", "zh": "约 5.3 万名观众、约 12.5 万平方米场地：人工巡逻效率低、盲区多、上报慢。"}, "sol": {"de": "Eine Staffel NIC-M20 streift innen und außen um das Stadion: autonome Routen, Ausweichen vor Personen und Fahrzeugen, Treppen und enge Durchgänge. Rundumkameras übertragen live; die Auswertung an Bord erkennt Menschenansammlungen und Auffälligkeiten an Anlagen und warnt sofort per Durchsage.", "en": "A squad of NIC-M20 patrols inside and outside the stadium: autonomous routes, avoiding people and vehicles, stairs and narrow passages. All-round cameras stream live; on-board analysis spots abnormal crowds and facility issues and warns instantly by loudspeaker.", "zh": "NIC-M20 组成巡逻小队，在体育场内外按预设路线自主巡逻，避让行人车辆，上下楼梯、穿越狭窄通道。全景相机实时回传画面，端侧智能分析识别人群异常聚集和设施异常，立即语音告警。"}, "result": [["53.000", {"de": "Zuschauerkapazität", "en": "spectator capacity", "zh": "观众容量"}], ["125.000 m²", {"de": "Fläche überwacht", "en": "area covered", "zh": "覆盖面积"}], ["24/7", {"de": "Streife ohne Lücken", "en": "gap-free patrol", "zh": "全天候巡逻"}]]}, {"id": "sg-park", "img": "sg-park", "region": "intl", "ind": "sicherheit", "product": "x30", "place": {"de": "Singapur", "en": "Singapore", "zh": "新加坡"}, "client": {"de": "Sicherheitsdienstleister Certis — Industriepark", "en": "Security provider Certis — industrial park", "zh": "Certis 安保集团·产业园区"}, "title": {"de": "Werkschutz mit Treppen, Kies und Brandschutzzonen", "en": "Site security across stairs, gravel and fire lanes", "zh": "园区安防：楼梯、碎石路、消防通道全覆盖"}, "pain": {"de": "Große Gelände mit Treppen und Grünflächen, viele tote Winkel, Verstöße werden selten belegbar dokumentiert.", "en": "Large sites with stairs and green areas, many blind spots, violations rarely documented in a provable way.", "zh": "园区大、楼梯和绿化带多，盲区多，违规行为难以留证。"}, "sol": {"de": "Der NIC-30 läuft Treppen und Kieswege, erkennt Fußgängerüberwege, prüft Personen, Fahrzeuge und den Zustand von Anlagen wie Ladesäulen. Ein Falschparker in der Feuerwehrzufahrt wird mit Position automatisch an die Leitstelle gemeldet.", "en": "The NIC-30 climbs stairs and gravel paths, recognises crosswalks, and checks people, vehicles and the status of assets such as charging points. A car parked in a fire lane is reported automatically to the control room with its exact position.", "zh": "NIC-30 稳定上下楼梯、穿越碎石路，识别人行横道，实时检查人员、车辆和充电桩等设施状态。发现消防通道违停时自动上报并记录精确坐标。"}, "result": [["100 %", {"de": "Route lückenlos", "en": "route covered", "zh": "路线全覆盖"}], ["GPS", {"de": "Verstoß mit Position belegt", "en": "violations geo-tagged", "zh": "违规带坐标留证"}]]}, {"id": "na-delivery", "img": "na-delivery", "region": "intl", "ind": "logistik", "product": "lynx-m20s", "place": {"de": "Nordamerika", "en": "North America", "zh": "北美"}, "client": {"de": "Weltweit bekannter Onlinehändler", "en": "Well-known global e-commerce company", "zh": "全球知名电商企业"}, "title": {"de": "Zustellung bis an die Haustür — Stufen inklusive", "en": "Delivery to the front door — steps included", "zh": "包裹送到家门口——台阶也不怕"}, "pain": {"de": "Die letzten Meter enden oft an Stufen, Bordsteinen und Rasen — dort scheitern Lieferroboter auf Rädern.", "en": "The last few metres often end at steps, kerbs and lawns — where wheeled delivery robots fail.", "zh": "最后几米常常是台阶、路沿和草坪，轮式配送机器人到不了。"}, "sol": {"de": "Rad-Bein-Roboter fahren auf dem Gehweg schnell auf Rädern und steigen an der Haustür die Stufen hinauf — mit Paket auf dem Rücken.", "en": "Wheel-legged robots drive fast along the pavement on wheels and climb the steps at the door — parcel on their back.", "zh": "轮足机器人在人行道上用轮子快速行驶，到门口直接迈上台阶，把包裹送到门前。"}, "result": [["35 kg", {"de": "Nutzlast", "en": "payload", "zh": "负载"}], ["30 cm", {"de": "Stufen unter Last", "en": "steps under load", "zh": "负载跨台阶"}]]}, {"id": "na-warehouse", "img": "na-warehouse", "region": "intl", "ind": "industrie", "product": "x30", "place": {"de": "Nordamerika", "en": "North America", "zh": "北美"}, "client": {"de": "Produktions- und Lagerstandorte", "en": "Manufacturing and warehouse sites", "zh": "制造与仓储园区"}, "title": {"de": "Lager- und Werksinspektion mit Manipulator", "en": "Warehouse and plant inspection with manipulator arm", "zh": "搭载机械臂的仓储与工厂巡检"}, "pain": {"de": "Weitläufige Hallen und Außenflächen — die Kontrollgänge binden viel Personal.", "en": "Extensive halls and outdoor areas — inspection rounds tie up a lot of staff.", "zh": "厂房和室外区域面积大，巡检占用大量人手。"}, "sol": {"de": "Ein NIC-30 mit Greifarm und Sensorpaket kontrolliert Hallen, Tore und Außenanlagen — und kann einfache Handgriffe selbst ausführen.", "en": "A NIC-30 with gripper arm and sensor package checks halls, doors and outdoor assets — and can carry out simple manual tasks itself.", "zh": "NIC-30 搭载机械臂和传感器组件，巡查厂房、出入口和室外设施，还能完成简单的操作动作。"}, "result": [["24/7", {"de": "Inspektion", "en": "inspection", "zh": "巡检"}], ["IP67", {"de": "drinnen und draußen", "en": "indoors and out", "zh": "室内外通用"}]]}, {"id": "sa-factory", "img": "sa-factory", "region": "intl", "ind": "industrie", "product": "x30", "place": {"de": "Südamerika", "en": "South America", "zh": "南美"}, "client": {"de": "Pipeline- und Werksanlagen", "en": "Pipeline and plant facilities", "zh": "管线与工厂设施"}, "title": {"de": "Inspektion an Rohrleitungen und Armaturen", "en": "Inspection of pipelines and valves", "zh": "管线与阀门巡检"}, "pain": {"de": "Ventile, Rohrleitungen und Messstellen verteilt über weite Außenflächen, bei Hitze und wechselndem Wetter.", "en": "Valves, pipelines and measuring points spread over large outdoor areas, in heat and changing weather.", "zh": "阀门、管线和测点分布在大面积室外区域，高温和天气多变。"}, "sol": {"de": "Vierbeiner mit Kamera- und Gassensorik laufen feste Routen, lesen Anzeigen ab und melden Leckagen oder Übertemperatur.", "en": "Quadrupeds with camera and gas sensing walk fixed routes, read gauges and report leaks or overheating.", "zh": "四足机器人搭载相机和气体传感器按固定路线巡检，读取仪表，发现泄漏或过温立即告警。"}, "result": [["−20…55 °C", {"de": "Einsatzbereich", "en": "operating range", "zh": "工作温度"}], ["IP67", {"de": "Schutzart", "en": "protection", "zh": "防护等级"}]]}, {"id": "substations", "img": "hz-substation", "region": "cn", "ind": "energie", "featured": true, "product": "x30", "place": {"de": "China — über 100 Standorte", "en": "China — more than 100 sites", "zh": "中国——超过 100 座站点"}, "client": {"de": "State Grid, China Southern Power Grid u. a.", "en": "State Grid, China Southern Power Grid and others", "zh": "国家电网、南方电网等"}, "title": {"de": "Vollautonome Umspannwerk-Inspektion — als Erste weltweit", "en": "Fully autonomous substation inspection — first in the world", "zh": "全球首个实现变电站全自主巡检的四足机器人"}, "pain": {"de": "Ein manueller Rundgang dauert 2–3 Stunden, mit Stromschlag- und Absturzgefahr; Messwerte werden unterschiedlich abgelesen.", "en": "A manual round takes 2–3 hours, with electrocution and fall hazards; readings vary from person to person.", "zh": "人工巡检一次 2–3 小时，存在触电、跌落风险，读数因人而异。"}, "sol": {"de": "Vierbeiner lesen Zeiger-, Digital- und Zustandsanzeigen, Meldeleuchten und Infrarot-Temperaturen automatisch ab, laden selbst und kehren bei Funkabbruch autonom zurück. Im Einsatz u. a. in Konverterstationen in Zhejiang, im 110-kV-Netz in Xinjiang und an Windpark-Umspannwerken in der Wüste von Ningxia.", "en": "Quadrupeds automatically read analogue, digital and status gauges, indicator lights and infrared temperatures, charge themselves and return autonomously if the link drops. In use at converter stations in Zhejiang, on the 110 kV grid in Xinjiang and at desert wind-farm substations in Ningxia, among others.", "zh": "四足机器人自动识别指针表、数字表、状态表、指示灯和红外温度，自主充电，断网也能自主返航。已在浙江换流站、新疆 110kV 变电站、宁夏戈壁风电场升压站等地投用。"}, "result": [["100+", {"de": "Umspannwerke", "en": "substations", "zh": "变电站"}], ["96,5 %", {"de": "Erkennungsgenauigkeit", "en": "recognition accuracy", "zh": "识别准确率"}], [">1000 h", {"de": "ohne Störung (MTBF)", "en": "MTBF", "zh": "平均无故障"}]]}, {"id": "ningbo-steel", "img": "ningbo-steel", "region": "cn", "ind": "industrie", "featured": true, "product": "x30", "place": {"de": "Ningbo, China", "en": "Ningbo, China", "zh": "中国宁波"}, "client": {"de": "Ningbo Iron & Steel", "en": "Ningbo Iron & Steel", "zh": "宁波钢铁"}, "title": {"de": "Hochofen-Inspektion bei 50 °C", "en": "Blast-furnace inspection at 50 °C", "zh": "50 °C 高炉区智能巡检"}, "pain": {"de": "Hochofenvorplatz, Windformbühne, Kohle- und Brennstoffförderung: heiß, staubig, gefährlich — und doch täglich zu kontrollieren.", "en": "Blast-furnace front, tuyere platform, coal and fuel conveying: hot, dusty, dangerous — yet checked daily.", "zh": "高炉炉前区域、风口平台、输煤与燃料系统：高温、粉尘、危险，却必须每天巡查。"}, "sol": {"de": "Ein NIC-30 läuft die Routen täglich über acht Stunden ab, überträgt Bilder und Messwerte in die Leitwarte und digitalisiert den gesamten Inspektionsablauf.", "en": "A NIC-30 walks the routes for over eight hours a day, transmits images and readings to the control room and digitises the entire inspection process.", "zh": "NIC-30 每天巡检超过 8 小时，图像和数据实时回传控制室，实现关键生产区域巡检流程的自动化和数字化。"}, "result": [[">8 h", {"de": "Inspektion pro Tag", "en": "inspection per day", "zh": "每天巡检时长"}], [">95 %", {"de": "Störungserkennung", "en": "fault recognition", "zh": "故障识别率"}], ["50 °C", {"de": "Umgebung auf der Route", "en": "ambient on route", "zh": "巡检环境温度"}]]}, {"id": "nanchang-police", "img": "nanchang-police", "region": "cn", "ind": "sicherheit", "product": "x30", "place": {"de": "Nanchang, China", "en": "Nanchang, China", "zh": "中国南昌"}, "client": {"de": "Polizei Nanchang", "en": "Nanchang police", "zh": "南昌公安"}, "title": {"de": "Intelligente Straßenstreife mit der Polizei", "en": "Smart street patrol alongside the police", "zh": "与警队协同的街面智能巡逻"}, "pain": {"de": "Zu wenig Personal für die Zahl der Streifen; Verstöße und Auffälligkeiten werden übersehen.", "en": "Too few officers for the number of patrols; violations and unusual behaviour get missed.", "zh": "警力不足，巡逻班次排不过来，违规和异常行为容易漏看。"}, "sol": {"de": "Vierbeiner streifen viermal täglich mit, erkennen Regelverstöße und auffälliges Verhalten und informieren Passanten per Lautsprecher. Weitere Aufgaben: Nachtstreife, Verkehrslenkung, Schutz öffentlicher Einrichtungen, Lagehilfe bei Notfällen.", "en": "Quadrupeds join the patrol four times a day, recognise rule violations and unusual behaviour, and inform passers-by over the loudspeaker. Further tasks: night patrol, traffic guidance, protection of public facilities, support in emergencies.", "zh": "机器狗每天参与 4 次巡逻，识别违章和异常行为，并通过喇叭开展安全宣教。拓展任务包括夜间防控、交通疏导、公共设施保护和突发应急支援。"}, "result": [["4×", {"de": "Streifen pro Tag", "en": "patrols per day", "zh": "每日巡逻"}], ["95 %", {"de": "Erkennung von Verstößen", "en": "violation recognition", "zh": "违章识别率"}], ["−80 %", {"de": "manuelle Streifenschichten", "en": "manual patrol shifts", "zh": "人工巡逻班次"}]]}, {"id": "flood-warrior", "img": "flood-warrior", "region": "cn", "ind": "feuerwehr", "featured": true, "product": "lynx-m20-pro", "place": {"de": "Zhejiang, China", "en": "Zhejiang, China", "zh": "中国浙江"}, "client": {"de": "Notfallmanagement-Behörde der Provinz Zhejiang", "en": "Zhejiang Provincial Department of Emergency Management", "zh": "浙江省应急管理厅"}, "title": {"de": "„KI-Hochwasserhelfer“ — der erste verkörperte KI-Roboter für Hochwasser- und Taifunschutz", "en": "“AI Flood Warrior” — the first embodied-AI robot for flood and typhoon protection", "zh": "\"AI 防汛勇士\"——全国首个防汛防台具身智能机器人"}, "pain": {"de": "Deiche, Hänge und überflutete Wege müssen bei Sturm kontrolliert werden — genau dann, wenn es für Menschen am gefährlichsten ist.", "en": "Dykes, slopes and flooded paths need checking during storms — exactly when it is most dangerous for people.", "zh": "台风暴雨时最需要巡查堤坝、山坡和积水道路，而这正是人员最危险的时候。"}, "sol": {"de": "Auf Basis des NIC-M20: KI-Großmodell und Zwei-Spektrum-Kamerakopf, durchquert schwieriges Gelände und 40 cm tiefes Wasser, erkennt Gefahrenstellen selbstständig und gibt abgestufte Warnungen aus. Übernimmt Kontrollgänge, Erkundung und Suche.", "en": "Based on the NIC-M20: AI large model and dual-spectrum camera head, crosses rough terrain and 40 cm deep water, identifies hazards on its own and issues graded warnings. Takes over patrols, reconnaissance and search.", "zh": "以NIC-M20 为平台，集成大模型与双光谱吊舱，可通行复杂地形、涉水 40 cm，独立完成隐患识别与分级预警，代替人工执行巡查、侦察与搜救。"}, "result": [["40 cm", {"de": "Wattiefe", "en": "wading depth", "zh": "涉水深度"}], ["#1", {"de": "erster seiner Art in China", "en": "first of its kind in China", "zh": "全国首个"}]]}, {"id": "confined-space", "img": "confined-space", "region": "cn", "ind": "feuerwehr", "product": "lynx-m20-pro", "place": {"de": "Zhejiang, China", "en": "Zhejiang, China", "zh": "中国浙江"}, "client": {"de": "Katastrophenschutzbehörde der Provinz", "en": "Provincial emergency management authority", "zh": "浙江省应急管理厅"}, "title": {"de": "Erkundung und Funk in Bergwerken und Tunneln", "en": "Reconnaissance and communications in mines and tunnels", "zh": "矿山与隧道密闭空间侦察通信"}, "pain": {"de": "In engen Räumen unter Tage: schlechte Sicht, kein Funk, hohe Gefahr für Rettungskräfte.", "en": "In confined spaces underground: poor visibility, no radio signal, high risk for rescuers.", "zh": "地下密闭空间能见度低、信号被屏蔽、救援人员风险极高。"}, "sol": {"de": "Auf Basis des NIC-M20 mit Edge-Cloud-KI, 5G- und Satellitenfunk sowie Lebenszeichen-Detektor: geht vor den Rettern hinein, erkundet die Lage, baut ein Notfunknetz auf und sucht nach Verschütteten.", "en": "Based on the NIC-M20 with edge-cloud AI, 5G and satellite communications and a life detector: goes in ahead of rescuers, assesses the situation, sets up an emergency network and searches for trapped people.", "zh": "以NIC-M20 为平台，融合端云协同 AI 与 5G + 卫星通信，搭载生命探测仪，先于救援人员进入，超前侦察、态势研判、应急组网并搜寻被困人员。"}, "result": [["5G + Sat", {"de": "Funk unter Tage", "en": "comms underground", "zh": "井下通信"}], ["#1", {"de": "erster Branchenroboter dieser Art", "en": "first industry robot of its kind", "zh": "行业首个"}]]}, {"id": "kekexili", "img": "kekexili", "region": "cn", "ind": "museum", "product": "x30", "place": {"de": "Hoh Xil, Tibet-Hochebene", "en": "Hoh Xil, Tibetan Plateau", "zh": "可可西里"}, "client": {"de": "Naturschutzgebiet", "en": "Nature reserve", "zh": "自然保护区"}, "title": {"de": "Der „Roboter-Tibetantilope“ — Wildtierbeobachtung ohne Störung", "en": "The “robot Tibetan antelope” — wildlife observation without disturbance", "zh": "\"机器藏羚羊\"——零打扰观测野生动物"}, "pain": {"de": "Scheue Wildtiere lassen sich mit herkömmlichen Mitteln weder lange noch aus der Nähe beobachten.", "en": "Shy wild animals cannot be observed for long or up close with conventional methods.", "zh": "敏感野生动物用传统手段难以长时间、近距离观测。"}, "sol": {"de": "Ein als Antilope verkleideter NIC-30 mischt sich unter die Herde und zeichnet Wanderung und Fortpflanzung aus nächster Nähe auf — wertvolle Rohdaten für die Forschung, weniger Störung im Lebensraum.", "en": "A NIC-30 disguised as an antelope joins the herd and records migration and breeding at close range — valuable raw data for research, less disturbance of the habitat.", "zh": "NIC-30 化身\"藏羚羊\"融入羊群，以\"同伴\"视角近距离记录迁徙、繁殖等行为，为科研提供一手数据，同时减少对栖息地的干扰。"}, "result": [["4.600 m", {"de": "Höhe", "en": "altitude", "zh": "海拔"}], ["#1", {"de": "weltweit erste Roboter-Antilope", "en": "world’s first robot antelope", "zh": "全球首只"}]]}], "gallery": {"energie": [["hz-substation", {"de": "Umspannwerk, Hangzhou", "en": "Substation, Hangzhou", "zh": "杭州某变电站"}], ["ningxia-gobi", {"de": "Wüsten-Umspannwerk, Ningxia", "en": "Desert substation, Ningxia", "zh": "宁夏戈壁滩"}], ["xinjiang-110kv", {"de": "110-kV-Station, Xinjiang", "en": "110 kV station, Xinjiang", "zh": "新疆 110kV 变电站"}], ["zj-converter", {"de": "Konverterstation, Zhejiang", "en": "Converter station, Zhejiang", "zh": "浙江某换流站"}], ["sx-converter", {"de": "Konverterstation, Shaoxing", "en": "Converter station, Shaoxing", "zh": "绍兴换流站"}], ["datengxia", {"de": "Wasserkraft Datengxia", "en": "Datengxia hydro project", "zh": "大藤峡水利枢纽"}], ["hz-thermal", {"de": "Wärmekraftwerk, Hangzhou", "en": "Thermal power plant, Hangzhou", "zh": "杭州某火电厂"}], ["eu-nuclear", {"de": "Kernkraftwerk, Europa", "en": "Nuclear power plant, Europe", "zh": "欧洲核电站"}]], "feuerwehr": [["mission-2026", {"de": "Übung „Mission 2026“", "en": "Drill “Mission 2026”", "zh": "应急使命·2026"}], ["changsha-fire", {"de": "Feuerwehr Changsha", "en": "Changsha fire brigade", "zh": "长沙消防"}], ["xihu-forest", {"de": "Waldbrandschutz West Lake", "en": "West Lake forest fire service", "zh": "西湖森林消防"}], ["zj-forest", {"de": "Waldbrandschutz Zhejiang", "en": "Zhejiang forest fire service", "zh": "浙江森林消防"}], ["hz-fire", {"de": "Feuerwehr Hangzhou", "en": "Hangzhou fire brigade", "zh": "杭州消防支队"}], ["shanxi-forest", {"de": "Forstübung Shanxi", "en": "Forestry drill, Shanxi", "zh": "山西林草局演练"}], ["henan-highrise", {"de": "Hochhaus-Übung, Henan", "en": "High-rise drill, Henan", "zh": "河南超高层实战演练"}], ["yulin-chem", {"de": "Chemie-Notfall, Yulin", "en": "Chemical emergency, Yulin", "zh": "榆林化学应急救援"}]], "sicherheit": [["games-venue", {"de": "Nationale Spiele", "en": "National Games venue", "zh": "全运会场馆"}], ["sh-police", {"de": "Straßenstreife der Polizei Shanghai", "en": "Shanghai police street patrol", "zh": "上海公安街面巡逻"}], ["bj-patrol", {"de": "Streife Beijing E-Town", "en": "Beijing E-Town patrol", "zh": "北京经开区巡逻"}], ["cd-police", {"de": "Straßenstreife der Polizei Chengdu", "en": "Chengdu police street patrol", "zh": "成都公安街面巡逻"}], ["hz-police", {"de": "Revierstreife der Polizei Hangzhou", "en": "Hangzhou police district patrol", "zh": "杭州公安辖区巡逻"}], ["yiwu-market", {"de": "Großmarkt Yiwu", "en": "Yiwu trade market", "zh": "义乌国际商贸城"}], ["sg-park", {"de": "Industriepark, Singapur", "en": "Industrial park, Singapore", "zh": "新加坡园区巡逻"}], ["worldcup", {"de": "WM 2026, Monterrey", "en": "World Cup 2026, Monterrey", "zh": "美加墨世界杯"}]], "industrie": [["faw-mould", {"de": "Werkzeugbau FAW", "en": "FAW tooling plant", "zh": "一汽模具厂"}], ["js-water", {"de": "Wasserwerk, Jiangsu", "en": "Waterworks, Jiangsu", "zh": "江苏某自来水厂"}], ["reservoir", {"de": "Stausee Süd-Nord-Kanal", "en": "South–North Water reservoir", "zh": "南水北调某水库"}], ["hz-construction", {"de": "Baustelle, Hangzhou", "en": "Construction site, Hangzhou", "zh": "杭州某建筑工地"}], ["zz-water", {"de": "Wasserwerk, Zhengzhou", "en": "Waterworks, Zhengzhou", "zh": "郑州某自来水厂"}], ["tangshan-port", {"de": "Förderband, Hafen Tangshan", "en": "Conveyor, Tangshan port", "zh": "唐山港口皮带机"}], ["sa-factory", {"de": "Werk, Südamerika", "en": "Plant, South America", "zh": "南美工厂"}], ["na-warehouse", {"de": "Lager, Nordamerika", "en": "Warehouse, North America", "zh": "北美仓储"}]], "museum": [["na-delivery", {"de": "Zustellung, Nordamerika", "en": "Delivery, North America", "zh": "北美物流配送"}], ["scenic-transport", {"de": "Materialtransport im Ausflugsgebiet", "en": "Transport in a scenic area", "zh": "景区物资搬运"}], ["bayberry", {"de": "Erntehilfe Pappelbeere", "en": "Bayberry harvest help", "zh": "仙居杨梅助收"}], ["longjing-tea", {"de": "Erntehilfe Longjing-Tee", "en": "Longjing tea harvest help", "zh": "西湖龙井茶助收"}], ["suchao-live", {"de": "Live-Übertragung Fußballliga", "en": "Football league live broadcast", "zh": "苏超赛事直播"}]], "forschung": [["shu", {"de": "Universität Shanghai — Lehre", "en": "Shanghai University — teaching", "zh": "上海大学 智能机器人教学研究"}], ["xjtu", {"de": "Xi’an Jiaotong — Datenerfassung", "en": "Xi’an Jiaotong — data collection", "zh": "西安交通大学 智能数据采集"}], ["zjut", {"de": "Zhejiang Univ. of Technology — Labor", "en": "Zhejiang Univ. of Technology — lab", "zh": "浙江工业大学 联合实验室"}], ["cjlu", {"de": "China Jiliang Univ. — Wahrnehmung", "en": "China Jiliang Univ. — perception", "zh": "中国计量大学 感知实验室"}], ["xust", {"de": "Xi’an Univ. of Sci. & Tech. — Campusstreife", "en": "Xi’an Univ. of Sci. & Tech. — campus patrol", "zh": "西安科技大学 校园巡检"}], ["huzhou", {"de": "Berufskolleg Huzhou — Ausbildung", "en": "Huzhou Vocational — training", "zh": "湖州职业技术学院 实训基地"}]]}, "partner": {"ranks": [["#1", {"de": "weltweit bei Vierbeinern im Industrieeinsatz", "en": "worldwide in industrial quadruped applications", "zh": "全球四足机器人行业应用第一"}], ["#2", {"de": "weltweit bei Vierbeiner-Robotern insgesamt", "en": "worldwide in quadruped robots overall", "zh": "全球四足机器人第二"}], ["#4", {"de": "weltweit bei verkörperter KI-Robotik", "en": "worldwide in embodied-AI robotics", "zh": "全球具身智能机器人第四"}]], "numbers": [["200+", {"de": "Patentanmeldungen", "en": "patent applications", "zh": "专利申请"}], ["130+", {"de": "erteilte Patente", "en": "granted patents", "zh": "专利授权"}], ["36", {"de": "Erfindungspatente", "en": "invention patents", "zh": "发明授权"}], ["8", {"de": "nationale & Verbandsnormen", "en": "national & industry standards", "zh": "国家级与团体标准"}], ["45", {"de": "Länder und Regionen", "en": "countries and regions", "zh": "国家和地区"}], ["1.200+", {"de": "reale Einsatzszenarien", "en": "real deployment scenarios", "zh": "真实落地场景"}]], "firsts": [["2021", {"de": "Weltweit erster Vierbeiner mit vollautonomer Umspannwerk-Inspektion", "en": "World’s first quadruped to inspect a substation fully autonomously", "zh": "全球首个实现变电站全自主巡检的四足机器人"}], ["2022", {"de": "Weltweit erste Brandschutz- und Rettungslösung mit Vierbeinern", "en": "World’s first emergency firefighting solution built on quadrupeds", "zh": "全球首个推出应急消防解决方案的四足机器人"}], ["2024", {"de": "Erster chinesischer Industrie-Vierbeiner im Stromnetz im Ausland (Singapur)", "en": "First Chinese industrial quadruped in a foreign power grid (Singapore)", "zh": "国产四足机器人首次海外行业应用（新加坡电网）"}], ["2025", {"de": "Weltweit erster industrieller Humanoid für jedes Wetter (IP66)", "en": "World’s first all-weather industrial humanoid (IP66)", "zh": "全球首款行业级全天候人形机器人（IP66）"}]], "standards": [{"de": "Sicherheitsanforderungen für Inspektionsroboter (national)", "en": "Safety requirements for inspection robots (national)", "zh": "巡检机器人安全要求（国家标准）"}, {"de": "Leistung und Prüfverfahren integrierter Robotergelenke (national)", "en": "Performance and test methods for integrated robot joints (national)", "zh": "机器人一体化关节性能及试验方法（国家标准）"}, {"de": "Allgemeine Technik für Industrie-Inspektionsvierbeiner", "en": "General specification for industrial inspection quadrupeds", "zh": "工业巡检四足机器人通用技术条件"}, {"de": "Beinroboter-Inspektion in Kraftwerken und Umspannwerken", "en": "Legged-robot inspection in power plants and substations", "zh": "电力厂站足式机器人巡检"}]}, "humanoidIntro": {"de": "Zweibeinige Ganzkörperplattformen für Arbeitsplätze, Werkzeuge und Wege, die für Menschen gebaut wurden. Den Anfang macht der NIC-H02 — der erste industrielle Humanoid, der nach IP66 bei jedem Wetter draußen arbeitet.", "en": "Bipedal whole-body platforms for workstations, tools and routes built for people. First up is the NIC-H02 — the first industrial humanoid that works outdoors in any weather to IP66.", "zh": "面向为人设计的工位、工具与通道的双足全身平台。首发型号 NIC-H02——首款可在户外全天候作业（IP66）的行业级人形机器人。"}});
 
 /* ---- v18: WM-2026-Referenz nach Pressemitteilung vom 23.06.2026 ---- */
 (function () {
@@ -1759,9 +1759,9 @@ NIC.productsIn = function (catId) {
     zh: '蒙特雷体育场是墨西哥三座世界杯球场中承办淘汰赛的主场，约 5.3 万名观众、约 12.5 万平方米场地。在这么大、这么复杂的区域里，人工巡逻效率低、盲区多、应急响应慢；安保人员视野有限，信息传递滞后，大量球迷和工作人员的人流又让这些问题更加突出。'
   };
   c.sol = {
-    de: 'Eine Staffel rad-beiniger Lynx M20 streift innen und außen — Außengelände und Umläufe inklusive — autonom auf festgelegten Routen. Sie weicht Personen und Fahrzeugen aus, fährt Treppen, passt durch enge Durchgänge und erreicht Bereiche, in die kein Personal kommt. Rundumkameras übertragen live; die Auswertung an Bord schließt den Kreis „Erkennen – Bewerten – Reagieren“: Menschenansammlungen und Auffälligkeiten an Anlagen werden erkannt und sofort per Lautsprecher gemeldet. Zusätzlich unterstützt die Staffel bei Anlagenkontrollen.',
-    en: 'A squad of wheel-legged Lynx M20 patrols inside and outside — exterior grounds and concourses included — autonomously on preset routes. They avoid people and vehicles, take stairs, fit through narrow passages and reach areas staff cannot. All-round cameras stream live; on-board analysis closes the “detect – assess – respond” loop: abnormal crowding and facility issues are spotted and announced immediately by loudspeaker. The squad also assists with facility inspections.',
-    zh: '轮足式山猫 M20 组成巡逻小队，覆盖体育场内外，包括外围和大厅通道，按预设路线自主巡逻：精准避让行人和车辆，上下楼梯、穿越狭窄通道，进入人员到不了的区域。全景相机实时回传画面，端侧智能分析形成“发现—研判—处置”闭环，识别人群异常聚集和设施异常后立即预警并语音广播；同时协助安保人员做设施巡检和状态监测。'
+    de: 'Eine Staffel rad-beiniger NIC-M20 streift innen und außen — Außengelände und Umläufe inklusive — autonom auf festgelegten Routen. Sie weicht Personen und Fahrzeugen aus, fährt Treppen, passt durch enge Durchgänge und erreicht Bereiche, in die kein Personal kommt. Rundumkameras übertragen live; die Auswertung an Bord schließt den Kreis „Erkennen – Bewerten – Reagieren“: Menschenansammlungen und Auffälligkeiten an Anlagen werden erkannt und sofort per Lautsprecher gemeldet. Zusätzlich unterstützt die Staffel bei Anlagenkontrollen.',
+    en: 'A squad of wheel-legged NIC-M20 patrols inside and outside — exterior grounds and concourses included — autonomously on preset routes. They avoid people and vehicles, take stairs, fit through narrow passages and reach areas staff cannot. All-round cameras stream live; on-board analysis closes the “detect – assess – respond” loop: abnormal crowding and facility issues are spotted and announced immediately by loudspeaker. The squad also assists with facility inspections.',
+    zh: '轮足式 NIC-M20 组成巡逻小队，覆盖体育场内外，包括外围和大厅通道，按预设路线自主巡逻：精准避让行人和车辆，上下楼梯、穿越狭窄通道，进入人员到不了的区域。全景相机实时回传画面，端侧智能分析形成“发现—研判—处置”闭环，识别人群异常聚集和设施异常后立即预警并语音广播；同时协助安保人员做设施巡检和状态监测。'
   };
   c.gain = {
     de: 'Lückenlose Streife rund um die Uhr statt toter Winkel; Warnungen kommen direkt vom Ort des Geschehens statt über Funkketten — der Hersteller nennt Reaktionszeiten im Millisekundenbereich. Sicherheitskräfte konzentrieren sich auf den Einsatz statt aufs Ablaufen. Nebenbei wurden die Roboter in den Pausen zum Publikumsmagneten für Fans aus aller Welt.',
@@ -1775,7 +1775,7 @@ NIC.productsIn = function (catId) {
   ];
 })();
 
-/* ---- v22: Heimroboter (Q1, T1) — Kategorie „pflege" wird „heim" ---- */
+/* ---- v22: Heimroboter (NIC-N1, NIC-T1) — Kategorie „pflege" wird „heim" ---- */
 (function () {
   var L = function (de, en, zh) { return { de: de, en: en, zh: zh }; };
   var c = NIC.categories.find(function (x) { return x.id === 'pflege'; });
@@ -1786,24 +1786,24 @@ NIC.productsIn = function (catId) {
     c.short = L('Heimroboter', 'Home robots', '家庭机器人');
     c.tagline = L('Begleiter für Familie, Kinder und Großeltern.', 'Companions for families, children and grandparents.', '陪伴家人、孩子和长辈的家庭伙伴。');
     c.intro = L(
-      'Roboter, die zu Hause mitleben: Sie unterhalten sich, spielen, lernen mit den Kindern, begleiten die Großeltern beim Spaziergang und tragen Kleinigkeiten. Zwei Modelle — der zweibeinige Q1 und der wandelbare T1.',
-      'Robots that live with you: they talk, play, learn with the children, walk with the grandparents and carry small things. Two models — the bipedal Q1 and the transforming T1.',
-      '真正住进家里的机器人：能聊天、能玩、陪孩子学习、陪长辈散步，还能帮忙拿点小东西。两款机型——双足人形 Q1 与可变形的 T1。');
+      'Roboter, die zu Hause mitleben: Sie unterhalten sich, spielen, lernen mit den Kindern, begleiten die Großeltern beim Spaziergang und tragen Kleinigkeiten. Zwei Modelle — der zweibeinige NIC-N1 und der wandelbare NIC-T1.',
+      'Robots that live with you: they talk, play, learn with the children, walk with the grandparents and carry small things. Two models — the bipedal NIC-N1 and the transforming NIC-T1.',
+      '真正住进家里的机器人：能聊天、能玩、陪孩子学习、陪长辈散步，还能帮忙拿点小东西。两款机型——双足人形 NIC-N1 与可变形的 NIC-T1。');
     c.image = 't1-main';
   }
 
   var Q1 = {
-    id: 'q1', slug: 'heimroboter-q1', sku: 'NIC-HR-Q1', category: 'heim', brand: 'NIC Robotics', order: 1,
-    name: 'Q1', price: null, photo: true,
+    id: 'q1', slug: 'heimroboter-nic-n1', sku: 'NIC-HR-N1', category: 'heim', brand: 'NIC Robotics', order: 1,
+    name: 'NIC-N1', price: null, photo: true,
     family: L('Persönlicher Humanoid', 'Personal humanoid', '个人人形机器人'),
     badge: L('Neu', 'New', '新品'),
     tagline: L('88 cm, 22 Gelenke, ein Gedächtnis — der kleine Humanoid für Gespräch, Spiel und Lernen.',
                '88 cm, 22 joints, a memory — the small humanoid for conversation, play and learning.',
                '88 厘米、22 个关节、会记事——陪聊、陪玩、陪学习的小个子人形机器人。'),
     summary: L(
-      'Der Q1 ist so groß wie ein Kindergartenkind und bewegt sich mit 22 Gelenken erstaunlich menschlich: Er tanzt ganze Choreografien, gestikuliert beim Erzählen und lernt neue Bewegungen, wenn man ihm die Arme führt. Er sieht, hört und fühlt Berührungen, erkennt Gesichter, merkt sich Vorlieben und spricht von sich aus an. Mit Werkzeugen für Aussehen, Charakter und Bewegung wird jeder Q1 zum eigenen; die Explorer-Version öffnet SDK, HDK und Hardware-Schnittstellen für Entwickler.',
-      'The Q1 is the height of a kindergarten child and moves with 22 joints in a strikingly human way: it dances full choreographies, gestures while telling a story and learns new moves when you guide its arms. It sees, hears and feels touch, recognises faces, remembers preferences and starts conversations on its own. Tools for appearance, character and motion make every Q1 your own; the Explorer edition opens SDK, HDK and hardware interfaces for developers.',
-      'Q1 和幼儿园的孩子差不多高，22 个关节让它动起来格外像人：能跳完整的舞，讲故事时会配手势，你握着它的手臂带一遍，它就能学会新动作。它能看、能听、能感知触摸，认得出家人，记得住喜好，还会主动搭话。配套的外观、人设与动作创作工具，让每台 Q1 都独一无二；探索版另外开放 SDK/HDK 与硬件接口，供开发者二次开发。'),
+      'Der NIC-N1 ist so groß wie ein Kindergartenkind und bewegt sich mit 22 Gelenken erstaunlich menschlich: Er tanzt ganze Choreografien, gestikuliert beim Erzählen und lernt neue Bewegungen, wenn man ihm die Arme führt. Er sieht, hört und fühlt Berührungen, erkennt Gesichter, merkt sich Vorlieben und spricht von sich aus an. Mit Werkzeugen für Aussehen, Charakter und Bewegung wird jeder NIC-N1 zum eigenen; die Explorer-Version öffnet SDK, HDK und Hardware-Schnittstellen für Entwickler.',
+      'The NIC-N1 is the height of a kindergarten child and moves with 22 joints in a strikingly human way: it dances full choreographies, gestures while telling a story and learns new moves when you guide its arms. It sees, hears and feels touch, recognises faces, remembers preferences and starts conversations on its own. Tools for appearance, character and motion make every NIC-N1 your own; the Explorer edition opens SDK, HDK and hardware interfaces for developers.',
+      'NIC-N1 和幼儿园的孩子差不多高，22 个关节让它动起来格外像人：能跳完整的舞，讲故事时会配手势，你握着它的手臂带一遍，它就能学会新动作。它能看、能听、能感知触摸，认得出家人，记得住喜好，还会主动搭话。配套的外观、人设与动作创作工具，让每台 NIC-N1 都独一无二；探索版另外开放 SDK/HDK 与硬件接口，供开发者二次开发。'),
     highlights: [
       L('22 Freiheitsgrade: Arme 2 × 4, Beine 2 × 6, Hüfte 2', '22 degrees of freedom: arms 2 × 4, legs 2 × 6, waist 2', '22 个自由度：双臂各 4、双腿各 6、腰部 2'),
       L('QDD-Gelenkmodule: 260 g, Spitzendrehmomentdichte 85 N·m/kg', 'QDD joint modules: 260 g, peak torque density 85 N·m/kg', 'QDD 准直驱关节：单关节 260 g，峰值扭矩密度 85 N·m/kg'),
@@ -1848,8 +1848,8 @@ NIC.productsIn = function (catId) {
       ]}
     ],
     variantTable: {
-      caption: L('Q1 oder Q1 Explorer — für die Familie oder für Entwickler.', 'Q1 or Q1 Explorer — for the family or for developers.', 'Q1 还是 Q1 探索版——给家庭，还是给开发者。'),
-      cols: ['Q1', 'Q1 Explorer'],
+      caption: L('NIC-N1 oder NIC-N1 Explorer — für die Familie oder für Entwickler.', 'NIC-N1 or NIC-N1 Explorer — for the family or for developers.', 'NIC-N1 还是 NIC-N1 探索版——给家庭，还是给开发者。'),
+      cols: ['NIC-N1', 'NIC-N1 Explorer'],
       rows: [
         { k: L('Gespräch, Spiel, Tanz, Lernen', 'Conversation, play, dance, learning', '聊天、游戏、舞蹈、学习'), v: [true, true] },
         { k: L('Gesichtserkennung & Gedächtnis', 'Face recognition & memory', '人脸识别与记忆'), v: [true, true] },
@@ -1866,22 +1866,22 @@ NIC.productsIn = function (catId) {
   };
 
   var T1 = {
-    id: 't1', slug: 'heimroboter-t1', sku: 'NIC-HR-T1', category: 'heim', brand: 'NIC Robotics', order: 2,
-    name: 'T1', price: null,
+    id: 't1', slug: 'heimroboter-nic-t1', sku: 'NIC-HR-T1', category: 'heim', brand: 'NIC Robotics', order: 2,
+    name: 'NIC-T1', price: null,
     family: L('Wandelbarer Begleitroboter', 'Transforming companion robot', '轮足变形陪伴机器人'),
     badge: L('Neu', 'New', '新品'),
     tagline: L('Aufrecht ein Rad-Bein-Humanoid, geduckt ein Vierbeiner — bei Ihnen zu Hause, im Garten und unterwegs.',
                'Upright a wheel-legged humanoid, crouched a quadruped — with you at home, in the garden and on the road.',
                '站起来是轮足人形，趴下来是四足——陪你在家、在院子、在路上。'),
     summary: L(
-      'Der T1 wechselt die Form: Aufrecht rollt er auf zwei Rad-Beinen auf Augenhöhe mit Kindern neben der Familie her, als Vierbeiner läuft er schneller und sicherer über Wege und Wiesen. Er lässt sich an der Hand führen, leuchtet abends den Weg aus, unterhält sich, erklärt, spielt Musik und lernt mit den Kindern. Die Pro-Version sieht rundum, folgt selbstständig, verwandelt sich an der Treppe von allein und trägt im Korb bis zu 3 kg mit.',
-      'The T1 changes shape: upright it rolls on two wheel-legs at a child’s eye level beside the family; as a quadruped it moves faster and steadier over paths and lawns. It can be led by the hand, lights the way in the evening, talks, explains, plays music and learns with the children. The Pro edition sees all around, follows on its own, transforms by itself at the stairs and carries up to 3 kg in its basket.',
-      'T1 会变形：站立时用两条轮足滑行，和孩子差不多高，跟在家人身边；趴下变成四足，走路更快、更稳，草地小路都能去。它可以牵着手一起走，晚上打开探照灯照亮回家的路，会聊天、会讲解、会放音乐，也能陪孩子学习。Pro 版全向感知，可自主跟随，遇到楼梯自动变形跟上，载物筐里还能装 3 kg 东西。'),
+      'Der NIC-T1 wechselt die Form: Aufrecht rollt er auf zwei Rad-Beinen auf Augenhöhe mit Kindern neben der Familie her, als Vierbeiner läuft er schneller und sicherer über Wege und Wiesen. Er lässt sich an der Hand führen, leuchtet abends den Weg aus, unterhält sich, erklärt, spielt Musik und lernt mit den Kindern. Die Pro-Version sieht rundum, folgt selbstständig, verwandelt sich an der Treppe von allein und trägt im Korb bis zu 3 kg mit.',
+      'The NIC-T1 changes shape: upright it rolls on two wheel-legs at a child’s eye level beside the family; as a quadruped it moves faster and steadier over paths and lawns. It can be led by the hand, lights the way in the evening, talks, explains, plays music and learns with the children. The Pro edition sees all around, follows on its own, transforms by itself at the stairs and carries up to 3 kg in its basket.',
+      'NIC-T1 会变形：站立时用两条轮足滑行，和孩子差不多高，跟在家人身边；趴下变成四足，走路更快、更稳，草地小路都能去。它可以牵着手一起走，晚上打开探照灯照亮回家的路，会聊天、会讲解、会放音乐，也能陪孩子学习。Pro 版全向感知，可自主跟随，遇到楼梯自动变形跟上，载物筐里还能装 3 kg 东西。'),
     highlights: [
       L('Zwei Formen: Rad-Bein 2,5 m/s, Vierbeiner 3 m/s', 'Two forms: wheel-legged 2.5 m/s, quadruped 3 m/s', '双形态：轮足 2.5 m/s，四足 3 m/s'),
       L('Hand-in-Hand-Begleitung; Pro folgt selbstständig, auch Treppen hinauf und hinunter', 'Hand-in-hand walking; Pro follows on its own, up and down stairs too', '牵手随行；Pro 可自主跟随，并自动变形跟随上下楼梯'),
       L('Korb bis 3 kg — Pro folgt mit Last', 'Basket up to 3 kg — Pro follows with load', '载物筐负载 ≤3 kg，Pro 可跟随载物'),
-      L('Hindernisvermeidung vorne (T1) bzw. rundum (Pro: 5 ToF, Stereo + 2 Fisheye, Orin Nano)', 'Obstacle avoidance ahead (T1) or all-round (Pro: 5 ToF, stereo + 2 fisheye, Orin Nano)', '前向避障（T1）/全向避障（Pro：5 个 ToF、双目 + 2 鱼眼、Orin Nano）'),
+      L('Hindernisvermeidung vorne (NIC-T1) bzw. rundum (Pro: 5 ToF, Stereo + 2 Fisheye, Orin Nano)', 'Obstacle avoidance ahead (NIC-T1) or all-round (Pro: 5 ToF, stereo + 2 fisheye, Orin Nano)', '前向避障（NIC-T1）/全向避障（Pro：5 个 ToF、双目 + 2 鱼眼、Orin Nano）'),
       L('Gespräch, Wissen, visuelles Verstehen, Gedächtnis, aktive Ansprache', 'Conversation, knowledge, visual understanding, memory, proactive interaction', '语音闲聊、知识百科、视觉理解、记忆能力、主动交互'),
       L('Scheinwerfer, 6-Mikrofon-Array, Bluetooth-Lautsprecher, Musik', 'Searchlight, 6-microphone array, Bluetooth speaker, music', '探照灯、六阵列麦克风、蓝牙音响、音乐'),
       L('WLAN, Bluetooth und Mobilfunk an Bord', 'Wi-Fi, Bluetooth and cellular on board', '支持 Wi-Fi、蓝牙与蜂窝网络')
@@ -1889,9 +1889,9 @@ NIC.productsIn = function (catId) {
     specs: [
       { group: L('Körper', 'Body', '机体'), rows: [
         { k: L('Höhe (aufrecht)', 'Height (upright)', '身高（站立）'), v: '100 cm' },
-        { k: L('Gewicht inkl. Akku', 'Weight incl. battery', '含电池重量'), v: L('T1 ca. 16,3 kg · Pro ca. 16,8 kg', 'T1 approx. 16.3 kg · Pro approx. 16.8 kg', 'T1 约 16.3 kg · Pro 约 16.8 kg') },
+        { k: L('Gewicht inkl. Akku', 'Weight incl. battery', '含电池重量'), v: L('NIC-T1 ca. 16,3 kg · Pro ca. 16,8 kg', 'NIC-T1 approx. 16.3 kg · Pro approx. 16.8 kg', 'NIC-T1 约 16.3 kg · Pro 约 16.8 kg') },
         { k: L('Nutzlast', 'Payload', '载荷'), v: '≤ 3 kg' },
-        { k: L('Farben', 'Colours', '颜色'), v: L('T1: Sternweiß · Pro: Mondgrau, Fliederlila, Kirschblütenrosa, Triebgrün', 'T1: star white · Pro: moon grey, lilac, blossom pink, sprout green', 'T1：星皎白 · Pro：月影灰、槿芽紫、樱漫粉、松芽绿') }
+        { k: L('Farben', 'Colours', '颜色'), v: L('NIC-T1: Sternweiß · Pro: Mondgrau, Fliederlila, Kirschblütenrosa, Triebgrün', 'NIC-T1: star white · Pro: moon grey, lilac, blossom pink, sprout green', 'NIC-T1：星皎白 · Pro：月影灰、槿芽紫、樱漫粉、松芽绿') }
       ]},
       { group: L('Bewegung', 'Motion', '运动性能'), rows: [
         { k: L('Höchstgeschwindigkeit Vierbeiner', 'Top speed quadruped', '四足最高速度'), v: '3 m/s' },
@@ -1905,8 +1905,8 @@ NIC.productsIn = function (catId) {
         { k: L('Ladezeit 5–95 %', 'Charging 5–95 %', '充电 5%–95%'), v: L('ca. 1,5 h', 'approx. 1.5 h', '约 1.5 小时') }
       ]},
       { group: L('Sensorik & Rechner', 'Sensors & computing', '感知与计算'), rows: [
-        { k: L('Kameras', 'Cameras', '摄像头'), v: L('T1: Mono · Pro: Stereo + 2 Fisheye', 'T1: mono · Pro: stereo + 2 fisheye', 'T1：单目 · Pro：双目 + 2 个鱼眼') },
-        { k: L('ToF-Tiefensensoren', 'ToF depth sensors', 'ToF 深度传感器'), v: L('T1: 2 · Pro: 5 (je 120° × 90°)', 'T1: 2 · Pro: 5 (120° × 90° each)', 'T1：2 个 · Pro：5 个（单个 120°×90°）') },
+        { k: L('Kameras', 'Cameras', '摄像头'), v: L('NIC-T1: Mono · Pro: Stereo + 2 Fisheye', 'NIC-T1: mono · Pro: stereo + 2 fisheye', 'NIC-T1：单目 · Pro：双目 + 2 个鱼眼') },
+        { k: L('ToF-Tiefensensoren', 'ToF depth sensors', 'ToF 深度传感器'), v: L('NIC-T1: 2 · Pro: 5 (je 120° × 90°)', 'NIC-T1: 2 · Pro: 5 (120° × 90° each)', 'NIC-T1：2 个 · Pro：5 个（单个 120°×90°）') },
         { k: L('Prozessor', 'Processor', '处理器'), v: L('8-Kern; Pro zusätzlich NVIDIA Orin Nano', '8-core; Pro adds NVIDIA Orin Nano', '8 核；Pro 另配 Orin Nano') },
         { k: L('Weitere', 'Other', '其他'), v: L('6-Mikrofon-Array, Lautsprecher, Ausdrucksdisplay, 2 Berührungssensoren, Scheinwerfer', '6-mic array, speaker, expression display, 2 touch sensors, searchlight', '六阵列麦克风、扬声器、表情屏、2 个触摸传感器、探照灯') }
       ]},
@@ -1920,8 +1920,8 @@ NIC.productsIn = function (catId) {
       ]}
     ],
     variantTable: {
-      caption: L('T1 oder T1 Pro — was der Unterschied im Alltag bedeutet.', 'T1 or T1 Pro — what the difference means day to day.', 'T1 还是 T1 Pro——日常用起来差在哪。'),
-      cols: ['T1', 'T1 Pro'],
+      caption: L('NIC-T1 oder NIC-T1 Pro — was der Unterschied im Alltag bedeutet.', 'NIC-T1 or NIC-T1 Pro — what the difference means day to day.', 'NIC-T1 还是 NIC-T1 Pro——日常用起来差在哪。'),
+      cols: ['NIC-T1', 'NIC-T1 Pro'],
       rows: [
         { k: L('Gespräch, Wissen, Spiel, Musik, Lernen', 'Conversation, knowledge, play, music, learning', '聊天、百科、游戏、音乐、学习'), v: [true, true] },
         { k: L('Hand-in-Hand-Begleitung', 'Hand-in-hand walking', '牵手随行'), v: [true, true] },
@@ -1959,9 +1959,9 @@ NIC.productsIn = function (catId) {
       L('Bedienung per Sprache und Berührung', 'Voice and touch control', '语音、触摸即可操作')
     ];
     u.facts = [
-      { v: '22', de: 'Gelenke (Q1)', en: 'Joints (Q1)', zh: '个关节（Q1）' },
-      { v: '2 in 1', de: 'Formen (T1)', en: 'Forms (T1)', zh: '形态（T1）' },
-      { v: '3 kg', de: 'Korb (T1)', en: 'Basket (T1)', zh: '载物（T1）' }
+      { v: '22', de: 'Gelenke (NIC-N1)', en: 'Joints (NIC-N1)', zh: '个关节（NIC-N1）' },
+      { v: '2 in 1', de: 'Formen (NIC-T1)', en: 'Forms (NIC-T1)', zh: '形态（NIC-T1）' },
+      { v: '3 kg', de: 'Korb (NIC-T1)', en: 'Basket (NIC-T1)', zh: '载物（NIC-T1）' }
     ];
     u.products = ['t1', 'q1'];
     u.pains = [
@@ -1971,15 +1971,15 @@ NIC.productsIn = function (catId) {
     ];
     u.solution = u.points;
     u.proof = [
-      L('T1 Pro folgt selbstständig — und verwandelt sich an der Treppe von allein', 'T1 Pro follows on its own — and transforms by itself at the stairs', 'T1 Pro 可自主跟随，遇到楼梯自动变形跟上'),
-      L('Q1 erkennt die Familie am Gesicht und merkt sich Vorlieben', 'Q1 recognises the family by face and remembers preferences', 'Q1 认得出家人，记得住喜好'),
+      L('NIC-T1 Pro folgt selbstständig — und verwandelt sich an der Treppe von allein', 'NIC-T1 Pro follows on its own — and transforms by itself at the stairs', 'NIC-T1 Pro 可自主跟随，遇到楼梯自动变形跟上'),
+      L('NIC-N1 erkennt die Familie am Gesicht und merkt sich Vorlieben', 'NIC-N1 recognises the family by face and remembers preferences', 'NIC-N1 认得出家人，记得住喜好'),
       L('Begleiter, kein Pflege- oder Notrufgerät — Details auf der Heimroboter-Seite', 'A companion, not a care or emergency device — details on the home robots page', '定位是陪伴，不是护理或急救设备——详见家庭机器人页面')
     ];
     u.coming = [];
   }
 })();
 
-/* ---- v24: Gewerbliche Reinigung — C5 ---- */
+/* ---- v24: Gewerbliche Reinigung — NIC-C5 ---- */
 (function () {
   var L = function (de, en, zh) { return { de: de, en: en, zh: zh }; };
   var c = NIC.categories.find(function (x) { return x.id === 'reinigung'; });
@@ -1994,15 +1994,15 @@ NIC.productsIn = function (catId) {
       '面向超市、商场、交通枢纽、工业厂房、医院与写字楼的全自动地面清洁——出自全球领先的具身智能机器人厂商。机器人自主规划区域、按计划清扫、自行乘坐电梯，并在工作站自动补电补水。');
   }
   NIC.products.push({
-    id: 'c5', slug: 'reinigungsroboter-c5', sku: 'NIC-CL-C5', category: 'reinigung', brand: 'NIC Robotics', order: 1,
-    name: 'C5', price: null,
+    id: 'c5', slug: 'reinigungsroboter-nic-c5', sku: 'NIC-CL-C5', category: 'reinigung', brand: 'NIC Robotics', order: 1,
+    name: 'NIC-C5', price: null,
     family: L('Reinigungsroboter für große Flächen', 'Cleaning robot for large areas', '中大型场景清洁机器人'),
     badge: L('Foto folgt', 'Photo coming', '实拍图待更新'),
     tagline: L('Kehren, Scheuern, Wischen in einem Durchgang — bis zu 1.920 m² pro Stunde.', 'Sweeping, scrubbing, mopping in one pass — up to 1,920 m² per hour.', '扫地、洗地、尘推一次完成——每小时最高 1,920 m²。'),
     summary: L(
-      'Der C5 vereint Kehrmaschine, Scheuersaugmaschine und Trockenwischer in einem autonomen Gerät. Zwei Seitenbürsten und zwei Walzenbürsten mit 25 kg Anpressdruck lösen auch hartnäckige Verschmutzungen in einem Durchgang; Lidar, Tiefen- und Fisheye-Kamera erkennen Personen und Hindernisse in Echtzeit. Nach dem Einsatz findet er allein zur Station: Akku laden, Frischwasser auffüllen, Schmutzwasser ablassen, Schmutzwassertank in vier Minuten selbst ausspülen.',
-      'The C5 combines a sweeper, a scrubber-dryer and a dust mop in one autonomous machine. Two side brushes and two roller brushes with 25 kg down pressure remove even stubborn soiling in a single pass; lidar, depth and fisheye cameras recognise people and obstacles in real time. Afterwards it finds its own way to the station: charge the battery, refill fresh water, drain dirty water, rinse the dirty-water tank itself in four minutes.',
-      'C5 把扫地机、洗地吸干机和尘推合为一台全自动设备。双边刷加双滚刷，配合 25 kg 对地压力，重度污渍一遍就能洗净；激光雷达、深度相机和鱼眼相机实时识别行人与障碍物。作业结束后它自己回到工作站：充电、加清水、排污水，4 分钟自动冲洗污水箱。'),
+      'Der NIC-C5 vereint Kehrmaschine, Scheuersaugmaschine und Trockenwischer in einem autonomen Gerät. Zwei Seitenbürsten und zwei Walzenbürsten mit 25 kg Anpressdruck lösen auch hartnäckige Verschmutzungen in einem Durchgang; Lidar, Tiefen- und Fisheye-Kamera erkennen Personen und Hindernisse in Echtzeit. Nach dem Einsatz findet er allein zur Station: Akku laden, Frischwasser auffüllen, Schmutzwasser ablassen, Schmutzwassertank in vier Minuten selbst ausspülen.',
+      'The NIC-C5 combines a sweeper, a scrubber-dryer and a dust mop in one autonomous machine. Two side brushes and two roller brushes with 25 kg down pressure remove even stubborn soiling in a single pass; lidar, depth and fisheye cameras recognise people and obstacles in real time. Afterwards it finds its own way to the station: charge the battery, refill fresh water, drain dirty water, rinse the dirty-water tank itself in four minutes.',
+      'NIC-C5 把扫地机、洗地吸干机和尘推合为一台全自动设备。双边刷加双滚刷，配合 25 kg 对地压力，重度污渍一遍就能洗净；激光雷达、深度相机和鱼眼相机实时识别行人与障碍物。作业结束后它自己回到工作站：充电、加清水、排污水，4 分钟自动冲洗污水箱。'),
     highlights: [
       L('Kehren, Scheuern und Trockenwischen in einem Gerät', 'Sweeping, scrubbing and dust mopping in one machine', '扫地、洗地、尘推三合一'),
       L('550 mm Arbeitsbreite (840 mm mit Seitenbürsten), Randreinigung bis 0 cm', '550 mm working width (840 mm with side brushes), edge cleaning to 0 cm', '洗地宽度 550 mm（含边刷 840 mm），贴边 0 cm'),
@@ -2070,7 +2070,7 @@ NIC.productsIn = function (catId) {
   ];
 })();
 
-/* ---- v25: Reinigung — Bilder, C4 ---- */
+/* ---- v25: Reinigung — Bilder, NIC-C4 ---- */
 (function () {
   var L = function (de, en, zh) { return { de: de, en: en, zh: zh }; };
   var c5 = NIC.products.find(function (p) { return p.id === 'c5'; });
@@ -2085,15 +2085,15 @@ NIC.productsIn = function (catId) {
   c5.specs[1].rows.push({ k: L('Gebläse-Lebensdauer', 'Fan lifetime', '风机寿命'), v: '10.000 h' });
 
   NIC.products.push({
-    id: 'c4', slug: 'reinigungsroboter-c4', sku: 'NIC-CL-C4', category: 'reinigung', brand: 'NIC Robotics', order: 2,
-    name: 'C4', price: null, photo: true,
+    id: 'c4', slug: 'reinigungsroboter-nic-c4', sku: 'NIC-CL-C4', category: 'reinigung', brand: 'NIC Robotics', order: 2,
+    name: 'NIC-C4', price: null, photo: true,
     family: L('Kompakter Reinigungsroboter für enge Wege', 'Compact cleaning robot for narrow routes', '窄通道商用清洁机器人'),
     badge: L('Neu', 'New', '新品'),
     tagline: L('Kommt durch 600 mm, wendet auf 80 cm — Kehren, Scheuern und Wischen zwischen Regalen und in Fluren.', 'Fits through 600 mm, turns in 80 cm — sweeping, scrubbing and mopping between shelves and in corridors.', '600 mm 就能通过，80 cm 即可掉头——货架间、走廊里扫洗推一机完成。'),
     summary: L(
-      'Der C4 ist die schmale Variante für Wege, an denen große Maschinen scheitern: Gänge zwischen Regalen, Flure in Klinik und Büro, Verbindungsgänge im Einkaufszentrum. Vorne kehrt er, hinten scheuert er — Trocken- und Nassbereich sind getrennt, das Schmutzwasser wird vorgefiltert. Mehrlinien-Lidar und Kamera erkennen die Umgebung und aktualisieren die Karte von selbst, wenn Regale oder Möbel umgestellt werden. Aufzug und Türen bindet er an; der Akku lässt sich in Sekunden tauschen und getrennt laden.',
-      'The C4 is the slim model for routes where large machines fail: aisles between shelves, corridors in clinics and offices, connecting walkways in shopping centres. It sweeps at the front and scrubs at the back — dry and wet zones are separated, dirty water is pre-filtered. Multi-line lidar and camera read the surroundings and update the map automatically when shelves or furniture move. It integrates lifts and doors; the battery swaps in seconds and charges separately.',
-      'C4 是为大机器进不去的地方准备的窄身款：货架间通道、医院和写字楼走廊、商场连廊。前扫后洗、干湿分离，污水前置过滤。多线激光融合视觉感知环境，货架或家具挪动后地图自动更新。支持联动电梯和门禁；电池快拆，可分体充电。'),
+      'Der NIC-C4 ist die schmale Variante für Wege, an denen große Maschinen scheitern: Gänge zwischen Regalen, Flure in Klinik und Büro, Verbindungsgänge im Einkaufszentrum. Vorne kehrt er, hinten scheuert er — Trocken- und Nassbereich sind getrennt, das Schmutzwasser wird vorgefiltert. Mehrlinien-Lidar und Kamera erkennen die Umgebung und aktualisieren die Karte von selbst, wenn Regale oder Möbel umgestellt werden. Aufzug und Türen bindet er an; der Akku lässt sich in Sekunden tauschen und getrennt laden.',
+      'The NIC-C4 is the slim model for routes where large machines fail: aisles between shelves, corridors in clinics and offices, connecting walkways in shopping centres. It sweeps at the front and scrubs at the back — dry and wet zones are separated, dirty water is pre-filtered. Multi-line lidar and camera read the surroundings and update the map automatically when shelves or furniture move. It integrates lifts and doors; the battery swaps in seconds and charges separately.',
+      'NIC-C4 是为大机器进不去的地方准备的窄身款：货架间通道、医院和写字楼走廊、商场连廊。前扫后洗、干湿分离，污水前置过滤。多线激光融合视觉感知环境，货架或家具挪动后地图自动更新。支持联动电梯和门禁；电池快拆，可分体充电。'),
     highlights: [
       L('Mindestdurchgang 600 mm, Wenden auf 80 cm', 'Minimum passage 600 mm, turns within 80 cm', '最小通过宽度 600 mm，80 cm 可掉头'),
       L('Kehren, Scheuern und Wischen — vorne kehren, hinten scheuern, trocken/nass getrennt', 'Sweeping, scrubbing and mopping — sweep front, scrub rear, dry/wet separated', '扫、洗、尘推三合一——前扫后洗、干湿分离'),
@@ -2175,7 +2175,7 @@ NIC.productsIn = function (catId) {
   });
 })();
 
-/* v42 · Forschung: Lite3-Angaben präzisiert (Nennwerte statt Werbeformeln),
+/* v42 · Forschung: NIC-L3-Angaben präzisiert (Nennwerte statt Werbeformeln),
    ROS-2-Umfang als „vom Hersteller zu bestätigen“ markiert; Plattform vs.
    Branchenkonfiguration; Entwicklungsfähigkeiten und Unterlagen je Modell. */
 (function () {
@@ -2266,7 +2266,7 @@ NIC.productsIn = function (catId) {
   /* Einsatzbereich Forschung: keine Herstellerreihennamen, keine ungeklärten Werte */
   var u = (N.useCases || []).filter(function (x) { return x.id === 'forschung'; })[0];
   if (u) {
-    var ed = L('Lite3 in vier Versionen — BASIC, VENTURE, PRO, LIDAR', 'Lite3 in four versions — BASIC, VENTURE, PRO, LIDAR', 'Lite3 四个版本：BASIC、VENTURE、PRO、LIDAR');
+    var ed = L('NIC-L3 in vier Versionen — BASIC, VENTURE, PRO, LIDAR', 'NIC-L3 in four versions — BASIC, VENTURE, PRO, LIDAR', 'NIC-L3 四个版本：BASIC、VENTURE、PRO、LIDAR');
     var sdk = L('Offenes SDK; ROS-/ROS-2-Umfang vom Hersteller zu bestätigen', 'Open SDK; ROS / ROS 2 scope to be confirmed by the manufacturer', '开放 SDK；ROS / ROS 2 支持范围待厂家确认');
     var fix = function (arr) { return (arr || []).map(function (x) {
       var d = (x && x.de) || '';
@@ -2274,20 +2274,20 @@ NIC.productsIn = function (catId) {
       if (/ROS/.test(d)) return sdk;
       return x; }); };
     u.points = fix(u.points); u.solution = fix(u.solution);
-    u.proof = [L('Lite3: Nennlast 2,5–5 kg je Version, Reichweite bis 5 km, Stufen bis 18 cm', 'Lite3: rated payload 2.5–5 kg by version, range up to 5 km, steps up to 18 cm', 'Lite3：额定负载 2.5–5 kg（按版本），续航最远 5 km，可跨越 18 cm 台阶')];
+    u.proof = [L('NIC-L3: Nennlast 2,5–5 kg je Version, Reichweite bis 5 km, Stufen bis 18 cm', 'NIC-L3: rated payload 2.5–5 kg by version, range up to 5 km, steps up to 18 cm', 'NIC-L3：额定负载 2.5–5 kg（按版本），续航最远 5 km，可跨越 18 cm 台阶')];
     u.facts = [
       { v: '4', de: 'Versionen', en: 'Versions', zh: '配置版本' },
       { v: 'SDK', de: 'Offene Schnittstelle', en: 'Open interface', zh: '开放接口' },
       { v: 'URDF', de: 'Simulationsmodell', en: 'Simulation model', zh: '仿真模型' }
     ];
     u.body = L(
-      'Für Lehrstühle und Forschungsgruppen zählt, was sich auf dem Roboter ersetzen lässt. Lite3 bringt laut Datenblatt Bewegungs-SDK, API, Wahrnehmungs-Schnittstelle, Beispielcode sowie URDF- und Simulationsmodell mit; ab VENTURE und PRO lassen sich eigene Rechner und Sensoren anschließen. Den Umfang der ROS-/ROS-2-Unterstützung bestätigen wir vor dem Angebot mit dem Hersteller. Wir liefern an europäische Hochschulen mit Angebot und Rechnung, die den Beschaffungsregeln entsprechen.',
-      'For chairs and research groups what counts is what can be replaced on the robot. Per datasheet Lite3 ships a motion SDK, API, perception interface, sample code and a URDF and simulation model; from VENTURE and PRO you can attach your own computers and sensors. We confirm the scope of ROS / ROS 2 support with the manufacturer before quoting. We supply European universities with quotes and invoices that fit procurement rules.',
-      '对院系与课题组来说，重要的是机器人上有多少东西可以被替换。根据数据表，Lite3 提供运动控制 SDK、API、感知接口、示例代码以及 URDF 与仿真模型；VENTURE 与 PRO 版本起可加装自有计算单元和传感器。ROS / ROS 2 的支持范围，我们会在报价前与厂家确认。我们可向欧洲高校供货，并提供符合采购流程要求的报价与发票。');
+      'Für Lehrstühle und Forschungsgruppen zählt, was sich auf dem Roboter ersetzen lässt. NIC-L3 bringt laut Datenblatt Bewegungs-SDK, API, Wahrnehmungs-Schnittstelle, Beispielcode sowie URDF- und Simulationsmodell mit; ab VENTURE und PRO lassen sich eigene Rechner und Sensoren anschließen. Den Umfang der ROS-/ROS-2-Unterstützung bestätigen wir vor dem Angebot mit dem Hersteller. Wir liefern an europäische Hochschulen mit Angebot und Rechnung, die den Beschaffungsregeln entsprechen.',
+      'For chairs and research groups what counts is what can be replaced on the robot. Per datasheet NIC-L3 ships a motion SDK, API, perception interface, sample code and a URDF and simulation model; from VENTURE and PRO you can attach your own computers and sensors. We confirm the scope of ROS / ROS 2 support with the manufacturer before quoting. We supply European universities with quotes and invoices that fit procurement rules.',
+      '对院系与课题组来说，重要的是机器人上有多少东西可以被替换。根据数据表，NIC-L3 提供运动控制 SDK、API、感知接口、示例代码以及 URDF 与仿真模型；VENTURE 与 PRO 版本起可加装自有计算单元和传感器。ROS / ROS 2 的支持范围，我们会在报价前与厂家确认。我们可向欧洲高校供货，并提供符合采购流程要求的报价与发票。');
   }
 })();
 
-/* v43 · Neuer Schwerlast-Vierbeiner X50 / X50 Pro (Werte laut Datenblatt des Herstellers) */
+/* v43 · Neuer Schwerlast-Vierbeiner NIC-50 / NIC-50 Pro (Werte laut Datenblatt des Herstellers) */
 (function () {
   var N = (typeof window !== 'undefined' ? window : globalThis).NIC;
   if (!N || !N.products) return;
@@ -2295,16 +2295,16 @@ NIC.productsIn = function (catId) {
   var TBC = L('vom Hersteller zu bestätigen', 'to be confirmed by the manufacturer', '待厂家确认');
   if (N.products.some(function (p) { return p.id === 'x50'; })) return;
   N.products.push({
-    id: 'x50', slug: 'x50', sku: 'NIC-QD-X50', category: 'vierbeiner', brand: 'NIC Robotics', order: 1.5,
-    name: 'X50',
+    id: 'x50', slug: 'nic-50', sku: 'NIC-QD-50', category: 'vierbeiner', brand: 'NIC Robotics', order: 1.5,
+    name: 'NIC-50',
     family: L('Schwerlast-Vierbeiner', 'Heavy-Duty Quadruped', '重载四足机器人'),
     price: null,
     badge: L('Neu', 'New', '新品'),
     tagline: L('50 kg Nutzlast, IP67, 3 m/s Dauerlauf — mehr tragen, weiter kommen.', '50 kg payload, IP67, 3 m/s sustained — carry more, go further.', '50 kg 负载，IP67，3 m/s 持续奔跑——载得更多，走得更远。'),
     summary: L(
-      'Der X50 ist der Lastenträger unter den Industrie-Vierbeinern: Bei gleicher Baugröße trägt er dauerhaft 50 kg — Löschtechnik, Messgeräte oder Ausrüstung — und läuft damit 2 km am Stück mit 3 m/s. Er setzt die Füße vorausschauend, steigt auch offene Gitter- und Hohltreppen unter Last und hält die Körperlage bei Stößen stabil. Vier Lidar-Sensoren und eine Weitwinkelkamera erkennen Hindernisse, bei niedrigem Akku fährt er selbst in die Ladestation. Die Pro-Version ergänzt SLAM-Kartierung, autonome Navigation und einen dritten Rechner.',
-      'The X50 is the load carrier among industrial quadrupeds: in the same body size it carries 50 kg continuously — firefighting gear, instruments or equipment — and runs 2 km in one go at 3 m/s. It places its feet with foresight, climbs open grating and hollow stairs under load and keeps its body stable when pushed. Four lidar sensors and a wide-angle camera detect obstacles, and on low battery it returns to its dock by itself. The Pro version adds SLAM mapping, autonomous navigation and a third computer.',
-      'X50 是工业四足机器人中的“扛重型”：同样的机身尺寸，可持续承载 50 kg——消防装备、检测仪器或其他设备——并以 3 m/s 连续奔跑 2 km。它能预判落脚点，负载状态下也能攀爬镂空楼梯，受到冲击时保持机身姿态稳定。4 颗激光雷达与 1 个广角相机感知障碍物，电量不足时自动返回充电桩。Pro 版另增 SLAM 建图、自主导航和第三台计算单元。'),
+      'Der NIC-50 ist der Lastenträger unter den Industrie-Vierbeinern: Bei gleicher Baugröße trägt er dauerhaft 50 kg — Löschtechnik, Messgeräte oder Ausrüstung — und läuft damit 2 km am Stück mit 3 m/s. Er setzt die Füße vorausschauend, steigt auch offene Gitter- und Hohltreppen unter Last und hält die Körperlage bei Stößen stabil. Vier Lidar-Sensoren und eine Weitwinkelkamera erkennen Hindernisse, bei niedrigem Akku fährt er selbst in die Ladestation. Die Pro-Version ergänzt SLAM-Kartierung, autonome Navigation und einen dritten Rechner.',
+      'The NIC-50 is the load carrier among industrial quadrupeds: in the same body size it carries 50 kg continuously — firefighting gear, instruments or equipment — and runs 2 km in one go at 3 m/s. It places its feet with foresight, climbs open grating and hollow stairs under load and keeps its body stable when pushed. Four lidar sensors and a wide-angle camera detect obstacles, and on low battery it returns to its dock by itself. The Pro version adds SLAM mapping, autonomous navigation and a third computer.',
+      'NIC-50 是工业四足机器人中的“扛重型”：同样的机身尺寸，可持续承载 50 kg——消防装备、检测仪器或其他设备——并以 3 m/s 连续奔跑 2 km。它能预判落脚点，负载状态下也能攀爬镂空楼梯，受到冲击时保持机身姿态稳定。4 颗激光雷达与 1 个广角相机感知障碍物，电量不足时自动返回充电桩。Pro 版另增 SLAM 建图、自主导航和第三台计算单元。'),
     highlights: [
       L('50 kg Dauerlast bei gleicher Baugröße; Standlast bis 200 kg (Extremwert, nicht für den Regelbetrieb)', '50 kg continuous payload in the same body size; standing load up to 200 kg (extreme value, not for routine use)', '同尺寸下持续负载 50 kg；站立极限负载 200 kg（极限值，非常规使用）'),
       L('Dauerlauf mit 3 m/s über 2 km — mit 50 kg Nutzlast', 'Sustained running at 3 m/s over 2 km — with 50 kg payload', '满载 50 kg 以 3 m/s 持续奔跑 2 km'),
@@ -2316,8 +2316,8 @@ NIC.productsIn = function (catId) {
       L('Selbstständiges Laden für Dauerstreifen; separater Not-Aus-Taster; Statusleuchten für Betrieb, Alarm und Laden', 'Self-docking charge for continuous patrols; separate emergency-stop button; status lights for running, alarm and charging', '自主回充支持连续巡检；独立物理急停按钮；运行、告警、充电状态灯')
     ],
     variantTable: {
-      caption: L('X50 und X50 Pro im Vergleich', 'X50 and X50 Pro compared', 'X50 与 X50 Pro 对比'),
-      cols: ['X50', 'X50 Pro'],
+      caption: L('NIC-50 und NIC-50 Pro im Vergleich', 'NIC-50 and NIC-50 Pro compared', 'NIC-50 与 NIC-50 Pro 对比'),
+      cols: ['NIC-50', 'NIC-50 Pro'],
       rows: [
         { k: L('Maße (stehend)', 'Dimensions (standing)', '站立尺寸'), v: [L('ca. 990 × 455 × 685 mm', 'approx. 990 × 455 × 685 mm', '约 990 × 455 × 685 mm'), L('ca. 990 × 455 × 705 mm', 'approx. 990 × 455 × 705 mm', '约 990 × 455 × 705 mm')] },
         { k: L('Gewicht inkl. Akku', 'Weight incl. battery', '整机重量（含电池）'), v: [L('ca. 57,5 kg', 'approx. 57.5 kg', '约 57.5 kg'), L('ca. 60 kg', 'approx. 60 kg', '约 60 kg')] },
@@ -2363,7 +2363,7 @@ NIC.productsIn = function (catId) {
     dev: [
       [L('Sekundärentwicklung', 'Secondary development', '二次开发'), L('laut Datenblatt unterstützt; Umfang von SDK / API vom Hersteller zu bestätigen', 'supported per datasheet; SDK / API scope to be confirmed by the manufacturer', '数据表列明支持；SDK / API 范围待厂家确认'), 'part'],
       [L('Hardware-Schnittstellen', 'Hardware interfaces', '硬件接口'), L('Pro: 5 / 12 / 24 V, USB 2.0 / 3.0, Ethernet / WLAN; Standard: 72-V-Akkuanschluss, Ethernet / WLAN', 'Pro: 5 / 12 / 24 V, USB 2.0 / 3.0, Ethernet / Wi-Fi; standard: 72 V battery port, Ethernet / Wi-Fi', 'Pro：5V/12V/24V、USB 2.0/3.0、以太网/WiFi；标准版：72V 电池接口、以太网/WiFi'), 'ok'],
-      [L('SLAM und autonome Navigation', 'SLAM and autonomous navigation', 'SLAM 与自主导航'), L('nur X50 Pro (laut Datenblatt)', 'X50 Pro only (per datasheet)', '仅 X50 Pro（数据表列明）'), 'ok'],
+      [L('SLAM und autonome Navigation', 'SLAM and autonomous navigation', 'SLAM 与自主导航'), L('nur NIC-50 Pro (laut Datenblatt)', 'NIC-50 Pro only (per datasheet)', '仅 NIC-50 Pro（数据表列明）'), 'ok'],
       [L('ROS / ROS 2', 'ROS / ROS 2', 'ROS / ROS 2'), TBC, 'tbc'],
       [L('URDF / Simulation', 'URDF / simulation', 'URDF / 仿真模型'), TBC, 'tbc'],
       [L('Software-Updates', 'Software updates', '软件升级'), L('OTA laut Datenblatt', 'OTA per datasheet', '数据表列明支持 OTA'), 'ok']
